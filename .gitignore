@@ -1,0 +1,7 @@
+watch_log.txt
+new_internships.html
+*.bak*
+__pycache__/
+.env
+email_config.json
+*.xml

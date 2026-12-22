@@ -1,0 +1,36 @@
+name: Hourly internship check
+
+on:
+  schedule:
+    - cron: "0 * * * *"   # every hour, on the hour (UTC)
+  workflow_dispatch: {}   # "Run workflow" button for a manual run
+
+# Only scheduled and manual runs. No pull_request triggers, so nobody else's
+# code can ever run with this repo's secrets.
+
+permissions:
+  contents: write         # only to save seen.json back after each run
+
+concurrency:
+  group: watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Run watcher
+        env:
+          WATCHER_EMAIL: ${{ secrets.WATCHER_EMAIL }}
+          WATCHER_APP_PASSWORD: ${{ secrets.WATCHER_APP_PASSWORD }}
+        run: python internship_watcher.py --no-open
+      - name: Save what has been seen
+        if: always()
+        run: |
+          git config user.name "watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json all_internships.html 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Update seen list"
+          git push
