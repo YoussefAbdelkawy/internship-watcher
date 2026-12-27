@@ -63,7 +63,8 @@ MAX_RUN_MINUTES = 40       # sources not reached by then are logged as skipped a
 MAX_AGE_DAYS = 180         # ignore postings older than this
 # Openings whose title contains any of these words are dropped (case-insensitive). Add more with --exclude "a,b".
 EXCLUDE_KEYWORDS = ["security", "cyber", "infosec", "soc", "siem", "grc", "penetration", "pentest", "ethical hack",
-                    "threat", "vulnerability", "malware", "forensic", "أمن المعلومات", "السيبراني"]
+                    "threat", "vulnerability", "malware", "forensic", "أمن المعلومات", "السيبراني",
+                    "product engineer"]  # not CS (user asked 2026-12-27)
 TODAY = date.today()
 
 
@@ -1857,6 +1858,8 @@ def write_all_report(current, errors, new=()):
     by_num = {c["num"]: c for c in ALL_COMPANIES}
     items = []
     for v in current.values():
+        if EXCLUDE_RE.search(v.get("title", "")):
+            continue  # dropped by a rule added after it was first seen
         it = dict(v)
         it["company"] = by_num.get(v["company"]) or other_company(v.get("company_name", ""))
         it["posted"] = date.fromisoformat(v["posted"]) if v["posted"] else None
