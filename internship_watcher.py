@@ -1719,7 +1719,7 @@ def email_new(rows):
     addr, password = os.environ.get("WATCHER_EMAIL"), os.environ.get("WATCHER_APP_PASSWORD")
     if not (addr and password):
         log("WARN email skipped: set WATCHER_EMAIL and WATCHER_APP_PASSWORD to get new openings by email.")
-        return True
+        return not os.environ.get("GITHUB_ACTIONS")  # on GitHub nobody sees the page: keep them until email is set up
     lines = [f"- {r['company']}: {r['title']}" + (" [remote]" if r.get("remote") else "") + f"\n  {r['url']}" for r in rows]
     msg = EmailMessage()
     msg["Subject"] = f"Internship watcher: new openings ({len(rows)})"
