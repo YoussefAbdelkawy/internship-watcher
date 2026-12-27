@@ -1,6 +1,7 @@
 {
  "seen": [
   "101|2027 software dev engineer intern cairo egypt",
+  "102|microsoft ai for science internship 2026 2027 apply for a research internship in germany or the uk earn up to 5 973 monthly global south opportunities",
   "102|software engineer internship opportunities ignite program for people with disabilities",
   "102|technical support engineer intern for people with disabilities ignite program",
   "103|2 years 600 days of coding how i landed a google internship at 20 india today",
@@ -194,6 +195,7 @@
   "li:4504731563",
   "li:4504741306",
   "li:4504744101",
+  "li:4504751119",
   "li:4504910802",
   "li:4504970604",
   "li:4504989877",
@@ -209,9 +211,11 @@
   "li:4505511982",
   "li:4505513829",
   "li:4505513875",
+  "li:4505514764",
   "li:4505514781",
   "li:4505515756",
   "li:4505515928",
+  "li:4505516997",
   "li:4505518359",
   "li:4505518627",
   "li:4505520479",
@@ -224,6 +228,7 @@
   "li:4505523470",
   "li:4505524363",
   "li:4505527418",
+  "li:4505527748",
   "li:4505528280",
   "li:4505528331",
   "li:4505531143",
@@ -234,6 +239,8 @@
   "li:4506639198",
   "li:4506643686",
   "li:4506653322",
+  "li:4506660383",
+  "li:4506666186",
   "nw:2 years, 600 days of coding: how i landed a google internship at 20 - india today",
   "nw:back-to-back rulings block trump's visa cap and cpt crackdown for international students - latin times",
   "nw:before nvidia, kimberly powell was an engineering intern in radiology tech; how she built an 18-year caree - the economi",
@@ -250,6 +257,7 @@
   "nw:karan chhillar, 20, lands google sre internship after 600-day coding streak: how a haryana student cracked big code, his",
   "nw:martin klissarov announces 2027 google deepmind internship in london - digg",
   "nw:meta is seeking a research scientist intern, ai alignment, united states - global south opportunities",
+  "nw:microsoft ai for science internship 2026/2027: apply for a research internship in germany or the uk – earn up to €5,973 ",
   "nw:sap young professionals program nigeria 2027: free training, international certifications and career opportunities for g",
   "nw:spain embassy refuses student’s visa for hotel internship, consultancy to pay rs 5.27 lakh - the indian express",
   "nw:uaccb student selected for google ai agriculture internship - arkansas radio",
@@ -366,6 +374,7 @@
   "x:lamdax|software development ai qc product ux ui internships",
   "x:macroedtech™|agentic ai research development intern",
   "x:medtoureasy bengaluru|data analyst trainee",
+  "x:milegem|ai engineer intern",
   "x:mixel-egypt|digital verification intern",
   "x:motional|machine learning intern perception end to end synthetic data vlms",
   "x:neo tech ai|data analyst intern fresher",
@@ -390,6 +399,7 @@
   "x:talent to opportunity|data analyst intern",
   "x:talent to opportunity|fullstack web development intern",
   "x:talentxm ai|artificial intelligence intern",
+  "x:teos technology|ai software engineer intern",
   "x:tether.io|machine learning engineer intern 100 remote",
   "x:tether.io|machine learning engineer intern 100 remote worldwide",
   "x:the chemours company|data visualization analyst spring intern",
@@ -616,9 +626,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495200078"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-27"
   },
@@ -1284,7 +1292,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505521311",
+   "url": "https://www.linkedin.com/jobs/view/4505516997",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-27",
@@ -1635,7 +1643,7 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506637837",
+   "url": "https://www.linkedin.com/jobs/view/4506666186",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-27",
@@ -1924,7 +1932,7 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505515756",
+   "url": "https://www.linkedin.com/jobs/view/4505514764",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-27",
@@ -2014,7 +2022,7 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
-   "url": "https://www.linkedin.com/jobs/view/4506643686",
+   "url": "https://www.linkedin.com/jobs/view/4506660383",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-27",
@@ -2274,21 +2282,67 @@
    "also": {},
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-27"
+  },
+  "102|microsoft ai for science internship 2026 2027 apply for a research internship in germany or the uk earn up to 5 973 monthly global south opportunities": {
+   "company": 102,
+   "company_name": "Microsoft",
+   "title": "Microsoft AI for Science Internship 2026/2027: Apply for a Research Internship in Germany or the UK – Earn Up to €5,973 Monthly - Global South Opportunities",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NNmRnNWRjTXpncExRUk9hdGdfeGR3NHJsT2dWNjNBeWRON2tnZDhjZ0gtV0J3b3NCNHFQbTkwLU44WF96VFloR0lyOFZRcXlrVUNCaGk2bkNCSWdfMUdNbVhSXzFVbTlFZEg0cElGME1RZw?oc=5",
+   "source": "News",
+   "location": "",
+   "posted": "2026-11-30",
+   "note": "announcement: open it to find the application form",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  "x:teos technology|ai software engineer intern": {
+   "company": 0,
+   "company_name": "Teos Technology",
+   "title": "AI Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4505527748",
+   "source": "LinkedIn",
+   "location": "Monument, CO",
+   "posted": "2026-12-27",
+   "note": "",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
+  },
+  "x:milegem|ai engineer intern": {
+   "company": 0,
+   "company_name": "MileGem",
+   "title": "Ai Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4504751119",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-27",
+   "note": "",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27"
   }
  },
- "last_run": "2026-12-27T18:59:50.794491",
+ "last_run": "2026-12-27T23:11:49.406129",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 2,
-  "Workable board 'software intern'": 2,
-  "Workable board 'data intern'": 2,
-  "Workable board 'تدريب'": 2,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 2,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 2,
-  "Careers #131 Henkel: henkel:": 2
+  "Workable board 'AI intern'": 3,
+  "Workable board 'software intern'": 3,
+  "Workable board 'تدريب'": 3,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 3,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 3,
+  "Careers #131 Henkel: henkel:": 3,
+  "LinkedIn Egypt 'intern'": 1,
+  "LinkedIn Egypt 'data science intern'": 1
  },
- "news_cursor": 80,
+ "news_cursor": 120,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -3040,6 +3094,38 @@
   ],
   "4464170261": [
    "limited to another country",
+   "2026-12-27"
+  ],
+  "4505527748": [
+   "open",
+   "2026-12-27"
+  ],
+  "4505516997": [
+   "unstated",
+   "2026-12-27"
+  ],
+  "4506666186": [
+   "unstated",
+   "2026-12-27"
+  ],
+  "4504751119": [
+   "open",
+   "2026-12-27"
+  ],
+  "4496301059": [
+   "not remote",
+   "2026-12-27"
+  ],
+  "4505514764": [
+   "unstated",
+   "2026-12-27"
+  ],
+  "4506660383": [
+   "unstated",
+   "2026-12-27"
+  ],
+  "4501312540": [
+   "not remote",
    "2026-12-27"
   ]
  },
