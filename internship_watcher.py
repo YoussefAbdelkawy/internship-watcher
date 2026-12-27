@@ -63,8 +63,7 @@ MAX_RUN_MINUTES = 40       # sources not reached by then are logged as skipped a
 MAX_AGE_DAYS = 180         # ignore postings older than this
 # Openings whose title contains any of these words are dropped (case-insensitive). Add more with --exclude "a,b".
 EXCLUDE_KEYWORDS = ["security", "cyber", "infosec", "soc", "siem", "grc", "penetration", "pentest", "ethical hack",
-                    "threat", "vulnerability", "malware", "forensic", "أمن المعلومات", "السيبراني",
-                    "product engineer"]  # not CS (user asked 2026-12-27)
+                    "threat", "vulnerability", "malware", "forensic", "أمن المعلومات", "السيبراني"]
 TODAY = date.today()
 
 
