@@ -5,11 +5,15 @@ on:
     - cron: "0 * * * *"   # every hour, on the hour (UTC)
   workflow_dispatch: {}   # "Run workflow" button for a manual run
 
-# Only scheduled and manual runs. No pull_request triggers, so nobody else's
-# code can ever run with this repo's secrets.
+# Security notes
+# - Only scheduled and manual runs. There is no pull_request, issue or comment
+#   trigger, so nobody else's code or text can start a run with the secrets.
+# - The token has no permissions by default; only the job that saves
+#   seen.json gets write access to the repo contents, and nothing else.
+# - The only third-party code is actions/checkout, pinned to an exact commit.
+# - The secrets are passed only to the one step that needs them.
 
-permissions:
-  contents: write         # only to save seen.json back after each run
+permissions: {}
 
 concurrency:
   group: watcher
@@ -17,20 +21,31 @@ concurrency:
 
 jobs:
   watch:
+    if: github.repository == 'YoussefAbdelkawy/internship-watcher'
     runs-on: ubuntu-latest
     timeout-minutes: 55
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false   # the script never sees the repo token
+
       - name: Run watcher
         env:
           WATCHER_EMAIL: ${{ secrets.WATCHER_EMAIL }}
           WATCHER_APP_PASSWORD: ${{ secrets.WATCHER_APP_PASSWORD }}
+          WATCHER_TO: ${{ secrets.WATCHER_TO }}
         run: python internship_watcher.py --no-open
+
       - name: Save what has been seen
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "watcher-bot"
+          git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add seen.json all_internships.html 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "Update seen list"
-          git push
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update seen list"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:${GITHUB_REF_NAME}
