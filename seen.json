@@ -191,6 +191,7 @@
   "li:4504116511",
   "li:4504177510",
   "li:4504260297",
+  "li:4504289562",
   "li:4504711344",
   "li:4504719997",
   "li:4504729657",
@@ -198,6 +199,11 @@
   "li:4504741306",
   "li:4504744101",
   "li:4504751119",
+  "li:4504753445",
+  "li:4504759226",
+  "li:4504761013",
+  "li:4504787858",
+  "li:4504794330",
   "li:4504910802",
   "li:4504970604",
   "li:4504989877",
@@ -236,7 +242,24 @@
   "li:4505528331",
   "li:4505531143",
   "li:4505532086",
+  "li:4505535946",
+  "li:4505537680",
+  "li:4505537689",
+  "li:4505537854",
+  "li:4505540803",
+  "li:4505544546",
   "li:4505546218",
+  "li:4505548303",
+  "li:4505552182",
+  "li:4505552184",
+  "li:4505552190",
+  "li:4505557718",
+  "li:4505559948",
+  "li:4505562766",
+  "li:4505566674",
+  "li:4505567619",
+  "li:4505572307",
+  "li:4505580185",
   "li:4506175873",
   "li:4506630477",
   "li:4506637837",
@@ -245,6 +268,8 @@
   "li:4506653322",
   "li:4506660383",
   "li:4506666186",
+  "li:4506683483",
+  "li:4506691326",
   "nw:2 years, 600 days of coding: how i landed a google internship at 20 - india today",
   "nw:back-to-back rulings block trump's visa cap and cpt crackdown for international students - latin times",
   "nw:before nvidia, kimberly powell was an engineering intern in radiology tech; how she built an 18-year caree - the economi",
@@ -338,6 +363,7 @@
   "x:affirm|software engineer intern summer 2027 early career",
   "x:ai startup impact|software engineer intern",
   "x:akamai technologies|software engineering intern",
+  "x:alphafoundry llp|quantitative developer intern",
   "x:axentriax by elevate labs|data analyst intern",
   "x:azentrix|full stack engineer intern",
   "x:b - deveolper|ai intern nlp speech generative ai rag data intelligence",
@@ -375,10 +401,14 @@
   "x:jobs4panindia|data science intern",
   "x:johnson & johnson innovative medicine|summer intern statistics decision sciences",
   "x:kodly|junior software engineer iefp internship",
+  "x:kovaan|software engineering intern ai full stack remote",
+  "x:krunalkumar shah|python data science intern",
   "x:lamdax|software development ai qc product ux ui internships",
   "x:macroedtech™|agentic ai research development intern",
+  "x:mdtresy medical travel pvt ltd|data analyst trainee",
   "x:medtoureasy bengaluru|data analyst trainee",
   "x:medtoureasy dubai|data analytics trainee",
+  "x:merit & match|python developer intern",
   "x:milegem|ai engineer intern",
   "x:mixel-egypt|digital verification intern",
   "x:motional|machine learning intern perception end to end synthetic data vlms",
@@ -388,6 +418,7 @@
   "x:neo tech ai|generative ai intern fresher",
   "x:oakode|robotics and software engineering intern remote position fortune 100 brand",
   "x:ppstack|artificial intelligence intern",
+  "x:pynova technologies|data analyst intern",
   "x:rapidmate|tech intern",
   "x:red bull new york|2027 internship summer data analytics crm",
   "x:red horizon global business|intern ai prompt engineer visual prompt generator",
@@ -549,15 +580,15 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Project Manager - Graduate Program (German Speakers)",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Project-Manager---Graduate-Program--German-Speakers-_771725WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4487145785",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-12-22",
    "note": "",
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4487145785"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4485956574"
    },
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-28"
@@ -566,16 +597,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Custom Development Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Custom-Development-Graduate-Program_610428WD-1",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4442852021",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-07-27",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4442852021"
-   },
+   "also": {},
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-28"
   },
@@ -613,10 +642,10 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Microsoft Dynamics - Graduate Program - German Speaker",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Microsoft-Dynamics---Graduate-Program---German-Speaker_776352WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4495200078",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-11-25",
    "note": "",
    "remote": false,
    "tags": "",
@@ -628,16 +657,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Graphic Designer - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Graphic-Designer---Graduate-Program_773790WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4493370327",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-11-22",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493370327"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -645,16 +672,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Communications and Event Specialist - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Communications-and-Event-Specialist---Graduate-Program_773788WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4493367507",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-11-22",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493367507"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -662,16 +687,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, SAP Datasphere Graduate Program (German Speaker)",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-Datasphere-Graduate-Program--German-Speaker-_772682WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4492081803",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-11-18",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4492081803"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -679,16 +702,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, SAP TM Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-TM-Graduate-Program_711742WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4482464836",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-10-22",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4482464836"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -696,16 +717,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC - Portfolio & Program Management (PPM) – Agile Practitioner - Graduate Program ( German Speakers)",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC---Portfolio---Program-Management--PPM----Agile-Practitioner---Graduate-Program---German-Speakers-_767454WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4479524110",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-10-14",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4479524110"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -713,16 +732,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Risk & Assurance - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Risk---Assurance---Graduate-Program_754361WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4475578387",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-10-05",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4475578387"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -730,16 +747,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Oracle SCM Consultant Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Oracle-SCM-Consultant-Graduate-Program_750419WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4475514037",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-10-04",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4475514037"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -747,16 +762,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Oracle Technical Consultant Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Oracle-Technical-Consultant-Graduate-Program_750417WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4459171801",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-08-26",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4459171801"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -764,16 +777,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, MS Dynamics CRM Graduate Program (German Speaker)",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--MS-Dynamics-CRM-Graduate-Program--German-Speaker-_750745WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4451352255",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-08-09",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4451352255"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -781,16 +792,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Oracle Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Oracle-Graduate-Program_679004WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
+   "url": "https://www.linkedin.com/jobs/view/4449681593",
+   "source": "LinkedIn",
+   "location": "Cairo, Cairo, Egypt",
+   "posted": "2026-08-05",
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4449681593"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28"
   },
@@ -1226,10 +1235,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Artificial Intelligence Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505523470",
+   "url": "https://www.linkedin.com/jobs/view/4505552190",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1256,10 +1265,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Machine Learning Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505520499",
+   "url": "https://www.linkedin.com/jobs/view/4505537689",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1286,15 +1295,15 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505523304",
+   "url": "https://www.linkedin.com/jobs/view/4505537854",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505521311"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505540803"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
@@ -1318,10 +1327,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505528280",
+   "url": "https://www.linkedin.com/jobs/view/4505552182",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1378,10 +1387,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
-   "url": "https://www.linkedin.com/jobs/view/4505511982",
+   "url": "https://www.linkedin.com/jobs/view/4505562766",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1500,10 +1509,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Full Stack Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505514781",
+   "url": "https://www.linkedin.com/jobs/view/4505537680",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1548,7 +1557,7 @@
    "url": "https://www.linkedin.com/jobs/view/4473831083",
    "source": "LinkedIn",
    "location": "San Francisco, CA",
-   "posted": "2026-12-07",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1637,10 +1646,10 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506666186",
+   "url": "https://www.linkedin.com/jobs/view/4506683483",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1684,16 +1693,14 @@
    "company": 0,
    "company_name": "Ededge Groups",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4504910802",
+   "url": "https://www.linkedin.com/jobs/view/4504970604",
    "source": "LinkedIn",
-   "location": "Canada",
-   "posted": "2026-12-23",
+   "location": "Australia",
+   "posted": "2026-12-24",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504970604"
-   },
+   "also": {},
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-28"
   },
@@ -1701,10 +1708,10 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Analyst intern",
-   "url": "https://www.linkedin.com/jobs/view/4505525162",
+   "url": "https://www.linkedin.com/jobs/view/4505535946",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1731,10 +1738,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505513829",
+   "url": "https://www.linkedin.com/jobs/view/4505552184",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1791,10 +1798,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | SQL | Power BI | Advanced Excel",
-   "url": "https://www.linkedin.com/jobs/view/4505532086",
+   "url": "https://www.linkedin.com/jobs/view/4505559948",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1806,31 +1813,31 @@
    "company": 0,
    "company_name": "MedTourEasy Bengaluru",
    "title": "Data Analyst Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4505508892",
+   "url": "https://www.linkedin.com/jobs/view/4505557718",
    "source": "LinkedIn",
    "location": "United Arab Emirates",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "x:macroedtech™|agentic ai research development intern": {
    "company": 0,
    "company_name": "MacroEdtech™",
    "title": "Agentic AI Research & Development Intern",
-   "url": "https://www.linkedin.com/jobs/view/4504741306",
+   "url": "https://www.linkedin.com/jobs/view/4504759226",
    "source": "LinkedIn",
    "location": "Pune District, Maharashtra, India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "x:brewer science|ai r d intern": {
    "company": 0,
@@ -1911,10 +1918,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Backend Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505508983",
+   "url": "https://www.linkedin.com/jobs/view/4505548303",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2001,10 +2008,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "MERN Stack Developer Intern | MongoDB | Express.js | React.js | Node.js",
-   "url": "https://www.linkedin.com/jobs/view/4505528331",
+   "url": "https://www.linkedin.com/jobs/view/4505566674",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2016,10 +2023,10 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
-   "url": "https://www.linkedin.com/jobs/view/4506660383",
+   "url": "https://www.linkedin.com/jobs/view/4506691326",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2037,194 +2044,6 @@
    "posted": "2026-12-21",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic cps project manager graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, CPS Project Manager - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750065WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD"
-   },
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic power platform graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Power Platform Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_704855WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD"
-   },
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic summer internship custom development": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Summer Internship - Custom Development",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Custom-Development_735640WD-1",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Custom-Development_736100WD"
-   },
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic summer internship applied ai": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Summer Internship - Applied AI",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Applied-AI_735623WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic software testing graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Software Testing Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Software-Testing-Graduate-Program_685617WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic scrum master graduate program german speaker": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC - Scrum Master Graduate Program [German Speaker]",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_722904WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1"
-   },
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic sap ivalua graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, SAP Ivalua Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-Ivalua-Graduate-Program_711746WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic cloud engineer german speaker graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Cloud Engineer German Speaker - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Cloud-Engineer-German-Speaker---Graduate-Program_661709WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic sap successfactors graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, SAP SuccessFactors Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-SuccessFactors-Graduate-Program_712253WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic full stack developer german speaker graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Full stack Developer (German Speaker )- Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Full-stack-Developer--German-Speaker----Graduate-Program_712267WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic sap successfactors graduate program german speaker": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, SAP SuccessFactors Graduate Program (German Speaker)",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-SuccessFactors-Graduate-Program--German-Speaker-_699900WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
-  },
-  "72|etic cloud engineering intern": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Cloud Engineering Intern",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Cloud-Engineering-Intern_685361WD",
-   "source": "Careers (Workday)",
-   "location": "Cairo - ETIC",
-   "posted": null,
-   "note": "",
-   "remote": false,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
@@ -2251,10 +2070,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Python | SQL | Data Visualization",
-   "url": "https://www.linkedin.com/jobs/view/4505513875",
+   "url": "https://www.linkedin.com/jobs/view/4505567619",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2311,16 +2130,16 @@
    "company": 0,
    "company_name": "MileGem",
    "title": "Ai Engineer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4504751119",
+   "url": "https://www.linkedin.com/jobs/view/4504761013",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "note": "",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-28"
   },
   "x:neo tech ai|artificial intelligence intern fresher": {
    "company": 0,
@@ -2356,7 +2175,7 @@
    "company": 0,
    "company_name": "MedTourEasy Dubai",
    "title": "Data Analytics Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4505546218",
+   "url": "https://www.linkedin.com/jobs/view/4505580185",
    "source": "LinkedIn",
    "location": "United Arab Emirates",
    "posted": "2026-12-28",
@@ -2366,22 +2185,114 @@
    "also": {},
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
+  },
+  "x:kovaan|software engineering intern ai full stack remote": {
+   "company": 0,
+   "company_name": "Kovaan",
+   "title": "Software Engineering Intern (AI & Full-Stack) – Remote",
+   "url": "https://www.linkedin.com/jobs/view/4504753445",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-28",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  "x:krunalkumar shah|python data science intern": {
+   "company": 0,
+   "company_name": "Krunalkumar Shah",
+   "title": "Python Data Science Intern",
+   "url": "https://www.linkedin.com/jobs/view/4504787858",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-28",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  "x:alphafoundry llp|quantitative developer intern": {
+   "company": 0,
+   "company_name": "Alphafoundry LLP",
+   "title": "Quantitative Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4505544546",
+   "source": "LinkedIn",
+   "location": "Faridabad, Haryana, India",
+   "posted": "2026-12-28",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  "x:mdtresy medical travel pvt ltd|data analyst trainee": {
+   "company": 0,
+   "company_name": "Mdtresy Medical Travel Pvt Ltd",
+   "title": "Data Analyst Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4505572307",
+   "source": "LinkedIn",
+   "location": "United Arab Emirates",
+   "posted": "2026-12-28",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  "x:pynova technologies|data analyst intern": {
+   "company": 0,
+   "company_name": "PyNova Technologies",
+   "title": "Data Analyst Intern",
+   "url": "https://www.linkedin.com/jobs/view/4504289562",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-28",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  "x:merit & match|python developer intern": {
+   "company": 0,
+   "company_name": "Merit & Match",
+   "title": "Python Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4504794330",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-28",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   }
  },
- "last_run": "2026-12-28T02:58:51.779001",
+ "last_run": "2026-12-28T11:11:02.197433",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 4,
-  "Workable board 'software intern'": 4,
-  "Workable board 'تدريب'": 4,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 4,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 4,
-  "Careers #131 Henkel: henkel:": 4,
-  "Workable board 'data intern'": 1,
-  "LinkedIn Egypt 'trainee'": 1
+  "Workable board 'AI intern'": 5,
+  "Workable board 'software intern'": 5,
+  "Workable board 'تدريب'": 5,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 5,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 5,
+  "Careers #131 Henkel: henkel:": 5,
+  "Workable board 'data intern'": 2,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 1,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 1,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 1
  },
- "news_cursor": 15,
+ "news_cursor": 55,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -2937,7 +2848,7 @@
   ],
   "4498562634": [
    "not remote",
-   "2026-12-27"
+   "2026-12-28"
   ],
   "4503207719": [
    "not remote",
@@ -3029,7 +2940,7 @@
   ],
   "4494694986": [
    "not remote",
-   "2026-12-27"
+   "2026-12-28"
   ],
   "4505504642": [
    "unstated",
@@ -3185,6 +3096,142 @@
   ],
   "4505266792": [
    "not remote",
+   "2026-12-28"
+  ],
+  "4504759226": [
+   "open",
+   "2026-12-28"
+  ],
+  "4504780093": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4504756688": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4504753445": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505552190": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505537689": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505537854": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4504787858": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505552182": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505540803": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505562766": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4491816229": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4504781040": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4505537680": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505544546": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4506683483": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505535946": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505572307": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4504761607": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4505580185": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505552184": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4504766391": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4504289562": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505559948": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505567619": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505557718": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4504761013": [
+   "open",
+   "2026-12-28"
+  ],
+  "4504758531": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4505548303": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4504794330": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4505566674": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4506691326": [
+   "unstated",
+   "2026-12-28"
+  ],
+  "4504763840": [
+   "not remote",
+   "2026-12-28"
+  ],
+  "4506692802": [
+   "not in English",
    "2026-12-28"
   ]
  },
