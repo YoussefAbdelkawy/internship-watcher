@@ -302,10 +302,14 @@
   "li:4505886226",
   "li:4505891181",
   "li:4506175873",
+  "li:4506223205",
   "li:4506223985",
+  "li:4506225101",
   "li:4506227953",
   "li:4506231059",
   "li:4506235522",
+  "li:4506238380",
+  "li:4506246061",
   "li:4506630477",
   "li:4506637837",
   "li:4506639198",
@@ -470,6 +474,7 @@
   "x:mdtresy medical travel pvt ltd|data analyst trainee",
   "x:medtoureasy bengaluru|data analyst trainee",
   "x:medtoureasy dubai|data analytics trainee",
+  "x:medtoureasy jaipur|data analytics trainee",
   "x:merit & match|python developer intern",
   "x:milegem|ai engineer intern",
   "x:mixel-egypt|digital verification intern",
@@ -901,7 +906,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
@@ -933,7 +938,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "Workable": "https://jobs.workable.com/view/2jsHFckccYQxntEQVmW1uk/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-egypt-at-lamdax",
+    "Workable": "https://jobs.workable.com/view/seRgPsDpTNH2SRwohtLmh4/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-cairo-at-lamdax",
     "LinkedIn": "https://www.linkedin.com/jobs/view/4484448664"
    },
    "first_seen": "2026-12-27",
@@ -1365,14 +1370,16 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505842204",
+   "url": "https://www.linkedin.com/jobs/view/4505833584",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505842204"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
   },
@@ -1866,31 +1873,31 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | SQL | Power BI | Advanced Excel",
-   "url": "https://www.linkedin.com/jobs/view/4505559948",
+   "url": "https://www.linkedin.com/jobs/view/4506238380",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:medtoureasy bengaluru|data analyst trainee": {
    "company": 0,
    "company_name": "MedTourEasy Bengaluru",
    "title": "Data Analyst Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4505557718",
+   "url": "https://www.linkedin.com/jobs/view/4506225101",
    "source": "LinkedIn",
    "location": "United Arab Emirates",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:macroedtech™|agentic ai research development intern": {
    "company": 0,
@@ -2138,16 +2145,16 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Python | SQL | Data Visualization",
-   "url": "https://www.linkedin.com/jobs/view/4505567619",
+   "url": "https://www.linkedin.com/jobs/view/4506246061",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:the chemours company|data visualization analyst spring intern": {
    "company": 0,
@@ -2689,35 +2696,44 @@
    "also": {},
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
+  },
+  "x:medtoureasy jaipur|data analytics trainee": {
+   "company": 0,
+   "company_name": "MedTourEasy Jaipur",
+   "title": "Data Analytics Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4506223205",
+   "source": "LinkedIn",
+   "location": "United Arab Emirates",
+   "posted": "2026-12-29",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   }
  },
- "last_run": "2026-12-29T21:40:41.728180",
+ "last_run": "2026-12-29T22:28:20.350509",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 11,
-  "Workable board 'software intern'": 11,
-  "Workable board 'تدريب'": 11,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 11,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 11,
-  "Careers #131 Henkel: henkel:": 11,
-  "Workable board 'data intern'": 8,
-  "LinkedIn Egypt 'co-op'": 3,
-  "LinkedIn Egypt 'remote intern'": 3,
-  "LinkedIn Egypt 'تدريب'": 3,
-  "LinkedIn Egypt 'متدرب'": 2,
-  "LinkedIn remote 'remote AI intern'": 2,
-  "LinkedIn remote 'remote data analyst intern'": 2,
-  "LinkedIn remote 'remote machine learning intern'": 1,
-  "LinkedIn remote 'remote software engineer intern'": 1,
-  "LinkedIn companies 1 'intern'": 1,
-  "LinkedIn companies 2 'intern'": 1,
-  "LinkedIn companies 3 'summer student'": 1,
-  "LinkedIn Egypt 'working student'": 1
+  "Workable board 'AI intern'": 12,
+  "Workable board 'software intern'": 12,
+  "Workable board 'تدريب'": 12,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 12,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 12,
+  "Careers #131 Henkel: henkel:": 12,
+  "Workable board 'data intern'": 9,
+  "LinkedIn Egypt 'co-op'": 4,
+  "LinkedIn Egypt 'remote intern'": 4,
+  "LinkedIn Egypt 'working student'": 2,
+  "LinkedIn Egypt 'intern'": 1,
+  "LinkedIn Egypt 'internship'": 1,
+  "LinkedIn Egypt 'student'": 1
  },
- "news_cursor": 5,
+ "news_cursor": 45,
  "resume": {
-  "LinkedIn": "LinkedIn Egypt 'متدرب'",
+  "LinkedIn": null,
   "Other sources": null
  },
  "remote_checked": {
@@ -3886,6 +3902,34 @@
    "2026-12-29"
   ],
   "4506235522": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505096568": [
+   "not remote",
+   "2026-12-29"
+  ],
+  "4507083706": [
+   "limited to another country",
+   "2026-12-29"
+  ],
+  "4506238380": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4507084690": [
+   "limited to another country",
+   "2026-12-29"
+  ],
+  "4506225101": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4506223205": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4506246061": [
    "unstated",
    "2026-12-29"
   ]
