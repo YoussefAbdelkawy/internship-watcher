@@ -31,6 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
+          ref: main                    # latest main when the job starts, so a queued run sees the newest seen.json
           persist-credentials: false   # the script never sees the repo token
 
       - name: Run watcher
