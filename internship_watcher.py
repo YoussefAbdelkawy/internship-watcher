@@ -581,7 +581,8 @@ class RateLimited(Exception):
     pass
 
 
-HOST_GAP = {"www.linkedin.com": 2.5}  # seconds between two requests to one host (1 s for any other)
+# Seconds between two requests to one site, all its subdomains together (1 s for any other host).
+HOST_GAP = {"linkedin.com": 2.5, "workable.com": 5, "myworkdayjobs.com": 5}
 _next_slot, _slot_lock = {}, threading.Lock()
 DEADLINE = [float("inf")]
 
@@ -592,6 +593,7 @@ class OutOfTime(Exception):
 
 def pace(url):
     host = urllib.parse.urlsplit(url).hostname or ""
+    host = next((site for site in HOST_GAP if ("." + host).endswith("." + site)), host)
     with _slot_lock:
         at = max(time.monotonic(), _next_slot.get(host, 0))
         _next_slot[host] = at + HOST_GAP.get(host, 1)
@@ -624,7 +626,7 @@ def fetch(url, timeout=25, data=None, headers=None, retries=3):
             if e.code not in (429, 999, 500, 502, 503, 504):
                 raise
             wait = backoff(attempt, e.headers.get("Retry-After"))
-            if attempt == retries or wait is None:
+            if attempt == retries or wait is None or (attempt and e.code == 429 and getattr(TALLY, "later", False)):
                 if e.code in (429, 999):
                     raise RateLimited(f"HTTP {e.code} (rate limited)")
                 raise
@@ -1509,8 +1511,9 @@ def run_sources(state, full=False, test=False):
     fails = state.setdefault("fails", {})  # source -> how many runs in a row it has failed
     DEADLINE[0] = time.monotonic() + MAX_RUN_MINUTES * 60
 
-    def attempt(label, fn):
-        TALLY.raw, TALLY.partial = 0, ""
+    def attempt(label, fn, later=False):
+        """True / False, or None (nothing recorded) if rate limited and it may be tried again later in this run."""
+        TALLY.raw, TALLY.partial, TALLY.later = 0, "", later
         TALLY.retries = 0 if fails.get(label, 0) >= 3 else 3  # long-broken source: still tried every run, but only once
         try:
             items = []
@@ -1521,6 +1524,8 @@ def run_sources(state, full=False, test=False):
                     dropped(it["company"]["name"], it["title"], "not a CS / AI title, or an excluded word")
             problem = TALLY.partial
         except Exception as e:  # one broken source must never stop the others
+            if later and isinstance(e, RateLimited):
+                return None
             items, problem = [], str(e) if isinstance(e, (RateLimited, OutOfTime)) else f"{type(e).__name__}: {e}"
             ok = False
         else:
@@ -1573,15 +1578,19 @@ def run_sources(state, full=False, test=False):
         first = next((i for i, (label, _) in enumerate(jobs) if label == state.get("resume", {}).get(name)), 0)
         jobs = jobs[first:] + jobs[:first]
         state.setdefault("resume", {})[name] = None
-        blocked = 0
+        blocked, again = 0, []
         for i, (label, fn) in enumerate(jobs):
             if time.monotonic() > DEADLINE[0] or blocked >= 3:
                 state["resume"][name] = jobs[i - blocked][0]
                 why = "LinkedIn is blocking" if blocked >= 3 else "the run time limit was reached"
                 errors.append(f"{name}: {len(jobs) - i} of {len(jobs)} searches not done ({why}); they go first next run")
-                return
-            ok = attempt(label, fn)
+                break
+            ok = attempt(label, fn, later=name != "LinkedIn")
+            if ok is None:
+                again.append((label, fn))
             blocked = blocked + 1 if name == "LinkedIn" and not ok else 0
+        for label, fn in again:  # rate limited earlier: one more full try, now that the site has had a rest
+            attempt(label, fn)
 
     with ThreadPoolExecutor(2) as pool:
         for f in [pool.submit(lane, "LinkedIn", linkedin), pool.submit(lane, "Other sources", other)]:
