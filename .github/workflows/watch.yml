@@ -2,7 +2,9 @@ name: Hourly internship check
 
 on:
   schedule:
-    - cron: "0 * * * *"   # every hour, on the hour (UTC)
+    # Twice an hour at quiet minutes: GitHub often skips scheduled runs at the top of
+    # the hour when it is busy, so two slots per hour still give roughly hourly checks.
+    - cron: "7,37 * * * *"
   workflow_dispatch: {}   # "Run workflow" button for a manual run
 
 # Security notes
@@ -43,9 +45,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -e
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          mkdir -p "$RUNNER_TEMP/keep"
+          for f in seen.json all_internships.html self_check.txt; do if [ -f "$f" ]; then cp "$f" "$RUNNER_TEMP/keep/"; fi; done
+          # main may have moved during the run (e.g. a script update): put this run's files on top of it
+          git fetch --depth 1 "$REMOTE" "${GITHUB_REF_NAME}"
+          git reset --hard FETCH_HEAD
+          cp "$RUNNER_TEMP/keep/"* . 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add seen.json all_internships.html self_check.txt 2>/dev/null || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update seen list"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:${GITHUB_REF_NAME}
+          git push "$REMOTE" HEAD:${GITHUB_REF_NAME}
