@@ -2,9 +2,10 @@ name: Hourly internship check
 
 on:
   schedule:
-    # Once an hour at a quiet minute: GitHub often skips scheduled runs at the
-    # top of the hour when it is busy.
-    - cron: "23 * * * *"
+    # Hourly runs are started from outside (cron-job.org calls workflow_dispatch),
+    # because GitHub's own timer skips many slots. This is only a backup every 6 hours,
+    # kept sparse so it doesn't double the requests to job sites.
+    - cron: "41 */6 * * *"
   workflow_dispatch: {}   # "Run workflow" button for a manual run
 
 # Security notes
