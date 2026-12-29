@@ -624,9 +624,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4485956574"
-   },
+   "also": {},
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-29"
   },
@@ -675,36 +673,6 @@
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-29"
   },
-  "72|etic graphic designer graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Graphic Designer - Graduate Program",
-   "url": "https://www.linkedin.com/jobs/view/4493370327",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-11-22",
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29"
-  },
-  "72|etic communications and event specialist graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Communications and Event Specialist - Graduate Program",
-   "url": "https://www.linkedin.com/jobs/view/4493367507",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-11-22",
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29"
-  },
   "72|etic sap datasphere graduate program german speaker": {
    "company": 72,
    "company_name": "PwC ETIC",
@@ -735,21 +703,6 @@
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-29"
   },
-  "72|etic portfolio program management ppm agile practitioner graduate program german speakers": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC - Portfolio & Program Management (PPM) – Agile Practitioner - Graduate Program ( German Speakers)",
-   "url": "https://www.linkedin.com/jobs/view/4479524110",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-10-14",
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29"
-  },
   "72|etic risk assurance graduate program": {
    "company": 72,
    "company_name": "PwC ETIC",
@@ -758,21 +711,6 @@
    "source": "LinkedIn",
    "location": "Cairo, Cairo, Egypt",
    "posted": "2026-10-05",
-   "note": "",
-   "remote": false,
-   "tags": "",
-   "also": {},
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29"
-  },
-  "72|etic oracle scm consultant graduate program": {
-   "company": 72,
-   "company_name": "PwC ETIC",
-   "title": "ETIC, Oracle SCM Consultant Graduate Program",
-   "url": "https://www.linkedin.com/jobs/view/4475514037",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-10-04",
    "note": "",
    "remote": false,
    "tags": "",
@@ -2348,7 +2286,7 @@
    "company": 105,
    "company_name": "IBM",
    "title": "Data Engineer-Data Platforms-Databricks Internships",
-   "url": "https://www.linkedin.com/jobs/view/4505307474",
+   "url": "https://www.linkedin.com/jobs/view/4505095871",
    "source": "LinkedIn",
    "location": "Giza, Cairo, Egypt",
    "posted": "2026-12-29",
@@ -2356,13 +2294,13 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505095871"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505307474"
    },
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   }
  },
- "last_run": "2026-12-29T18:50:03.669703",
+ "last_run": "2026-12-29T19:30:24.735644",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
@@ -2373,33 +2311,26 @@
   "Careers #75 Schneider Electric: jibe:https://careers.se.com": 8,
   "Careers #131 Henkel: henkel:": 8,
   "Workable board 'data intern'": 5,
-  "LinkedIn companies 1 'trainee'": 1,
   "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 1,
+  "LinkedIn companies 1 'trainee'": 1,
   "LinkedIn companies 1 'summer student'": 1,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 1,
-  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 1,
-  "LinkedIn companies 3 'intern'": 1,
+  "LinkedIn companies 2 'intern'": 1,
   "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 1,
-  "LinkedIn companies 3 'trainee'": 1,
   "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 1,
-  "LinkedIn companies 5 'trainee'": 1,
   "LinkedIn Egypt 'intern'": 1,
-  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 1,
-  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 1,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 1,
   "LinkedIn Egypt 'internship'": 1,
-  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 1,
   "LinkedIn Egypt 'trainee'": 1,
-  "Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa": 1,
   "LinkedIn Egypt 'summer internship'": 1,
-  "Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 1,
   "LinkedIn Egypt 'co-op'": 1,
   "LinkedIn Egypt 'working student'": 1,
-  "LinkedIn Egypt 'artificial intelligence internship'": 1,
-  "LinkedIn Egypt 'NLP intern'": 1
+  "LinkedIn Egypt 'LLM intern'": 1,
+  "LinkedIn Egypt 'remote intern'": 1,
+  "LinkedIn Egypt 'تدريب'": 1
  },
  "news_cursor": 30,
  "resume": {
-  "LinkedIn": "LinkedIn Egypt 'computer vision intern'",
+  "LinkedIn": "LinkedIn Egypt 'متدرب'",
   "Other sources": null
  },
  "remote_checked": {
