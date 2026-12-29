@@ -164,6 +164,7 @@
   "li:4499683955",
   "li:4499819863",
   "li:4499939647",
+  "li:4500072776",
   "li:4500082223",
   "li:4500311934",
   "li:4500851927",
@@ -271,7 +272,17 @@
   "li:4505580185",
   "li:4505580323",
   "li:4505582841",
+  "li:4505587164",
   "li:4505590059",
+  "li:4505822969",
+  "li:4505827926",
+  "li:4505829857",
+  "li:4505833580",
+  "li:4505833584",
+  "li:4505834492",
+  "li:4505836183",
+  "li:4505842199",
+  "li:4505845019",
   "li:4506175873",
   "li:4506630477",
   "li:4506637837",
@@ -287,6 +298,8 @@
   "li:4506844643",
   "li:4506847522",
   "li:4506848292",
+  "li:4506897436",
+  "li:4507010070",
   "nw:2 years, 600 days of coding: how i landed a google internship at 20 - india today",
   "nw:back-to-back rulings block trump's visa cap and cpt crackdown for international students - latin times",
   "nw:before nvidia, kimberly powell was an engineering intern in radiology tech; how she built an 18-year caree - the economi",
@@ -408,6 +421,7 @@
   "x:ededge learning|data analyst intern",
   "x:espace|internship program",
   "x:evolv technology|applied scientist intern cv sensor fusion summer 27",
+  "x:fastai consulting|machine learning engineer intern junior",
   "x:flat6labs|internship program",
   "x:gensyn|research intern",
   "x:india's future investors - money entertainment reality show|software engineer intern",
@@ -488,7 +502,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:lamdax|software development ai qc product ux ui internships": {
    "company": 0,
@@ -531,7 +545,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:bask health|machine learning engineering intern": {
    "company": 0,
@@ -546,7 +560,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "102|technical support engineer intern for people with disabilities ignite program": {
    "company": 102,
@@ -563,7 +577,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4491085462"
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:a-gos|applied ai data science intern": {
    "company": 0,
@@ -593,7 +607,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4491089342"
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic project manager graduate program german speakers": {
    "company": 72,
@@ -610,7 +624,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4487145785"
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic custom development graduate program": {
    "company": 72,
@@ -627,7 +641,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4442852021"
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "107|power system part time internship cairo egypt": {
    "company": 107,
@@ -657,7 +671,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4503742978"
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic microsoft dynamics graduate program german speaker": {
    "company": 72,
@@ -674,7 +688,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4495200078"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic graphic designer graduate program": {
    "company": 72,
@@ -691,7 +705,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4493370327"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic communications and event specialist graduate program": {
    "company": 72,
@@ -708,7 +722,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4493367507"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic sap datasphere graduate program german speaker": {
    "company": 72,
@@ -725,7 +739,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4492081803"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic sap tm graduate program": {
    "company": 72,
@@ -742,7 +756,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4482464836"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic portfolio program management ppm agile practitioner graduate program german speakers": {
    "company": 72,
@@ -759,7 +773,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4479524110"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic risk assurance graduate program": {
    "company": 72,
@@ -776,7 +790,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4475578387"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic oracle scm consultant graduate program": {
    "company": 72,
@@ -793,7 +807,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4475514037"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic oracle technical consultant graduate program": {
    "company": 72,
@@ -810,7 +824,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4459171801"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic ms dynamics crm graduate program german speaker": {
    "company": 72,
@@ -827,7 +841,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4451352255"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic oracle graduate program": {
    "company": 72,
@@ -844,7 +858,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4449681593"
    },
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:digi-tell-co|data analyst intern": {
    "company": 0,
@@ -876,7 +890,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "85|vois eg work experience programme 2027 product management": {
    "company": 85,
@@ -891,7 +905,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "214|software development ai qc product ux ui internships": {
    "company": 214,
@@ -910,7 +924,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4484448664"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:gensyn|research intern": {
    "company": 0,
@@ -925,7 +939,7 @@
    "tags": "Machine Learning Research AI Research Deep Learning Data Science Data Analysis Research Intern Medical Research Academic Research Clinical Research Economics Research Research Scientist PhD Research Research Data Science Research & Development",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:oakode|robotics and software engineering intern remote position fortune 100 brand": {
    "company": 0,
@@ -940,7 +954,7 @@
    "tags": "Robotics Software Engineer Robotics Software Engineer Embedded Software Engineer Developer",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:cirrocraft|product design intern": {
    "company": 0,
@@ -955,7 +969,7 @@
    "tags": "Product Designer UX Designer UI Designer Design",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:bask health|software engineering intern": {
    "company": 0,
@@ -970,7 +984,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:bask health|product engineering intern": {
    "company": 0,
@@ -985,7 +999,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:bask health|frontend engineering intern": {
    "company": 0,
@@ -1000,7 +1014,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:bask health|backend engineering intern": {
    "company": 0,
@@ -1015,7 +1029,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:flat6labs|internship program": {
    "company": 0,
@@ -1032,7 +1046,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4483532522"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "86|vois eg work experience programme 2027 product management": {
    "company": 86,
@@ -1047,7 +1061,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "186|software engineering internship": {
    "company": 186,
@@ -1062,7 +1076,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "87|product owner internship": {
    "company": 87,
@@ -1077,7 +1091,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:coa holding company|it intern": {
    "company": 0,
@@ -1092,7 +1106,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:coa holding company|quality assurance intern": {
    "company": 0,
@@ -1107,7 +1121,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:espace|internship program": {
    "company": 0,
@@ -1122,7 +1136,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:mixel-egypt|digital verification intern": {
    "company": 0,
@@ -1137,7 +1151,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:silvaco inc|digital verification intern": {
    "company": 0,
@@ -1152,7 +1166,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:ppstack|artificial intelligence intern": {
    "company": 0,
@@ -1182,7 +1196,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:unanet|ai builder intern": {
    "company": 0,
@@ -1212,7 +1226,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:sell front|software developer intern full stack ai": {
    "company": 0,
@@ -1242,7 +1256,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:tether.io|machine learning engineer intern 100 remote": {
    "company": 0,
@@ -1257,7 +1271,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:tether.io|machine learning engineer intern 100 remote worldwide": {
    "company": 0,
@@ -1272,22 +1286,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:thinknovaa pvt. ltd.|artificial intelligence intern": {
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Artificial Intelligence Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505575418",
+   "url": "https://www.linkedin.com/jobs/view/4505827926",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:neo tech ai|generative ai intern fresher": {
    "company": 0,
@@ -1308,16 +1322,16 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Machine Learning Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505580323",
+   "url": "https://www.linkedin.com/jobs/view/4505845019",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:talentxm ai|artificial intelligence intern": {
    "company": 0,
@@ -1332,24 +1346,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:xander continental llp|data science intern": {
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505537854",
+   "url": "https://www.linkedin.com/jobs/view/4505833584",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505540803"
-   },
+   "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:zetheta algorithms private limited|data science intern": {
    "company": 0,
@@ -1364,22 +1376,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:thinknovaa|data science intern": {
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505567678",
+   "url": "https://www.linkedin.com/jobs/view/4505822969",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:jobs4panindia|artificial intelligence intern": {
    "company": 0,
@@ -1409,7 +1421,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:johnson & johnson innovative medicine|summer intern statistics decision sciences": {
    "company": 0,
@@ -1424,7 +1436,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:college kaksha|data science intern python machine learning data analytics": {
    "company": 0,
@@ -1454,7 +1466,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:affirm|it engineer intern summer 2027 early career": {
    "company": 0,
@@ -1469,7 +1481,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:zovu|mobile application developer internship remote": {
    "company": 0,
@@ -1484,7 +1496,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:sezzle|software engineer intern": {
    "company": 0,
@@ -1501,7 +1513,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4493645885"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:kodly|junior software engineer iefp internship": {
    "company": 0,
@@ -1516,7 +1528,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:weekday (yc w21)|software engineer intern": {
    "company": 0,
@@ -1531,7 +1543,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:akamai technologies|software engineering intern": {
    "company": 0,
@@ -1546,22 +1558,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:thinknovaa|full stack developer intern": {
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Full Stack Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505577365",
+   "url": "https://www.linkedin.com/jobs/view/4505842199",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:rapidmate|tech intern": {
    "company": 0,
@@ -1576,7 +1588,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:india's future investors - money entertainment reality show|software engineer intern": {
    "company": 0,
@@ -1591,7 +1603,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:affirm|software engineer intern summer 2027 early career": {
    "company": 0,
@@ -1606,7 +1618,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:dexterz technology|full stack web developer intern": {
    "company": 0,
@@ -1636,7 +1648,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:staffline solutions|data analytics intern": {
    "company": 0,
@@ -1653,7 +1665,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4501173500"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:intercept|analytics intelligence co op": {
    "company": 0,
@@ -1683,22 +1695,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:talent to opportunity|data analyst intern": {
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506844643",
+   "url": "https://www.linkedin.com/jobs/view/4506897436",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:talent place consultancy|data analytics intern": {
    "company": 0,
@@ -1713,7 +1725,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:ededge learning|data analyst intern": {
    "company": 0,
@@ -1730,7 +1742,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4505527418"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:ededge groups|data analyst intern": {
    "company": 0,
@@ -1751,22 +1763,22 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Analyst intern",
-   "url": "https://www.linkedin.com/jobs/view/4505535946",
+   "url": "https://www.linkedin.com/jobs/view/4505833580",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:dexterz technology|data analyst intern": {
    "company": 0,
    "company_name": "Dexterz Technology",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505578718",
+   "url": "https://www.linkedin.com/jobs/view/4505587164",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-28",
@@ -1775,22 +1787,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:thinknovaa|data analyst intern": {
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505568669",
+   "url": "https://www.linkedin.com/jobs/view/4505829857",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:neo tech ai|data analyst intern fresher": {
    "company": 0,
@@ -1820,7 +1832,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:red bull new york|2027 internship summer data analytics crm": {
    "company": 0,
@@ -1835,7 +1847,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:college kaksha|data analyst intern sql power bi advanced excel": {
    "company": 0,
@@ -1895,7 +1907,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:red horizon global business|intern ai prompt engineer visual prompt generator": {
    "company": 0,
@@ -1925,7 +1937,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:motional|machine learning intern perception end to end synthetic data vlms": {
    "company": 0,
@@ -1940,7 +1952,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:sony|research intern on generative and protective ai for content creation": {
    "company": 0,
@@ -1955,22 +1967,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:thinknovaa pvt. ltd.|backend developer intern": {
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Backend Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505576402",
+   "url": "https://www.linkedin.com/jobs/view/4505834492",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:jobs4panindia|back end developer intern": {
    "company": 0,
@@ -1985,7 +1997,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:spark+ academia|backend developer intern": {
    "company": 0,
@@ -2000,7 +2012,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:ai startup impact|software engineer intern": {
    "company": 0,
@@ -2030,7 +2042,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:indiekidz gmbh|mandatory voluntary internship unpaid full stack developer agentic for ai saas": {
    "company": 0,
@@ -2045,7 +2057,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:college kaksha|mern stack developer intern mongodb express js react js node js": {
    "company": 0,
@@ -2066,16 +2078,16 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
-   "url": "https://www.linkedin.com/jobs/view/4506847522",
+   "url": "https://www.linkedin.com/jobs/view/4507010070",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-28",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:crisalix s.a|business innovation ai intern 6 months": {
    "company": 0,
@@ -2090,7 +2102,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "206|it service management trainee": {
    "company": 206,
@@ -2107,7 +2119,7 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4506653322"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:college kaksha|data analyst intern python sql data visualization": {
    "company": 0,
@@ -2135,9 +2147,11 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4500072776"
+   },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-27"
+   "last_seen": "2026-12-29"
   },
   "102|microsoft ai for science internship 2026 2027 apply for a research internship in germany or the uk earn up to 5 973 monthly global south opportunities": {
    "company": 102,
@@ -2182,7 +2196,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:neo tech ai|artificial intelligence intern fresher": {
    "company": 0,
@@ -2242,7 +2256,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:krunalkumar shah|python data science intern": {
    "company": 0,
@@ -2302,7 +2316,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:merit & match|python developer intern": {
    "company": 0,
@@ -2317,7 +2331,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic cps project manager graduate program": {
    "company": 72,
@@ -2334,7 +2348,7 @@
     "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD"
    },
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic power platform graduate program": {
    "company": 72,
@@ -2351,7 +2365,7 @@
     "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD"
    },
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic summer internship custom development": {
    "company": 72,
@@ -2368,7 +2382,7 @@
     "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Custom-Development_736100WD"
    },
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic summer internship applied ai": {
    "company": 72,
@@ -2383,7 +2397,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic software testing graduate program": {
    "company": 72,
@@ -2398,7 +2412,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic scrum master graduate program german speaker": {
    "company": 72,
@@ -2415,7 +2429,7 @@
     "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1"
    },
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic sap ivalua graduate program": {
    "company": 72,
@@ -2430,7 +2444,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic cloud engineer german speaker graduate program": {
    "company": 72,
@@ -2445,7 +2459,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic sap successfactors graduate program": {
    "company": 72,
@@ -2460,7 +2474,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic full stack developer german speaker graduate program": {
    "company": 72,
@@ -2475,7 +2489,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic sap successfactors graduate program german speaker": {
    "company": 72,
@@ -2490,7 +2504,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "72|etic cloud engineering intern": {
    "company": 72,
@@ -2505,7 +2519,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
   },
   "x:macroedtech™|ai ml for space applications research internship 2027": {
    "company": 0,
@@ -2537,25 +2551,39 @@
     "LinkedIn": "https://www.linkedin.com/jobs/view/4506844502"
    },
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-29"
+  },
+  "x:fastai consulting|machine learning engineer intern junior": {
+   "company": 0,
+   "company_name": "FastAI Consulting",
+   "title": "Machine Learning Engineer Intern / Junior",
+   "url": "https://www.linkedin.com/jobs/view/4505836183",
+   "source": "LinkedIn",
+   "location": "United States",
+   "posted": "2026-12-29",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29"
   }
  },
- "last_run": "2026-12-28T21:45:52.252311",
+ "last_run": "2026-12-29T04:28:52.440606",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 6,
-  "Workable board 'software intern'": 6,
-  "Workable board 'تدريب'": 6,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 6,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 6,
-  "Careers #131 Henkel: henkel:": 6,
-  "Workable board 'data intern'": 3,
-  "Careers #20 Capgemini Egypt: sf:https://careers.capgemini.com": 1,
-  "Careers #72 PwC ETIC: sf:https://careers.pwc.com": 1,
-  "Careers #128 EY: sf:https://careers.ey.com": 1
+  "Workable board 'AI intern'": 7,
+  "Workable board 'software intern'": 7,
+  "Workable board 'تدريب'": 7,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 7,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 7,
+  "Careers #131 Henkel: henkel:": 7,
+  "Workable board 'data intern'": 4,
+  "LinkedIn companies 2 'trainee'": 1,
+  "LinkedIn Egypt 'data science intern'": 1
  },
- "news_cursor": 95,
+ "news_cursor": 135,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -2563,11 +2591,11 @@
  "remote_checked": {
   "4479188761": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4497123249": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503517410": [
    "not remote",
@@ -2575,7 +2603,7 @@
   ],
   "4505262837": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503527024": [
    "not remote",
@@ -2587,23 +2615,23 @@
   ],
   "4503147156": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4498517796": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503817922": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504711344": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4486948062": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504177510": [
    "unstated",
@@ -2611,11 +2639,11 @@
   ],
   "4499523196": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4497717600": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4489706132": [
    "open",
@@ -2623,39 +2651,39 @@
   ],
   "4494709109": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4489122480": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501052661": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503193769": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4473144547": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503996771": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503996767": [
    "open",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4473140603": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504423737": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505523470": [
    "unstated",
@@ -2667,11 +2695,11 @@
   ],
   "4479300260": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494385970": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4500106666": [
    "not remote",
@@ -2679,7 +2707,7 @@
   ],
   "4468182726": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505520499": [
    "unstated",
@@ -2687,19 +2715,19 @@
   ],
   "4497993980": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4459003367": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494385973": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504989877": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505523304": [
    "unstated",
@@ -2707,27 +2735,27 @@
   ],
   "4502784018": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4460547097": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4460528962": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4499056076": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502134141": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501193524": [
    "not in English",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505503181": [
    "open",
@@ -2735,7 +2763,7 @@
   ],
   "4503866490": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505528280": [
    "unstated",
@@ -2751,11 +2779,11 @@
   ],
   "4493913092": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503423393": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505520479": [
    "unstated",
@@ -2763,11 +2791,11 @@
   ],
   "4498213045": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502802260": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505506959": [
    "unstated",
@@ -2775,67 +2803,67 @@
   ],
   "4467582538": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502591860": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4488649231": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4467584525": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502597569": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4462718150": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502994518": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502763879": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503434524": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4497414756": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503141363": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4500311934": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4491804181": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4492857331": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4476888088": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505210306": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503527028": [
    "not remote",
@@ -2843,7 +2871,7 @@
   ],
   "4493666006": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503522152": [
    "not remote",
@@ -2851,31 +2879,31 @@
   ],
   "4493645885": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4497341646": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4497584386": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4499819863": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4453416357": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504116511": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504939357": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505514781": [
    "unstated",
@@ -2883,47 +2911,47 @@
   ],
   "4497116431": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4479441850": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4498646234": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4499402679": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4498812741": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505297240": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4460537816": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501531980": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4473831083": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4460550016": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4459073264": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4459071669": [
    "not remote",
@@ -2935,11 +2963,11 @@
   ],
   "4502057952": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501181315": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4495321192": [
    "unstated",
@@ -2947,11 +2975,11 @@
   ],
   "4497344617": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501166691": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506639198": [
    "unstated",
@@ -2959,11 +2987,11 @@
   ],
   "4501169778": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505293652": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504910802": [
    "unstated",
@@ -2975,7 +3003,7 @@
   ],
   "4490752816": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505522316": [
    "unstated",
@@ -2983,7 +3011,7 @@
   ],
   "4389461593": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504970604": [
    "unstated",
@@ -2991,7 +3019,7 @@
   ],
   "4506364234": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4498748823": [
    "not remote",
@@ -3003,15 +3031,15 @@
   ],
   "4501173500": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4490756699": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501176371": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505513829": [
    "unstated",
@@ -3023,7 +3051,7 @@
   ],
   "4478707177": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501432856": [
    "unstated",
@@ -3031,15 +3059,15 @@
   ],
   "4501177431": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503288175": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503426930": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505521219": [
    "unstated",
@@ -3047,11 +3075,11 @@
   ],
   "4471786190": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504048463": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505508892": [
    "unstated",
@@ -3059,15 +3087,15 @@
   ],
   "4475127842": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4481262377": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4481262379": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504741306": [
    "open",
@@ -3075,11 +3103,11 @@
   ],
   "4494938888": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4502610684": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504260297": [
    "unstated",
@@ -3087,27 +3115,27 @@
   ],
   "4473810435": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505454171": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506175873": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4471614931": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4492163786": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4497050502": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4498562634": [
    "not remote",
@@ -3115,43 +3143,43 @@
   ],
   "4503207719": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503014331": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501301302": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4464940259": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494439268": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4495463659": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4486325917": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494834586": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501566985": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4492446818": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503520348": [
    "not remote",
@@ -3159,11 +3187,11 @@
   ],
   "4502169984": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504815952": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494427764": [
    "not remote",
@@ -3179,11 +3207,11 @@
   ],
   "4499683955": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494696936": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506634690": [
    "not remote",
@@ -3191,7 +3219,7 @@
   ],
   "4469101600": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4503510807": [
    "not remote",
@@ -3199,7 +3227,7 @@
   ],
   "4375628884": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4494694986": [
    "not remote",
@@ -3211,11 +3239,11 @@
   ],
   "4500851927": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4495784686": [
    "open",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505518359": [
    "unstated",
@@ -3223,15 +3251,15 @@
   ],
   "4489170183": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501270699": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4501948929": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506630477": [
    "unstated",
@@ -3243,11 +3271,11 @@
   ],
   "4494304840": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4496930052": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505977351": [
    "not in English",
@@ -3255,7 +3283,7 @@
   ],
   "4506655273": [
    "limited to another country",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505515928": [
    "open",
@@ -3271,7 +3299,7 @@
   ],
   "4505527418": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4490766200": [
    "not remote",
@@ -3287,15 +3315,15 @@
   ],
   "4503152023": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4500082223": [
    "unstated",
-   "2026-12-27"
+   "2026-12-29"
   ],
   "4498567318": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505528331": [
    "unstated",
@@ -3327,7 +3355,7 @@
   ],
   "4496301059": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505514764": [
    "unstated",
@@ -3359,7 +3387,7 @@
   ],
   "4505266792": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504759226": [
    "open",
@@ -3367,15 +3395,15 @@
   ],
   "4504780093": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504756688": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504753445": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505552190": [
    "unstated",
@@ -3411,7 +3439,7 @@
   ],
   "4504781040": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505537680": [
    "unstated",
@@ -3435,7 +3463,7 @@
   ],
   "4504761607": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505580185": [
    "unstated",
@@ -3447,11 +3475,11 @@
   ],
   "4504766391": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504289562": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505559948": [
    "unstated",
@@ -3467,7 +3495,7 @@
   ],
   "4504761013": [
    "open",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4504758531": [
    "not remote",
@@ -3479,7 +3507,7 @@
   ],
   "4504794330": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505566674": [
    "unstated",
@@ -3491,11 +3519,11 @@
   ],
   "4504763840": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506692802": [
    "not in English",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505575418": [
    "unstated",
@@ -3511,7 +3539,7 @@
   ],
   "4505578436": [
    "open",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505567678": [
    "unstated",
@@ -3519,15 +3547,15 @@
   ],
   "4505590059": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506843552": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506844502": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505577365": [
    "unstated",
@@ -3551,7 +3579,7 @@
   ],
   "4468188069": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505576402": [
    "unstated",
@@ -3559,19 +3587,83 @@
   ],
   "4505573833": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4505006323": [
    "not remote",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506848292": [
    "unstated",
-   "2026-12-28"
+   "2026-12-29"
   ],
   "4506847522": [
    "unstated",
    "2026-12-28"
+  ],
+  "4505837157": [
+   "limited to another country",
+   "2026-12-29"
+  ],
+  "4505827926": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505845019": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505833584": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505836183": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505822969": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505824795": [
+   "limited to another country",
+   "2026-12-29"
+  ],
+  "4505842199": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4506897436": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505833580": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4505587164": [
+   "open",
+   "2026-12-29"
+  ],
+  "4505829857": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4500072776": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4504767231": [
+   "not remote",
+   "2026-12-29"
+  ],
+  "4505834492": [
+   "unstated",
+   "2026-12-29"
+  ],
+  "4507010070": [
+   "unstated",
+   "2026-12-29"
   ]
  },
  "unsent": []
