@@ -2,9 +2,9 @@ name: Hourly internship check
 
 on:
   schedule:
-    # Twice an hour at quiet minutes: GitHub often skips scheduled runs at the top of
-    # the hour when it is busy, so two slots per hour still give roughly hourly checks.
-    - cron: "7,37 * * * *"
+    # Once an hour at a quiet minute: GitHub often skips scheduled runs at the
+    # top of the hour when it is busy.
+    - cron: "23 * * * *"
   workflow_dispatch: {}   # "Run workflow" button for a manual run
 
 # Security notes
