@@ -685,7 +685,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4485956574"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4487145785"
    },
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-30"
@@ -816,9 +816,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4479524110"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -934,7 +932,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -967,7 +965,7 @@
    "tags": "",
    "also": {
     "Himalayas": "https://himalayas.app/companies/lamdax/jobs/software-development-ai-qc-product-ux-ui-internships",
-    "Workable": "https://jobs.workable.com/view/2jsHFckccYQxntEQVmW1uk/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-egypt-at-lamdax",
+    "Workable": "https://jobs.workable.com/view/seRgPsDpTNH2SRwohtLmh4/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-cairo-at-lamdax",
     "LinkedIn": "https://www.linkedin.com/jobs/view/4484448664"
    },
    "first_seen": "2026-12-27",
@@ -2429,7 +2427,7 @@
    "company": 105,
    "company_name": "IBM",
    "title": "Data Engineer-Data Platforms-Databricks Internships",
-   "url": "https://www.linkedin.com/jobs/view/4505095871",
+   "url": "https://www.linkedin.com/jobs/view/4505307474",
    "source": "LinkedIn",
    "location": "Giza, Cairo, Egypt",
    "posted": "2026-12-29",
@@ -2437,7 +2435,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505301672"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505095871"
    },
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-30"
@@ -2826,31 +2824,35 @@
    "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T08:57:08.920872",
+ "last_run": "2026-12-30T09:40:54.049485",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 23,
-  "Workable board 'software intern'": 23,
-  "Workable board 'تدريب'": 23,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 23,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 23,
-  "Careers #131 Henkel: henkel:": 23,
-  "Workable board 'data intern'": 20,
-  "LinkedIn companies 2 'summer student'": 4,
-  "LinkedIn Egypt 'trainee'": 4,
-  "LinkedIn Egypt 'co-op'": 4,
-  "LinkedIn Egypt 'intern'": 3,
-  "LinkedIn companies 3 'summer student'": 2,
-  "LinkedIn Egypt 'internship'": 2,
-  "LinkedIn Egypt 'summer internship'": 2,
-  "LinkedIn Egypt 'student'": 2,
-  "LinkedIn companies 2 'intern'": 1,
-  "LinkedIn companies 4 'intern'": 1
+  "Workable board 'AI intern'": 24,
+  "Workable board 'software intern'": 24,
+  "Workable board 'تدريب'": 24,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 24,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 24,
+  "Careers #131 Henkel: henkel:": 24,
+  "Workable board 'data intern'": 21,
+  "LinkedIn Egypt 'trainee'": 5,
+  "LinkedIn Egypt 'co-op'": 5,
+  "LinkedIn Egypt 'intern'": 4,
+  "LinkedIn companies 3 'summer student'": 3,
+  "LinkedIn Egypt 'internship'": 3,
+  "LinkedIn Egypt 'student'": 3,
+  "LinkedIn companies 2 'intern'": 2,
+  "LinkedIn companies 1 'intern'": 1,
+  "LinkedIn companies 1 'trainee'": 1,
+  "LinkedIn companies 1 'summer student'": 1,
+  "LinkedIn companies 3 'intern'": 1,
+  "LinkedIn companies 5 'summer student'": 1,
+  "LinkedIn Egypt 'working student'": 1,
+  "LinkedIn Egypt 'AI intern'": 1
  },
- "news_cursor": 50,
+ "news_cursor": 90,
  "resume": {
-  "LinkedIn": null,
+  "LinkedIn": "LinkedIn Egypt 'artificial intelligence internship'",
   "Other sources": null
  },
  "remote_checked": {
