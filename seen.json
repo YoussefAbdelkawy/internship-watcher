@@ -300,6 +300,7 @@
   "li:4505881870",
   "li:4505883363",
   "li:4505886226",
+  "li:4505890031",
   "li:4505891181",
   "li:4506175873",
   "li:4506223205",
@@ -894,7 +895,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -1511,15 +1512,15 @@
    "company": 0,
    "company_name": "Sezzle",
    "title": "Software Engineer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4493666006",
+   "url": "https://www.linkedin.com/jobs/view/4493645885",
    "source": "LinkedIn",
-   "location": "Lima, Peru",
+   "location": "Bogota, D.C., Capital District, Colombia",
    "posted": "2026-12-15",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493645885"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493666006"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -1997,7 +1998,7 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505886226",
+   "url": "https://www.linkedin.com/jobs/view/4505890031",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-29",
@@ -2359,15 +2360,15 @@
    "company": 0,
    "company_name": "Trinzic",
    "title": "Software Application Developer Intern for GOES-R Series Satellites",
-   "url": "https://www.linkedin.com/jobs/view/4506848292",
+   "url": "https://www.linkedin.com/jobs/view/4506844502",
    "source": "LinkedIn",
-   "location": "Silver Spring, MD",
+   "location": "Houston, TX",
    "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506844502"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506848292"
    },
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-30"
@@ -2445,9 +2446,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495200078"
-   },
+   "also": {},
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-30"
   },
@@ -2700,31 +2699,37 @@
    "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T02:40:51.861169",
+ "last_run": "2026-12-30T03:40:32.313052",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 16,
-  "Workable board 'software intern'": 16,
-  "Workable board 'تدريب'": 16,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 16,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 16,
-  "Careers #131 Henkel: henkel:": 16,
-  "Workable board 'data intern'": 13,
+  "Workable board 'AI intern'": 17,
+  "Workable board 'software intern'": 17,
+  "Workable board 'تدريب'": 17,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 17,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 17,
+  "Careers #131 Henkel: henkel:": 17,
+  "Workable board 'data intern'": 14,
   "LinkedIn Egypt 'business intelligence intern'": 3,
   "LinkedIn Egypt 'remote intern'": 2,
-  "LinkedIn companies 1 'summer student'": 1,
-  "LinkedIn companies 2 'intern'": 1,
-  "LinkedIn companies 4 'intern'": 1,
-  "LinkedIn Egypt 'intern'": 1,
+  "LinkedIn companies 1 'summer student'": 2,
+  "LinkedIn companies 2 'intern'": 2,
+  "LinkedIn companies 4 'intern'": 2,
   "LinkedIn Egypt 'تدريب'": 1,
   "LinkedIn remote 'remote software engineer intern'": 1,
   "LinkedIn remote 'remote data analyst intern'": 1,
-  "LinkedIn remote 'remote computer vision intern'": 1
+  "LinkedIn companies 1 'intern'": 1,
+  "LinkedIn companies 3 'trainee'": 1,
+  "LinkedIn Egypt 'internship'": 1,
+  "LinkedIn Egypt 'trainee'": 1,
+  "LinkedIn Egypt 'student'": 1,
+  "LinkedIn Egypt 'co-op'": 1,
+  "LinkedIn Egypt 'working student'": 1,
+  "LinkedIn Egypt 'artificial intelligence internship'": 1
  },
- "news_cursor": 60,
+ "news_cursor": 100,
  "resume": {
-  "LinkedIn": "LinkedIn remote 'remote computer vision intern'",
+  "LinkedIn": "LinkedIn Egypt 'business intelligence intern'",
   "Other sources": null
  },
  "remote_checked": {
@@ -3638,7 +3643,7 @@
   ],
   "4504758531": [
    "not remote",
-   "2026-12-29"
+   "2026-12-30"
   ],
   "4505548303": [
    "unstated",
@@ -3942,6 +3947,10 @@
   ],
   "4501199246": [
    "limited to another country",
+   "2026-12-30"
+  ],
+  "4505890031": [
+   "unstated",
    "2026-12-30"
   ]
  },
