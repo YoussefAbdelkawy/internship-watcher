@@ -314,6 +314,7 @@
   "li:4506238380",
   "li:4506246061",
   "li:4506277682",
+  "li:4506278978",
   "li:4506281872",
   "li:4506281879",
   "li:4506283748",
@@ -740,9 +741,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493370327"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -757,9 +756,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493367507"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -808,9 +805,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4479524110"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -825,9 +820,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4475578387"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -842,9 +835,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4475514037"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -918,7 +909,7 @@
    "company": 105,
    "company_name": "IBM",
    "title": "Package Consultant-SAP HANA SCM SD Internship",
-   "url": "https://www.linkedin.com/jobs/view/4504731563",
+   "url": "https://www.linkedin.com/jobs/view/4504744101",
    "source": "LinkedIn",
    "location": "Giza, Cairo, Egypt",
    "posted": "2026-12-27",
@@ -926,7 +917,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504731563"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -1802,7 +1793,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Analyst intern",
-   "url": "https://www.linkedin.com/jobs/view/4506283748",
+   "url": "https://www.linkedin.com/jobs/view/4506278978",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-30",
@@ -2429,7 +2420,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505095871"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505301672"
    },
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-30"
@@ -2788,35 +2779,38 @@
    "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T07:41:12.685500",
+ "last_run": "2026-12-30T08:21:33.710488",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 21,
-  "Workable board 'software intern'": 21,
-  "Workable board 'تدريب'": 21,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 21,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 21,
-  "Careers #131 Henkel: henkel:": 21,
-  "Workable board 'data intern'": 18,
-  "LinkedIn Egypt 'تدريب'": 4,
-  "LinkedIn companies 2 'summer student'": 2,
-  "LinkedIn Egypt 'trainee'": 2,
-  "LinkedIn Egypt 'co-op'": 2,
+  "Workable board 'AI intern'": 22,
+  "Workable board 'software intern'": 22,
+  "Workable board 'تدريب'": 22,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 22,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 22,
+  "Careers #131 Henkel: henkel:": 22,
+  "Workable board 'data intern'": 19,
+  "LinkedIn Egypt 'تدريب'": 5,
+  "LinkedIn companies 2 'summer student'": 3,
+  "LinkedIn Egypt 'trainee'": 3,
+  "LinkedIn Egypt 'co-op'": 3,
   "LinkedIn Egypt 'working student'": 2,
-  "LinkedIn Egypt 'backend intern'": 1,
-  "LinkedIn companies 1 'summer student'": 1,
-  "LinkedIn companies 3 'trainee'": 1,
-  "LinkedIn companies 4 'intern'": 1,
-  "LinkedIn companies 5 'intern'": 1,
-  "LinkedIn companies 5 'trainee'": 1,
-  "LinkedIn Egypt 'intern'": 1,
+  "LinkedIn Egypt 'backend intern'": 2,
+  "LinkedIn Egypt 'intern'": 2,
   "LinkedIn Egypt 'NLP intern'": 1,
-  "LinkedIn Egypt 'software engineer intern'": 1
+  "LinkedIn Egypt 'software engineer intern'": 1,
+  "LinkedIn Egypt 'generative AI intern'": 1,
+  "LinkedIn Egypt 'remote intern'": 1,
+  "LinkedIn Egypt 'متدرب'": 1,
+  "LinkedIn remote 'remote LLM NLP intern'": 1,
+  "LinkedIn companies 3 'summer student'": 1,
+  "LinkedIn Egypt 'internship'": 1,
+  "LinkedIn Egypt 'summer internship'": 1,
+  "LinkedIn Egypt 'student'": 1
  },
- "news_cursor": 115,
+ "news_cursor": 10,
  "resume": {
-  "LinkedIn": "LinkedIn Egypt 'backend intern'",
+  "LinkedIn": "LinkedIn Egypt 'working student'",
   "Other sources": null
  },
  "remote_checked": {
@@ -2934,7 +2928,7 @@
   ],
   "4500106666": [
    "not remote",
-   "2026-12-29"
+   "2026-12-30"
   ],
   "4468182726": [
    "limited to another country",
@@ -3666,7 +3660,7 @@
   ],
   "4491816229": [
    "not remote",
-   "2026-12-28"
+   "2026-12-30"
   ],
   "4504781040": [
    "not remote",
@@ -4157,6 +4151,10 @@
    "2026-12-30"
   ],
   "4506502390": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506278978": [
    "unstated",
    "2026-12-30"
   ]
