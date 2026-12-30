@@ -1,4 +1,4 @@
-Self-check 2026-12-30 19:58
+Self-check 2026-12-30 20:06
 
   raw  kept  source
     0     0  LinkedIn companies 1 'intern'   FAILED: HTTP 429 (rate limited)
@@ -7,11 +7,11 @@ Self-check 2026-12-30 19:58
     0     0  LinkedIn companies 1 'trainee'   FAILED: HTTP 429 (rate limited)
     9     2  Himalayas remote 'internship' Egypt
     0     0  Himalayas remote 'internship' anywhere
-    1     0  Himalayas remote 'trainee' Egypt
     0     0  LinkedIn companies 1 'summer student'   FAILED: HTTP 429 (rate limited)
+    1     0  Himalayas remote 'trainee' Egypt
     0     0  Himalayas remote 'trainee' anywhere
-   45     6  Workable board 'intern'
-   37     8  Workable board 'internship'
+   46     6  Workable board 'intern'
+   36     8  Workable board 'internship'
    15     1  Workable board 'trainee'
     0     0  Workable board 'summer'
    49     2  Workable board 'student'
@@ -61,61 +61,61 @@ Self-check 2026-12-30 19:58
    11     0  Careers #207 Infomineo: https://apply.workable.com/infomineo
    10     1  Careers #214 Lamdax: https://apply.workable.com/lamdax
    28     0  Careers #221 Integrant: https://apply.workable.com/integrant
-    0     0  News #56 Karm
-    0     0  News #57 Kayan Group
-    0     0  News #58 Kraft Heinz
-    0     0  News #59 Lime Consumer Finance
-    0     0  News #60 Loynova Commercial & Design
-    0     0  News #61 Money Fellows
-    0     0  News #62 Mountain View
-    0     0  News #63 NARA
-    1     0  News #64 National Bank of Egypt
-    0     0  News #65 Nations of Sky
-    0     0  News #66 Nawy Real Estate
-    0     0  News #67 Orange Egypt
-    0     0  News #68 Palma
-    0     0  News #69 Parkville
-    0     0  News #70 PepsiCo
-    0     0  News #71 Prime Group
-    0     0  News #72 PwC ETIC
-    0     0  News #73 Rasha Pasha Studio
-    0     0  News #74 Saint-Gobain
-    0     0  News #75 Schneider Electric
-    0     0  News #76 Shehab Engineering
-    0     0  News #77 SHM Industries
-    0     0  News #78 Simon-Kucher Engine
-    0     0  News #79 SMG
-    0     0  News #80 STM.Studio
-    0     0  News #81 Tanmeyah
-    0     0  News #82 The Address Investments
-    0     0  News #83 German-Arab Chamber of Industry and Commerce (AHK)
-    0     0  News #84 United ATS
-    0     0  News #85 Vodafone Egypt
-    0     0  News #86 _VOIS
-    0     0  News #87 Waffarha
-    0     0  News #88 Waldorf Astoria Cairo Heliopolis
-    0     0  News #89 ZWorld Holding
-   26     0  News #102 Microsoft
-   13     0  News #105 IBM
-    3     0  News #107 Siemens (incl. Siemens EDA / Digital Industries Software)
-    0     0  News #108 Valeo
-    0     0  News #112 Synopsys
-    0     0  News #150 Instabug
+    0     0  News #151 Fawry
+    0     0  News #152 Paymob
+    0     0  News #153 valU
+    0     0  News #154 MNT-Halan
+    0     0  News #155 Swvl
+    0     0  News #156 Breadfast
+    0     0  News #159 Thndr
+    0     0  News #160 Khazna
+    0     0  News #161 Synapse Analytics
+    0     0  News #162 Brightskies
+    0     0  News #164 Giza Systems
+    0     0  News #166 ITWorx
+    0     0  News #167 Sumerge
+    0     0  News #169 InstaDeep
+    0     0  News #170 elmenus
+    0     0  News #174 Bosta
+    0     0  News #177 Avelabs
+    0     0  News #178 Applied Innovation Center (AIC)
+    0     0  News #179 Lucidya
+    0     0  News #180 Valify
+    0     0  News #181 Intixel
+    0     0  News #182 Rology
+    0     0  News #200 Intella
+    0     0  News #201 Sarmad
+    0     0  News #202 AlgoDriven
+    0     0  News #203 Jadeer
+    0     0  News #204 Centro CDX
+    0     0  News #205 Mondia
+    0     0  News #206 Smart Technology Solutions
+    0     0  News #207 Infomineo
+    0     0  News #208 Kasha
+    1     0  News #209 AIS (Advanced Integrated Systems)
+    0     0  News #210 PaxeraHealth
+    1     0  News #211 SDG Group
+    0     0  News #212 Marketeers Research
+    0     0  News #213 FlairsTech
+    0     0  News #214 Lamdax
+    0     0  News #215 Modern Telecom Systems
+    0     0  News #216 Systems Limited
+    0     0  News #217 Property Finder
 
 Problems:
-LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 4 runs in a row]
-LinkedIn companies 1 'trainee': HTTP 429 (rate limited) [FAILING: 6 runs in a row]
-LinkedIn companies 1 'summer student': HTTP 429 (rate limited) [FAILING: 5 runs in a row]
+LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 5 runs in a row]
+LinkedIn companies 1 'trainee': HTTP 429 (rate limited) [FAILING: 7 runs in a row]
+LinkedIn companies 1 'summer student': HTTP 429 (rate limited) [FAILING: 6 runs in a row]
 LinkedIn: 45 of 48 searches not done (LinkedIn is blocking); they go first next run
-Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 35 runs in a row]
-Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 35 runs in a row]
-Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 32 runs in a row]
-Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 35 runs in a row]
-Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 35 runs in a row]
-Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 35 runs in a row]
-Careers #131 Henkel: henkel:: HTTPError: HTTP Error 400: Bad Request [FAILING: 35 runs in a row]
+Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 36 runs in a row]
+Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 36 runs in a row]
+Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 33 runs in a row]
+Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 36 runs in a row]
+Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 36 runs in a row]
+Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 36 runs in a row]
+Careers #131 Henkel: henkel:: HTTPError: HTTP Error 400: Bad Request [FAILING: 36 runs in a row]
 
-Internship titles filtered out (45):
+Internship titles filtered out (44):
   [The Studio] Graduate Sales & Supply Chain Intern  <- Himalayas: not an internship, or not open to Egypt
   [Linah Group] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
   [Company] Events Design Intern (2D/3D)  <- not a CS / AI title
@@ -156,7 +156,6 @@ Internship titles filtered out (45):
   [Amazon / AWS] 2027 WHS Intern  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Area Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
-  [Siemens (incl. Siemens EDA / Digital Industries Software)] Students find success in Siemens Financial Leadership Development Program internships - Salve Regina University  <- not a CS / AI title, or an excluded word
   [Lucidya] Activations and amp Campaigns Intern  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lamdax] Marketing Internship in Riyadh - Unpaid  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not in Egypt (Saudi Arabia)
