@@ -217,6 +217,7 @@
   "li:4505301064",
   "li:4505301672",
   "li:4505307474",
+  "li:4505358049",
   "li:4505500361",
   "li:4505503181",
   "li:4505504642",
@@ -279,6 +280,7 @@
   "li:4505582841",
   "li:4505587164",
   "li:4505590059",
+  "li:4505818988",
   "li:4505822969",
   "li:4505827926",
   "li:4505829857",
@@ -330,6 +332,10 @@
   "li:4506298317",
   "li:4506299251",
   "li:4506500244",
+  "li:4506502312",
+  "li:4506502390",
+  "li:4506506382",
+  "li:4506512050",
   "li:4506630477",
   "li:4506637837",
   "li:4506639198",
@@ -472,6 +478,7 @@
   "x:digi-tell-co|data analyst intern",
   "x:diskuto|ai engineering intern",
   "x:ededge groups|data analyst intern",
+  "x:ededge groups|data science intern",
   "x:ededge learning|data analyst intern",
   "x:espace|internship program",
   "x:evolv technology|applied scientist intern cv sensor fusion summer 27",
@@ -543,6 +550,8 @@
   "x:truveta|ml phd intern llms generative ai",
   "x:unanet|ai builder intern",
   "x:weekday (yc w21)|software engineer intern",
+  "x:weskill|artificial intelligence intern",
+  "x:weskill|machine learning intern",
   "x:xander continental llp|data analyst intern",
   "x:xander continental llp|data science intern",
   "x:zetheta algorithms private limited|data science intern",
@@ -731,7 +740,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493370327"
+   },
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -746,7 +757,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4493367507"
+   },
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -1757,15 +1770,15 @@
    "company": 0,
    "company_name": "Ededge Learning",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505293652",
+   "url": "https://www.linkedin.com/jobs/view/4505856193",
    "source": "LinkedIn",
-   "location": "United Kingdom",
-   "posted": "2026-12-26",
+   "location": "European Union",
+   "posted": "2026-12-29",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505856193"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505818988"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -1894,16 +1907,16 @@
    "company": 0,
    "company_name": "MedTourEasy Bengaluru",
    "title": "Data Analyst Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4506225101",
+   "url": "https://www.linkedin.com/jobs/view/4506502312",
    "source": "LinkedIn",
    "location": "United Arab Emirates",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "x:macroedtech™|agentic ai research development intern": {
    "company": 0,
@@ -2515,16 +2528,16 @@
    "company": 0,
    "company_name": "MedTourEasy Jaipur",
    "title": "Data Analytics Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4506223205",
+   "url": "https://www.linkedin.com/jobs/view/4506502390",
    "source": "LinkedIn",
    "location": "United Arab Emirates",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-30"
   },
   "72|etic cps project manager graduate program": {
    "company": 72,
@@ -2728,35 +2741,82 @@
    "also": {},
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
+  },
+  "x:weskill|machine learning intern": {
+   "company": 0,
+   "company_name": "Weskill",
+   "title": "Machine Learning Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506512050",
+   "source": "LinkedIn",
+   "location": "Pune District, Maharashtra, India",
+   "posted": "2026-12-30",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  "x:weskill|artificial intelligence intern": {
+   "company": 0,
+   "company_name": "Weskill",
+   "title": "Artificial Intelligence Intern",
+   "url": "https://www.linkedin.com/jobs/view/4505358049",
+   "source": "LinkedIn",
+   "location": "Indore, Madhya Pradesh, India",
+   "posted": "2026-12-30",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  "x:ededge groups|data science intern": {
+   "company": 0,
+   "company_name": "Ededge Groups",
+   "title": "Data Science Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506506382",
+   "source": "LinkedIn",
+   "location": "United Kingdom",
+   "posted": "2026-12-30",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T06:40:16.884237",
+ "last_run": "2026-12-30T07:41:12.685500",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 20,
-  "Workable board 'software intern'": 20,
-  "Workable board 'تدريب'": 20,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 20,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 20,
-  "Careers #131 Henkel: henkel:": 20,
-  "Workable board 'data intern'": 17,
+  "Workable board 'AI intern'": 21,
+  "Workable board 'software intern'": 21,
+  "Workable board 'تدريب'": 21,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 21,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 21,
+  "Careers #131 Henkel: henkel:": 21,
+  "Workable board 'data intern'": 18,
   "LinkedIn Egypt 'تدريب'": 4,
-  "LinkedIn companies 2 'intern'": 2,
-  "LinkedIn companies 3 'summer student'": 2,
-  "LinkedIn companies 2 'summer student'": 1,
-  "LinkedIn companies 4 'summer student'": 1,
-  "LinkedIn Egypt 'trainee'": 1,
-  "LinkedIn Egypt 'summer internship'": 1,
-  "LinkedIn Egypt 'co-op'": 1,
-  "LinkedIn Egypt 'working student'": 1,
-  "LinkedIn Egypt 'AI intern'": 1,
-  "LinkedIn Egypt 'artificial intelligence internship'": 1,
-  "LinkedIn Egypt 'backend intern'": 1
+  "LinkedIn companies 2 'summer student'": 2,
+  "LinkedIn Egypt 'trainee'": 2,
+  "LinkedIn Egypt 'co-op'": 2,
+  "LinkedIn Egypt 'working student'": 2,
+  "LinkedIn Egypt 'backend intern'": 1,
+  "LinkedIn companies 1 'summer student'": 1,
+  "LinkedIn companies 3 'trainee'": 1,
+  "LinkedIn companies 4 'intern'": 1,
+  "LinkedIn companies 5 'intern'": 1,
+  "LinkedIn companies 5 'trainee'": 1,
+  "LinkedIn Egypt 'intern'": 1,
+  "LinkedIn Egypt 'NLP intern'": 1,
+  "LinkedIn Egypt 'software engineer intern'": 1
  },
- "news_cursor": 75,
+ "news_cursor": 115,
  "resume": {
-  "LinkedIn": "LinkedIn Egypt 'متدرب'",
+  "LinkedIn": "LinkedIn Egypt 'backend intern'",
   "Other sources": null
  },
  "remote_checked": {
@@ -4069,6 +4129,34 @@
    "2026-12-30"
   ],
   "4506295360": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506512050": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4505358049": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4507341740": [
+   "not remote",
+   "2026-12-30"
+  ],
+  "4506506382": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4505818988": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506502312": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506502390": [
    "unstated",
    "2026-12-30"
   ]
