@@ -345,6 +345,7 @@
   "li:4506506382",
   "li:4506508688",
   "li:4506508932",
+  "li:4506510924",
   "li:4506511592",
   "li:4506512050",
   "li:4506514721",
@@ -779,7 +780,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
   },
@@ -811,8 +814,8 @@
    "tags": "",
    "also": {
     "Himalayas": "https://himalayas.app/companies/lamdax/jobs/software-development-ai-qc-product-ux-ui-internships",
-    "Workable": "https://jobs.workable.com/view/seRgPsDpTNH2SRwohtLmh4/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-cairo-at-lamdax",
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4484448664"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4484448664",
+    "Workable": "https://jobs.workable.com/view/2jsHFckccYQxntEQVmW1uk/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-egypt-at-lamdax"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -933,7 +936,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4483532522"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
   },
@@ -1241,7 +1246,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506294155",
+   "url": "https://www.linkedin.com/jobs/view/4506281879",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-30",
@@ -1550,7 +1555,9 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4501173500"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
   },
@@ -1875,7 +1882,7 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506529198",
+   "url": "https://www.linkedin.com/jobs/view/4506510924",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-30",
@@ -2244,7 +2251,9 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506844502"
+   },
    "first_seen": "2026-12-28",
    "last_seen": "2026-12-30"
   },
@@ -2274,7 +2283,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505307474"
+   },
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-30"
   },
@@ -2504,17 +2515,17 @@
    "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T17:30:10.676169",
+ "last_run": "2026-12-30T18:40:39.000582",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 32,
-  "Workable board 'software intern'": 32,
-  "Workable board 'تدريب'": 32,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 32,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 32,
-  "Careers #131 Henkel: henkel:": 32,
-  "Workable board 'data intern'": 29,
+  "Workable board 'AI intern'": 33,
+  "Workable board 'software intern'": 33,
+  "Workable board 'تدريب'": 33,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 33,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 33,
+  "Careers #131 Henkel: henkel:": 33,
+  "Workable board 'data intern'": 30,
   "LinkedIn Egypt 'trainee'": 10,
   "LinkedIn Egypt 'co-op'": 10,
   "LinkedIn Egypt 'intern'": 9,
@@ -2522,55 +2533,58 @@
   "LinkedIn Egypt 'internship'": 8,
   "LinkedIn Egypt 'student'": 8,
   "LinkedIn Egypt 'working student'": 6,
-  "LinkedIn Egypt 'artificial intelligence internship'": 6,
-  "LinkedIn Egypt 'backend intern'": 5,
-  "LinkedIn Egypt 'remote intern'": 5,
-  "LinkedIn Egypt 'تدريب'": 5,
-  "LinkedIn Egypt 'متدرب'": 5,
-  "LinkedIn remote 'remote data science intern'": 5,
-  "LinkedIn companies 2 'trainee'": 5,
+  "LinkedIn Egypt 'artificial intelligence internship'": 7,
+  "LinkedIn Egypt 'backend intern'": 6,
+  "LinkedIn Egypt 'remote intern'": 6,
+  "LinkedIn Egypt 'تدريب'": 6,
+  "LinkedIn Egypt 'متدرب'": 6,
+  "LinkedIn remote 'remote data science intern'": 6,
+  "LinkedIn companies 2 'trainee'": 6,
   "LinkedIn Egypt 'summer internship'": 5,
-  "LinkedIn Egypt 'data engineer intern'": 4,
-  "LinkedIn Egypt 'software engineer intern'": 4,
-  "LinkedIn Egypt 'business intelligence intern'": 4,
-  "LinkedIn remote 'remote LLM NLP intern'": 4,
+  "LinkedIn Egypt 'data engineer intern'": 5,
+  "LinkedIn Egypt 'software engineer intern'": 5,
+  "LinkedIn Egypt 'business intelligence intern'": 5,
+  "LinkedIn remote 'remote LLM NLP intern'": 5,
   "LinkedIn companies 3 'trainee'": 4,
   "LinkedIn companies 5 'intern'": 4,
-  "LinkedIn remote 'remote machine learning intern'": 3,
-  "LinkedIn remote 'remote backend developer intern'": 3,
-  "LinkedIn companies 1 'trainee'": 3,
+  "LinkedIn remote 'remote machine learning intern'": 4,
+  "LinkedIn remote 'remote backend developer intern'": 4,
+  "LinkedIn companies 1 'trainee'": 4,
   "LinkedIn companies 4 'trainee'": 3,
-  "LinkedIn Egypt 'AI intern'": 4,
-  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 3,
-  "LinkedIn Egypt 'data analyst intern'": 2,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 3,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 3,
-  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 3,
-  "LinkedIn Egypt 'generative AI intern'": 2,
-  "LinkedIn remote 'remote data analyst intern'": 2,
-  "LinkedIn companies 1 'summer student'": 2,
-  "LinkedIn companies 2 'summer student'": 2,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 2,
+  "LinkedIn Egypt 'AI intern'": 5,
+  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 4,
+  "LinkedIn Egypt 'data analyst intern'": 3,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 4,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 4,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 4,
+  "LinkedIn Egypt 'generative AI intern'": 3,
+  "LinkedIn remote 'remote data analyst intern'": 3,
+  "LinkedIn companies 1 'summer student'": 3,
+  "LinkedIn companies 2 'summer student'": 3,
+  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 3,
   "LinkedIn companies 5 'trainee'": 2,
   "LinkedIn Egypt 'machine learning intern'": 2,
-  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 2,
-  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 2,
-  "LinkedIn Egypt 'data science intern'": 2,
-  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 2,
-  "LinkedIn Egypt 'NLP intern'": 1,
-  "Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa": 2,
-  "Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 2,
-  "LinkedIn Egypt 'LLM intern'": 1,
-  "LinkedIn remote 'remote software engineer intern'": 1,
-  "LinkedIn remote 'remote computer vision intern'": 1,
-  "LinkedIn remote 'work from anywhere internship AI'": 1,
-  "LinkedIn companies 1 'intern'": 1,
-  "LinkedIn companies 2 'intern'": 1,
-  "LinkedIn companies 4 'summer student'": 1
+  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 3,
+  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 3,
+  "LinkedIn Egypt 'data science intern'": 3,
+  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 3,
+  "LinkedIn Egypt 'NLP intern'": 2,
+  "LinkedIn Egypt 'LLM intern'": 2,
+  "LinkedIn remote 'remote software engineer intern'": 2,
+  "LinkedIn remote 'remote computer vision intern'": 2,
+  "LinkedIn remote 'work from anywhere internship AI'": 2,
+  "LinkedIn companies 1 'intern'": 2,
+  "LinkedIn companies 4 'summer student'": 1,
+  "LinkedIn Egypt 'deep learning intern'": 1,
+  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 1,
+  "LinkedIn Egypt 'computer vision intern'": 1,
+  "Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External": 1,
+  "LinkedIn remote 'remote AI intern'": 1,
+  "LinkedIn companies 3 'intern'": 1
  },
- "news_cursor": 120,
+ "news_cursor": 15,
  "resume": {
-  "LinkedIn": "LinkedIn Egypt 'AI intern'",
+  "LinkedIn": "LinkedIn companies 3 'trainee'",
   "Other sources": null
  },
  "remote_checked": {
@@ -3288,7 +3302,7 @@
   ],
   "4490766200": [
    "not remote",
-   "2026-12-28"
+   "2026-12-30"
   ],
   "4505532086": [
    "unstated",
@@ -4015,6 +4029,10 @@
    "2026-12-30"
   ],
   "4505372443": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506510924": [
    "unstated",
    "2026-12-30"
   ]
