@@ -731,9 +731,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493370327"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -748,9 +746,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4493367507"
-   },
+   "also": {},
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
@@ -917,7 +913,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -2466,9 +2462,7 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4495200078"
-   },
+   "also": {},
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-30"
   },
@@ -2736,30 +2730,33 @@
    "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T05:33:46.736583",
+ "last_run": "2026-12-30T06:40:16.884237",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 19,
-  "Workable board 'software intern'": 19,
-  "Workable board 'تدريب'": 19,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 19,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 19,
-  "Careers #131 Henkel: henkel:": 19,
-  "Workable board 'data intern'": 16,
-  "LinkedIn Egypt 'business intelligence intern'": 5,
-  "LinkedIn Egypt 'remote intern'": 4,
-  "LinkedIn Egypt 'تدريب'": 3,
-  "LinkedIn companies 1 'intern'": 1,
-  "LinkedIn companies 1 'summer student'": 1,
-  "LinkedIn companies 2 'intern'": 1,
-  "LinkedIn companies 3 'trainee'": 1,
-  "LinkedIn companies 3 'summer student'": 1,
-  "LinkedIn Egypt 'LLM intern'": 1
+  "Workable board 'AI intern'": 20,
+  "Workable board 'software intern'": 20,
+  "Workable board 'تدريب'": 20,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 20,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 20,
+  "Careers #131 Henkel: henkel:": 20,
+  "Workable board 'data intern'": 17,
+  "LinkedIn Egypt 'تدريب'": 4,
+  "LinkedIn companies 2 'intern'": 2,
+  "LinkedIn companies 3 'summer student'": 2,
+  "LinkedIn companies 2 'summer student'": 1,
+  "LinkedIn companies 4 'summer student'": 1,
+  "LinkedIn Egypt 'trainee'": 1,
+  "LinkedIn Egypt 'summer internship'": 1,
+  "LinkedIn Egypt 'co-op'": 1,
+  "LinkedIn Egypt 'working student'": 1,
+  "LinkedIn Egypt 'AI intern'": 1,
+  "LinkedIn Egypt 'artificial intelligence internship'": 1,
+  "LinkedIn Egypt 'backend intern'": 1
  },
- "news_cursor": 35,
+ "news_cursor": 75,
  "resume": {
-  "LinkedIn": null,
+  "LinkedIn": "LinkedIn Egypt 'متدرب'",
   "Other sources": null
  },
  "remote_checked": {
