@@ -313,13 +313,23 @@
   "li:4506246061",
   "li:4506277682",
   "li:4506281872",
+  "li:4506281879",
   "li:4506283748",
   "li:4506284621",
+  "li:4506284854",
+  "li:4506284874",
+  "li:4506285854",
   "li:4506291323",
+  "li:4506291516",
   "li:4506294155",
+  "li:4506295353",
+  "li:4506295360",
   "li:4506296069",
   "li:4506296079",
   "li:4506297018",
+  "li:4506298317",
+  "li:4506299251",
+  "li:4506500244",
   "li:4506630477",
   "li:4506637837",
   "li:4506639198",
@@ -342,6 +352,7 @@
   "li:4507305082",
   "li:4507326829",
   "li:4507338352",
+  "li:4507339445",
   "nw:2 years, 600 days of coding: how i landed a google internship at 20 - india today",
   "nw:back-to-back rulings block trump's visa cap and cpt crackdown for international students - latin times",
   "nw:before nvidia, kimberly powell was an engineering intern in radiology tech; how she built an 18-year caree - the economi",
@@ -466,6 +477,7 @@
   "x:evolv technology|applied scientist intern cv sensor fusion summer 27",
   "x:fastai consulting|machine learning engineer intern junior",
   "x:flat6labs|internship program",
+  "x:genentech|2027 summer intern public affairs access evidence for access technical institute",
   "x:gensyn|research intern",
   "x:india's future investors - money entertainment reality show|software developer internship",
   "x:india's future investors - money entertainment reality show|software engineer intern",
@@ -905,7 +917,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2026-12-30"
@@ -1370,7 +1382,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506294155",
+   "url": "https://www.linkedin.com/jobs/view/4506281879",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2026-12-30",
@@ -1415,10 +1427,10 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Artificial Intelligence Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505881870",
+   "url": "https://www.linkedin.com/jobs/view/4506298317",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1430,10 +1442,10 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505883363",
+   "url": "https://www.linkedin.com/jobs/view/4506284874",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1460,10 +1472,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
-   "url": "https://www.linkedin.com/jobs/view/4506227953",
+   "url": "https://www.linkedin.com/jobs/view/4506299251",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1796,10 +1808,10 @@
    "company": 0,
    "company_name": "Dexterz Technology",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505891181",
+   "url": "https://www.linkedin.com/jobs/view/4506285854",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "",
    "remote": true,
    "tags": "",
@@ -1871,10 +1883,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | SQL | Power BI | Advanced Excel",
-   "url": "https://www.linkedin.com/jobs/view/4506238380",
+   "url": "https://www.linkedin.com/jobs/view/4506295353",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2006,10 +2018,10 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505886226",
+   "url": "https://www.linkedin.com/jobs/view/4506500244",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2081,10 +2093,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "MERN Stack Developer Intern | MongoDB | Express.js | React.js | Node.js",
-   "url": "https://www.linkedin.com/jobs/view/4506223985",
+   "url": "https://www.linkedin.com/jobs/view/4506295360",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2143,10 +2155,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Python | SQL | Data Visualization",
-   "url": "https://www.linkedin.com/jobs/view/4506246061",
+   "url": "https://www.linkedin.com/jobs/view/4506291516",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2400,7 +2412,7 @@
    "company": 105,
    "company_name": "IBM",
    "title": "Data Engineer-Data Platforms-Databricks Internships",
-   "url": "https://www.linkedin.com/jobs/view/4505095871",
+   "url": "https://www.linkedin.com/jobs/view/4505307474",
    "source": "LinkedIn",
    "location": "Giza, Cairo, Egypt",
    "posted": "2026-12-29",
@@ -2408,7 +2420,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4505307474"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505095871"
    },
    "first_seen": "2026-12-29",
    "last_seen": "2026-12-30"
@@ -2479,10 +2491,10 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "AI & Prompt Engineering Intern | Generative AI | Prompt Design | AI Tools",
-   "url": "https://www.linkedin.com/jobs/view/4506235522",
+   "url": "https://www.linkedin.com/jobs/view/4506284854",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-29",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2707,27 +2719,45 @@
    "also": {},
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
+  },
+  "x:genentech|2027 summer intern public affairs access evidence for access technical institute": {
+   "company": 0,
+   "company_name": "Genentech",
+   "title": "2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute",
+   "url": "https://www.linkedin.com/jobs/view/4507339445",
+   "source": "LinkedIn",
+   "location": "South San Francisco, CA",
+   "posted": "2026-12-30",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   }
  },
- "last_run": "2026-12-30T04:25:33.657646",
+ "last_run": "2026-12-30T05:33:46.736583",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 18,
-  "Workable board 'software intern'": 18,
-  "Workable board 'تدريب'": 18,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 18,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 18,
-  "Careers #131 Henkel: henkel:": 18,
-  "Workable board 'data intern'": 15,
-  "LinkedIn Egypt 'business intelligence intern'": 4,
-  "LinkedIn Egypt 'remote intern'": 3,
-  "LinkedIn Egypt 'تدريب'": 2,
-  "LinkedIn Egypt 'متدرب'": 1,
-  "LinkedIn remote 'remote AI intern'": 1,
-  "LinkedIn remote 'remote machine learning intern'": 1
+  "Workable board 'AI intern'": 19,
+  "Workable board 'software intern'": 19,
+  "Workable board 'تدريب'": 19,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 19,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 19,
+  "Careers #131 Henkel: henkel:": 19,
+  "Workable board 'data intern'": 16,
+  "LinkedIn Egypt 'business intelligence intern'": 5,
+  "LinkedIn Egypt 'remote intern'": 4,
+  "LinkedIn Egypt 'تدريب'": 3,
+  "LinkedIn companies 1 'intern'": 1,
+  "LinkedIn companies 1 'summer student'": 1,
+  "LinkedIn companies 2 'intern'": 1,
+  "LinkedIn companies 3 'trainee'": 1,
+  "LinkedIn companies 3 'summer student'": 1,
+  "LinkedIn Egypt 'LLM intern'": 1
  },
- "news_cursor": 140,
+ "news_cursor": 35,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -3283,7 +3313,7 @@
   ],
   "4498562634": [
    "not remote",
-   "2026-12-29"
+   "2026-12-30"
   ],
   "4503207719": [
    "not remote",
@@ -3990,6 +4020,58 @@
    "2026-12-30"
   ],
   "4507326829": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506281879": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506298317": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506284874": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506299251": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4507339445": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4507357119": [
+   "not remote",
+   "2026-12-30"
+  ],
+  "4506285854": [
+   "open",
+   "2026-12-30"
+  ],
+  "4506295353": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506291516": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506284854": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4503840131": [
+   "limited to another country",
+   "2026-12-30"
+  ],
+  "4506500244": [
+   "unstated",
+   "2026-12-30"
+  ],
+  "4506295360": [
    "unstated",
    "2026-12-30"
   ]
