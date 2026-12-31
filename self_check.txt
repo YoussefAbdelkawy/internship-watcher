@@ -1,36 +1,43 @@
-Self-check 2026-12-31 05:27
+Self-check 2026-12-31 06:06
 
   raw  kept  source
     0     0  LinkedIn companies 1 'intern'   FAILED: HTTP 429 (rate limited)
-   27     3  Himalayas remote 'intern' Egypt
+   26     3  Himalayas remote 'intern' Egypt
    17     2  Himalayas remote 'intern' anywhere
-    0     0  LinkedIn companies 1 'trainee'   FAILED: HTTP 429 (rate limited)
     9     2  Himalayas remote 'internship' Egypt
     0     0  Himalayas remote 'internship' anywhere
-    0     0  LinkedIn companies 1 'summer student'   FAILED: HTTP 429 (rate limited)
+   10     2  LinkedIn companies 1 'trainee'
     1     0  Himalayas remote 'trainee' Egypt
     0     0  Himalayas remote 'trainee' anywhere
+   10     4  LinkedIn companies 1 'summer student'
    46     6  Workable board 'intern'
-   36     8  Workable board 'internship'
+   37     8  Workable board 'internship'
+   10     1  LinkedIn companies 2 'intern'
    15     1  Workable board 'trainee'
     0     0  Workable board 'summer'
+   10     1  LinkedIn companies 2 'trainee'
    50     2  Workable board 'student'
     0     0  Workable board 'AI intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'software intern'   FAILED: HTTP 429 (rate limited)
+   10     1  LinkedIn companies 2 'summer student'
     0     0  Workable board 'data intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'تدريب'   FAILED: HTTP 429 (rate limited)
     0     0  News: AI / data internships in Egypt
    69     0  Careers #20 Capgemini Egypt: sf:https://careers.capgemini.com
    38     0  Careers #27 Deloitte: deloitte:
    20     0  Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search
-    0     0  Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
    18     0  Careers #52 Hitachi Energy: hitachienergy:
    13     0  Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
     9     1  Careers #61 Money Fellows: https://careers.moneyfellows.com/postings.json
    60     0  Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate
+    9     2  LinkedIn companies 3 'intern'
+    0     0  LinkedIn companies 3 'trainee'   FAILED: HTTP 429 (rate limited)
+    0     0  LinkedIn companies 3 'summer student'   FAILED: HTTP 429 (rate limited)
+    0     0  LinkedIn companies 4 'intern'   FAILED: HTTP 429 (rate limited)
     0     0  Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com   FAILED: URLError: <urlopen error timed out>
-    0     0  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers   FAILED: HTTP 429 (rate limited)
-    0     0  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers   FAILED: HTTP 429 (rate limited)
+  300    24  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
+   11     5  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers
     6     0  Careers #72 PwC ETIC: sf:https://careers.pwc.com
     0     0  Careers #75 Schneider Electric: jibe:https://careers.se.com   FAILED: TimeoutError: The read operation timed out
    22     0  Careers #85 Vodafone Egypt: sf:https://opportunities.vodafone.com
@@ -38,16 +45,16 @@ Self-check 2026-12-31 05:27
     4     2  Careers #102 Microsoft: pcsx:apply.careers.microsoft.com|microsoft.com
    17     0  Careers #106 Oracle: oracle:
    16     0  Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
-    0     0  Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External
     0     0  Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
-    0     0  Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers
     4     0  Careers #116 SAP: sapjobs:
     0     0  Careers #117 Expedia Group: https://expedia.wd108.myworkdayjobs.com/search
     7     0  Careers #119 Careem: https://boards.greenhouse.io/careem
     8     0  Careers #120 Ericsson: pcsx:jobs.ericsson.com|ericsson.com
-    0     0  Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External   FAILED: HTTP 429 (rate limited)
-    0     0  Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa   FAILED: HTTP 429 (rate limited)
-    0     0  Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers   FAILED: HTTP 429 (rate limited)
+    1     0  Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External
+    8     0  Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa
+    2     0  Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
    13     0  Careers #128 EY: sf:https://careers.ey.com
     0     0  Careers #131 Henkel: henkel:   FAILED: HTTPError: HTTP Error 400: Bad Request
     3     0  Careers #150 Instabug: bamboohr:instabug
@@ -61,70 +68,67 @@ Self-check 2026-12-31 05:27
    11     0  Careers #207 Infomineo: https://apply.workable.com/infomineo
    10     1  Careers #214 Lamdax: https://apply.workable.com/lamdax
    28     0  Careers #221 Integrant: https://apply.workable.com/integrant
-    1     0  News #21 Central Bank of Egypt
-    0     0  News #22 Clorox Egypt
-    0     0  News #23 Coca-Cola HBC
-    0     0  News #24 Coldwell Banker
-    0     0  News #25 Credit Agricole
-    0     0  News #26 Dabur
-    0     0  News #27 Deloitte
-    0     0  News #28 Deraya Insurance Brokerage
-    0     0  News #29 Digital Hub
-    0     0  News #30 Etisalat (e& Egypt)
-    0     0  News #31 EBank
-    0     0  News #32 EDECS
-    0     0  News #33 EGA
-    0     0  News #34 EgyProperty
-    0     0  News #35 Egyptian Competition Authority
-    0     0  News #36 Egytrans NOSCO
-    0     0  News #37 EISAC Automation
-    0     0  News #38 Ejada Systems
-    0     0  News #39 El-Tawheed for Advanced Industries
-    0     0  News #40 Electrolux
-    0     0  News #41 Elsaba Autoservice
-    1     0  News #42 Elsewedy Electric
-    0     0  News #43 EVA Pharma
-    0     0  News #44 Fixed Misr
-    0     0  News #45 Four Seasons Hotel Cairo at Nile Plaza
-    0     0  News #46 GB Corp
-    0     0  News #47 General Motors Egypt
-    0     0  News #48 German International University
-    1     0  News #49 German University in Cairo
-    0     0  News #50 Guardian Glass
-    0     0  News #51 Hiryo
-    0     0  News #52 Hitachi Energy
-    0     0  News #53 Hitachi Rail
-    0     0  News #54 ITIDA
-    0     0  News #55 KADesigns
-    0     0  News #56 Karm
-    0     0  News #57 Kayan Group
-    0     0  News #58 Kraft Heinz
-    0     0  News #59 Lime Consumer Finance
-    0     0  News #60 Loynova Commercial & Design
+    0     0  News #61 Money Fellows
+    0     0  News #62 Mountain View
+    0     0  News #63 NARA
+    1     0  News #64 National Bank of Egypt
+    0     0  News #65 Nations of Sky
+    0     0  News #66 Nawy Real Estate
+    0     0  News #67 Orange Egypt
+    0     0  News #68 Palma
+    0     0  News #69 Parkville
+    0     0  News #70 PepsiCo
+    0     0  News #71 Prime Group
+    0     0  News #72 PwC ETIC
+    0     0  News #73 Rasha Pasha Studio
+    0     0  News #74 Saint-Gobain
+    0     0  News #75 Schneider Electric
+    0     0  News #76 Shehab Engineering
+    0     0  News #77 SHM Industries
+    0     0  News #78 Simon-Kucher Engine
+    0     0  News #79 SMG
+    0     0  News #80 STM.Studio
+    0     0  News #81 Tanmeyah
+    0     0  News #82 The Address Investments
+    0     0  News #83 German-Arab Chamber of Industry and Commerce (AHK)
+    0     0  News #84 United ATS
+    0     0  News #85 Vodafone Egypt
+    0     0  News #86 _VOIS
+    0     0  News #87 Waffarha
+    0     0  News #88 Waldorf Astoria Cairo Heliopolis
+    0     0  News #89 ZWorld Holding
+   23     0  News #102 Microsoft
+   12     0  News #105 IBM
+    3     0  News #107 Siemens (incl. Siemens EDA / Digital Industries Software)
+    0     0  News #108 Valeo
+    0     0  News #112 Synopsys
+    0     0  News #150 Instabug
+    0     0  News #151 Fawry
+    0     0  News #152 Paymob
+    0     0  News #153 valU
+    0     0  News #154 MNT-Halan
+    0     0  News #155 Swvl
 
 Problems:
-LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 12 runs in a row]
-LinkedIn companies 1 'trainee': HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn companies 1 'summer student': HTTP 429 (rate limited) [FAILING: 13 runs in a row]
-LinkedIn: 45 of 48 searches not done (LinkedIn is blocking); they go first next run
-Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 45 runs in a row]
-Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 45 runs in a row]
-Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 42 runs in a row]
-Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 45 runs in a row]
-Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM: HTTP 429 (rate limited)
-Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 45 runs in a row]
-Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers: HTTP 429 (rate limited)
-Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers: HTTP 429 (rate limited)
-Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 45 runs in a row]
-Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External: HTTP 429 (rate limited)
-Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers: HTTP 429 (rate limited)
-Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External: HTTP 429 (rate limited)
-Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa: HTTP 429 (rate limited)
-Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers: HTTP 429 (rate limited)
-Careers #131 Henkel: henkel:: HTTPError: HTTP Error 400: Bad Request [FAILING: 45 runs in a row]
+LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 13 runs in a row]
+LinkedIn companies 1 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
+LinkedIn companies 1 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
+LinkedIn companies 2 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 8 runs in a row]
+LinkedIn companies 2 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
+Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 46 runs in a row]
+Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 46 runs in a row]
+LinkedIn companies 2 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 11 runs in a row]
+Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 43 runs in a row]
+Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 46 runs in a row]
+LinkedIn companies 3 'trainee': HTTP 429 (rate limited) [FAILING: 13 runs in a row]
+LinkedIn companies 3 'summer student': HTTP 429 (rate limited) [FAILING: 17 runs in a row]
+LinkedIn companies 4 'intern': HTTP 429 (rate limited) [FAILING: 8 runs in a row]
+LinkedIn: 38 of 48 searches not done (LinkedIn is blocking); they go first next run
+Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 46 runs in a row]
+Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 46 runs in a row]
+Careers #131 Henkel: henkel:: HTTPError: HTTP Error 400: Bad Request [FAILING: 46 runs in a row]
 
-Internship titles filtered out (41):
-  [The Studio] Graduate Sales & Supply Chain Intern  <- Himalayas: not an internship, or not open to Egypt
+Internship titles filtered out (49):
   [Linah Group] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
   [Company] Events Design Intern (2D/3D)  <- not a CS / AI title
   [Bask Health] Creative Engineering Intern  <- not a CS / AI title
@@ -156,11 +160,20 @@ Internship titles filtered out (41):
   [LatticeFlow] Outbound Growth Intern (NAM)  <- not a CS / AI title, or an excluded word
   [Future Group] Talent Acquisition Internship  <- not a CS / AI title, or an excluded word
   [TNG Technology Consulting] Praktikum in der Softwareentwicklung (m/w/d) (Internship)  <- not a CS / AI title, or an excluded word
-  [Smart Technology Solutions] IT Business Development Trainee  <- not a CS / AI title, or an excluded word
-  [Hitachi Energy] Intern  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 WHS Intern  <- not a CS / AI title, or an excluded word
-  [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Area Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
+  [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
+  [Elsewedy Electric] HR Specialist - CO-OP  <- not a CS / AI title, or an excluded word
+  [Smart Technology Solutions] IT Business Development Trainee  <- not a CS / AI title, or an excluded word
+  [Nagwa] Administrative Assistant Intern  <- not a CS / AI title, or an excluded word
+  [Hitachi Energy] Intern  <- not a CS / AI title, or an excluded word
+  [Waffarha] Employer Branding & Internal Communication Intern  <- not a CS / AI title, or an excluded word
+  [Breadfast] Delivery associate onboard and supply intern  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Cybersecurity Internship / Working Student  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Cybersecurity Internship  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Cyber Security Summer Internship  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Talent Acquisition Intern  <- not a CS / AI title, or an excluded word
+  [Siemens (incl. Siemens EDA / Digital Industries Software)] Students find success in Siemens Financial Leadership Development Program internships - Salve Regina University  <- not a CS / AI title, or an excluded word
   [Lucidya] Activations and amp Campaigns Intern  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lamdax] Marketing Internship in Riyadh - Unpaid  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not in Egypt (Saudi Arabia)
