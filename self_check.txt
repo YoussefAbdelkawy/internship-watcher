@@ -1,20 +1,22 @@
-Self-check 2026-12-31 20:07
+Self-check 2026-12-31 20:19
 
   raw  kept  source
     0     0  LinkedIn companies 1 'intern'   FAILED: HTTP 429 (rate limited)
    26     3  Himalayas remote 'intern' Egypt
    17     2  Himalayas remote 'intern' anywhere
-    0     0  LinkedIn companies 1 'trainee'   FAILED: HTTP 429 (rate limited)
     9     2  Himalayas remote 'internship' Egypt
     0     0  Himalayas remote 'internship' anywhere
-    0     0  LinkedIn companies 1 'summer student'   FAILED: HTTP 429 (rate limited)
     1     0  Himalayas remote 'trainee' Egypt
+   10     2  LinkedIn companies 1 'trainee'
     0     0  Himalayas remote 'trainee' anywhere
+    0     0  LinkedIn companies 1 'summer student'   FAILED: HTTP 429 (rate limited)
+    0     0  LinkedIn companies 2 'intern'   FAILED: HTTP 429 (rate limited)
    45     6  Workable board 'intern'
-   36     8  Workable board 'internship'
+    0     0  LinkedIn companies 2 'trainee'   FAILED: HTTP 429 (rate limited)
+   37     8  Workable board 'internship'
    15     1  Workable board 'trainee'
     0     0  Workable board 'summer'
-   50     2  Workable board 'student'
+   49     2  Workable board 'student'
     0     0  Workable board 'AI intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'software intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'data intern'   FAILED: HTTP 429 (rate limited)
@@ -47,7 +49,7 @@ Self-check 2026-12-31 20:07
     9     0  Careers #120 Ericsson: pcsx:jobs.ericsson.com|ericsson.com
     1     0  Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External
     8     0  Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa
-    2     0  Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
+    0     0  Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers   FAILED: HTTP 429 (rate limited)
    13     0  Careers #128 EY: sf:https://careers.ey.com
    43     0  Careers #131 Henkel: henkel:
     3     0  Careers #150 Instabug: bamboohr:instabug
@@ -61,60 +63,63 @@ Self-check 2026-12-31 20:07
    11     0  Careers #207 Infomineo: https://apply.workable.com/infomineo
    10     1  Careers #214 Lamdax: https://apply.workable.com/lamdax
    28     0  Careers #221 Integrant: https://apply.workable.com/integrant
-    0     0  News #81 Tanmeyah
-    0     0  News #82 The Address Investments
-    0     0  News #83 German-Arab Chamber of Industry and Commerce (AHK)
-    0     0  News #84 United ATS
-    0     0  News #85 Vodafone Egypt
-    0     0  News #86 _VOIS
-    0     0  News #87 Waffarha
-    0     0  News #88 Waldorf Astoria Cairo Heliopolis
-    0     0  News #89 ZWorld Holding
-   20     0  News #102 Microsoft
-   11     0  News #105 IBM
-    4     0  News #107 Siemens (incl. Siemens EDA / Digital Industries Software)
-    0     0  News #108 Valeo
-    0     0  News #112 Synopsys
-    0     0  News #150 Instabug
-    0     0  News #151 Fawry
-    0     0  News #152 Paymob
-    0     0  News #153 valU
-    0     0  News #154 MNT-Halan
-    0     0  News #155 Swvl
-    0     0  News #156 Breadfast
-    0     0  News #159 Thndr
-    0     0  News #160 Khazna
-    0     0  News #161 Synapse Analytics
-    0     0  News #162 Brightskies
-    0     0  News #164 Giza Systems
-    0     0  News #166 ITWorx
-    0     0  News #167 Sumerge
-    0     0  News #169 InstaDeep
-    0     0  News #170 elmenus
-    0     0  News #174 Bosta
-    0     0  News #177 Avelabs
-    0     0  News #178 Applied Innovation Center (AIC)
-    0     0  News #179 Lucidya
-    0     0  News #180 Valify
-    0     0  News #181 Intixel
-    0     0  News #182 Rology
-    0     0  News #200 Intella
-    0     0  News #201 Sarmad
-    0     0  News #202 AlgoDriven
+    0     0  News #203 Jadeer
+    0     0  News #204 Centro CDX
+    0     0  News #205 Mondia
+    0     0  News #206 Smart Technology Solutions
+    0     0  News #207 Infomineo
+    0     0  News #208 Kasha
+    1     0  News #209 AIS (Advanced Integrated Systems)
+    0     0  News #210 PaxeraHealth
+    1     0  News #211 SDG Group
+    0     0  News #212 Marketeers Research
+    0     0  News #213 FlairsTech
+    0     0  News #214 Lamdax
+    0     0  News #215 Modern Telecom Systems
+    0     0  News #216 Systems Limited
+    0     0  News #217 Property Finder
+    0     0  News #218 WideBot
+    0     0  News #220 Optomatica
+    0     0  News #221 Integrant
+    0     0  News #222 Si-Ware Systems
+    0     0  News #223 Smart Eye (Affectiva)
+    0     0  News #224 DevisionX
+    0     0  News #225 Digified
+    0     0  News #226 Nagwa
+    0     0  News #227 Link Development
+    0     0  News #228 Cequens
+    0     0  News #1 ARIA Technologies (Advanced Robotics for Industrial Automation)
+    0     0  News #2 Agthia Group
+    0     0  News #3 Al Ahli Bank of Kuwait - Egypt
+    0     0  News #4 AmCham Egypt
+    0     0  News #5 Arab African International Bank (AAIB)
+    0     0  News #6 Arab Bank
+    0     0  News #7 Arabco Developments
+    0     0  News #8 Arabtec Construction
+    0     0  News #9 Atlas Copco
+    0     0  News #10 Attijariwafa Bank Egypt
+    0     0  News #11 AvidBeam Technologies
+    0     0  News #12 AXA Life
+    0     0  News #13 AXA OneHealth
+    0     0  News #14 Bank NXT
+    0     0  News #15 Banque du Caire
 
 Problems:
-LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 19 runs in a row]
-LinkedIn companies 1 'trainee': HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-LinkedIn companies 1 'summer student': HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn: 45 of 48 searches not done (LinkedIn is blocking); they go first next run
-Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 61 runs in a row]
-Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 61 runs in a row]
-Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 58 runs in a row]
-Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 61 runs in a row]
-Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 61 runs in a row]
-Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 61 runs in a row]
+LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 20 runs in a row]
+LinkedIn companies 1 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
+LinkedIn companies 1 'summer student': HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn companies 2 'intern': HTTP 429 (rate limited) [FAILING: 13 runs in a row]
+LinkedIn companies 2 'trainee': HTTP 429 (rate limited) [FAILING: 19 runs in a row]
+LinkedIn: 43 of 48 searches not done (LinkedIn is blocking); they go first next run
+Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 62 runs in a row]
+Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 62 runs in a row]
+Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 59 runs in a row]
+Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 62 runs in a row]
+Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 62 runs in a row]
+Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 62 runs in a row]
+Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers: HTTP 429 (rate limited)
 
-Internship titles filtered out (45):
+Internship titles filtered out (44):
   [Linah Group] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
   [Company] Events Design Intern (2D/3D)  <- not a CS / AI title
   [Bask Health] Creative Engineering Intern  <- not a CS / AI title
@@ -155,7 +160,6 @@ Internship titles filtered out (45):
   [Amazon / AWS] 2027 WHS Intern  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Area Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
-  [Siemens (incl. Siemens EDA / Digital Industries Software)] Students find success in Siemens Financial Leadership Development Program internships - Salve Regina University  <- not a CS / AI title, or an excluded word
   [Lucidya] Activations and amp Campaigns Intern  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lamdax] Marketing Internship in Riyadh - Unpaid  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not in Egypt (Saudi Arabia)

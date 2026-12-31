@@ -686,7 +686,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491085462"
+   },
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-31"
   },
@@ -701,7 +703,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491089342"
+   },
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-31"
   },
@@ -2883,16 +2887,16 @@
    "last_seen": "2026-12-31"
   }
  },
- "last_run": "2026-12-31T20:07:23.489913",
+ "last_run": "2026-12-31T20:19:03.218737",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 61,
-  "Workable board 'software intern'": 61,
-  "Workable board 'تدريب'": 61,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 61,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 61,
-  "Workable board 'data intern'": 58,
+  "Workable board 'AI intern'": 62,
+  "Workable board 'software intern'": 62,
+  "Workable board 'تدريب'": 62,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 62,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 62,
+  "Workable board 'data intern'": 59,
   "LinkedIn Egypt 'trainee'": 21,
   "LinkedIn Egypt 'co-op'": 20,
   "LinkedIn Egypt 'intern'": 20,
@@ -2906,7 +2910,7 @@
   "LinkedIn Egypt 'تدريب'": 15,
   "LinkedIn Egypt 'متدرب'": 15,
   "LinkedIn remote 'remote data science intern'": 16,
-  "LinkedIn companies 2 'trainee'": 18,
+  "LinkedIn companies 2 'trainee'": 19,
   "LinkedIn Egypt 'summer internship'": 15,
   "LinkedIn Egypt 'data engineer intern'": 21,
   "LinkedIn Egypt 'software engineer intern'": 21,
@@ -2915,13 +2919,13 @@
   "LinkedIn companies 3 'trainee'": 22,
   "LinkedIn remote 'remote machine learning intern'": 14,
   "LinkedIn remote 'remote backend developer intern'": 13,
-  "LinkedIn companies 1 'trainee'": 21,
+  "LinkedIn companies 1 'trainee'": 22,
   "LinkedIn companies 4 'trainee'": 14,
   "LinkedIn Egypt 'AI intern'": 15,
   "LinkedIn Egypt 'data analyst intern'": 16,
   "LinkedIn Egypt 'generative AI intern'": 13,
   "LinkedIn remote 'remote data analyst intern'": 12,
-  "LinkedIn companies 1 'summer student'": 20,
+  "LinkedIn companies 1 'summer student'": 21,
   "LinkedIn companies 2 'summer student'": 15,
   "LinkedIn companies 5 'trainee'": 13,
   "LinkedIn Egypt 'machine learning intern'": 12,
@@ -2931,19 +2935,20 @@
   "LinkedIn remote 'remote software engineer intern'": 12,
   "LinkedIn remote 'remote computer vision intern'": 11,
   "LinkedIn remote 'work from anywhere internship AI'": 11,
-  "LinkedIn companies 1 'intern'": 19,
+  "LinkedIn companies 1 'intern'": 20,
   "LinkedIn companies 4 'summer student'": 12,
   "LinkedIn remote 'remote AI intern'": 10,
-  "LinkedIn companies 2 'intern'": 12,
+  "LinkedIn companies 2 'intern'": 13,
   "LinkedIn companies 4 'intern'": 17,
   "LinkedIn Egypt 'deep learning intern'": 8,
   "LinkedIn companies 5 'intern'": 8,
   "LinkedIn companies 5 'summer student'": 8,
-  "LinkedIn Egypt 'computer vision intern'": 4
+  "LinkedIn Egypt 'computer vision intern'": 4,
+  "Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 1
  },
- "news_cursor": 120,
+ "news_cursor": 15,
  "resume": {
-  "LinkedIn": "LinkedIn companies 1 'intern'",
+  "LinkedIn": "LinkedIn companies 1 'summer student'",
   "Other sources": null
  },
  "remote_checked": {
