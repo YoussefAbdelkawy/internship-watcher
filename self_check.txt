@@ -1,88 +1,43 @@
-Self-check 2027-01-01 02:14
+Self-check 2027-01-01 03:40
 
   raw  kept  source
+    0     0  LinkedIn companies 1 'intern'   FAILED: HTTP 429 (rate limited)
    26     3  Himalayas remote 'intern' Egypt
    17     2  Himalayas remote 'intern' anywhere
-   10     0  LinkedIn companies 3 'trainee'
+    0     0  LinkedIn companies 1 'trainee'   FAILED: HTTP 429 (rate limited)
     9     2  Himalayas remote 'internship' Egypt
     0     0  Himalayas remote 'internship' anywhere
     1     0  Himalayas remote 'trainee' Egypt
+    0     0  LinkedIn companies 1 'summer student'   FAILED: HTTP 429 (rate limited)
     0     0  Himalayas remote 'trainee' anywhere
-   10     2  LinkedIn companies 3 'summer student'
-   45     6  Workable board 'intern'
-    1     0  LinkedIn companies 4 'intern'
+   46     6  Workable board 'intern'
    37     8  Workable board 'internship'
    15     1  Workable board 'trainee'
     0     0  Workable board 'summer'
-    1     0  LinkedIn companies 4 'trainee'
    49     2  Workable board 'student'
-    2     0  LinkedIn companies 4 'summer student'
     0     0  Workable board 'AI intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'software intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'data intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'تدريب'   FAILED: HTTP 429 (rate limited)
-    0     0  News: AI / data internships in Egypt
-    5     2  LinkedIn companies 5 'intern'
+    0     0  News: AI / data internships in Egypt   FAILED: HTTPError: HTTP Error 503: Service Unavailable
    72     0  Careers #20 Capgemini Egypt: sf:https://careers.capgemini.com
-   10     3  LinkedIn companies 5 'trainee'
-    5     2  LinkedIn companies 5 'summer student'
-   10     4  LinkedIn Egypt 'intern'
-   10     4  LinkedIn Egypt 'internship'
-   10     0  LinkedIn Egypt 'trainee'
-   10     3  LinkedIn Egypt 'summer internship'
-   10     0  LinkedIn Egypt 'student'
-   10     3  LinkedIn Egypt 'co-op'
-   10     2  LinkedIn Egypt 'working student'
-   10     5  LinkedIn Egypt 'machine learning intern'
-    0     0  LinkedIn Egypt 'AI intern'   FAILED: HTTP 429 (rate limited)
-    0     0  LinkedIn Egypt 'artificial intelligence internship'   FAILED: HTTP 429 (rate limited)
-   10     6  LinkedIn Egypt 'data science intern'
-    4     4  LinkedIn Egypt 'deep learning intern'
-   10     4  LinkedIn Egypt 'NLP intern'
-    4     4  LinkedIn Egypt 'computer vision intern'
    41     0  Careers #27 Deloitte: deloitte:
-   10     0  LinkedIn Egypt 'data analyst intern'
-   10     4  LinkedIn Egypt 'data engineer intern'
-   10     7  LinkedIn Egypt 'software engineer intern'
-   10     5  LinkedIn Egypt 'backend intern'
-   10     3  LinkedIn Egypt 'LLM intern'
-   10     4  LinkedIn Egypt 'generative AI intern'
-   10     1  LinkedIn Egypt 'business intelligence intern'
-   10     6  LinkedIn Egypt 'remote intern'
-   10     4  LinkedIn Egypt 'تدريب'
-   10     5  LinkedIn Egypt 'متدرب'
-   10     0  LinkedIn remote 'remote AI intern'
-   10     2  LinkedIn remote 'remote machine learning intern'
-   10     4  LinkedIn remote 'remote data science intern'
-   10     5  LinkedIn remote 'remote software engineer intern'
-   10     5  LinkedIn remote 'remote data analyst intern'
-   10     2  LinkedIn remote 'remote LLM NLP intern'
-   10     2  LinkedIn remote 'remote computer vision intern'
-    0     0  LinkedIn remote 'remote backend developer intern'   FAILED: HTTP 429 (rate limited)
-    0     0  LinkedIn remote 'work from anywhere internship AI'   FAILED: HTTP 429 (rate limited)
-   10     6  LinkedIn companies 1 'intern'
-   10     2  LinkedIn companies 1 'trainee'
-   10     3  LinkedIn companies 1 'summer student'
-   10     1  LinkedIn companies 2 'intern'
-    0     0  Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search   FAILED: HTTP 429 (rate limited)
+   18     0  Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search
     0     0  Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
-   10     1  LinkedIn companies 2 'trainee'
    18     0  Careers #52 Hitachi Energy: hitachienergy:
    13     0  Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
     8     1  Careers #61 Money Fellows: https://careers.moneyfellows.com/postings.json
-   10     1  LinkedIn companies 2 'summer student'
-   60     0  Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate
-    9     2  LinkedIn companies 3 'intern'
+    0     0  Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate   FAILED: HTTP 429 (rate limited)
     0     0  Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com   FAILED: URLError: <urlopen error timed out>
-    0     0  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers   FAILED: HTTP 429 (rate limited)
-    0     0  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers   FAILED: HTTP 429 (rate limited)
+  300    24  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
+   11     5  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers
     6     0  Careers #72 PwC ETIC: sf:https://careers.pwc.com
     0     0  Careers #75 Schneider Electric: jibe:https://careers.se.com   FAILED: TimeoutError: The read operation timed out
    22     0  Careers #85 Vodafone Egypt: sf:https://opportunities.vodafone.com
     4     1  Careers #101 Amazon / AWS: amazon.jobs
     4     2  Careers #102 Microsoft: pcsx:apply.careers.microsoft.com|microsoft.com
    17     0  Careers #106 Oracle: oracle:
-    0     0  Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs   FAILED: HTTP 429 (rate limited)
+   16     0  Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
     0     0  Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External
     0     0  Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
     0     0  Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers
@@ -99,115 +54,65 @@ Self-check 2027-01-01 02:14
    16     0  Careers #159 Thndr: ashby:thndr
    10     0  Careers #161 Synapse Analytics: recruitee:synapseanalytics
     1     0  Careers #174 Bosta: bamboohr:bosta
-   33     0  Careers #179 Lucidya: https://apply.workable.com/lucidya
+    0     0  Careers #179 Lucidya: https://apply.workable.com/lucidya   FAILED: HTTP 429 (rate limited)
     1     0  Careers #184 Dsquares: bamboohr:dsquares
     1     0  Careers #202 AlgoDriven: ashby:algodriven
-    8     0  Careers #205 Mondia: https://apply.workable.com/mondia-group
-   11     0  Careers #207 Infomineo: https://apply.workable.com/infomineo
-   10     1  Careers #214 Lamdax: https://apply.workable.com/lamdax
-   28     0  Careers #221 Integrant: https://apply.workable.com/integrant
-    0     0  News #71 Prime Group
-    0     0  News #72 PwC ETIC
-    0     0  News #73 Rasha Pasha Studio
-    0     0  News #74 Saint-Gobain
-    0     0  News #75 Schneider Electric
-    0     0  News #76 Shehab Engineering
-    0     0  News #77 SHM Industries
-    0     0  News #78 Simon-Kucher Engine
-    0     0  News #79 SMG
-    0     0  News #80 STM.Studio
-    0     0  News #81 Tanmeyah
-    0     0  News #82 The Address Investments
-    0     0  News #83 German-Arab Chamber of Industry and Commerce (AHK)
-    0     0  News #84 United ATS
-    0     0  News #85 Vodafone Egypt
-    0     0  News #86 _VOIS
-    0     0  News #87 Waffarha
-    0     0  News #88 Waldorf Astoria Cairo Heliopolis
-    0     0  News #89 ZWorld Holding
-   21     0  News #102 Microsoft
-   11     0  News #105 IBM
-    5     0  News #107 Siemens (incl. Siemens EDA / Digital Industries Software)
-    0     0  News #108 Valeo
-    0     0  News #112 Synopsys
-    0     0  News #150 Instabug
-    0     0  News #151 Fawry
-    0     0  News #152 Paymob
-    0     0  News #153 valU
-    0     0  News #154 MNT-Halan
-    1     0  News #155 Swvl
-    0     0  News #156 Breadfast
-    0     0  News #159 Thndr
-    0     0  News #160 Khazna
-    0     0  News #161 Synapse Analytics
-    0     0  News #162 Brightskies
-    0     0  News #164 Giza Systems
-    0     0  News #166 ITWorx
-    0     0  News #167 Sumerge
-    0     0  News #169 InstaDeep
-    0     0  News #170 elmenus
+    0     0  Careers #205 Mondia: https://apply.workable.com/mondia-group   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #207 Infomineo: https://apply.workable.com/infomineo   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #214 Lamdax: https://apply.workable.com/lamdax   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #221 Integrant: https://apply.workable.com/integrant   FAILED: HTTP 429 (rate limited)
+    0     0  News #174 Bosta   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #177 Avelabs   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #178 Applied Innovation Center (AIC)   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #179 Lucidya   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #180 Valify   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #181 Intixel   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #182 Rology   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #200 Intella   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #201 Sarmad   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #202 AlgoDriven   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #203 Jadeer   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #204 Centro CDX   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #205 Mondia   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #206 Smart Technology Solutions   FAILED: HTTPError: HTTP Error 503: Service Unavailable
+    0     0  News #207 Infomineo   FAILED: run time limit reached
 
 Problems:
-LinkedIn companies 3 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
-LinkedIn companies 3 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 31 runs in a row]
-LinkedIn companies 4 'intern': stopped after 1 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
-LinkedIn companies 4 'trainee': stopped after 1 results: HTTP 429 (rate limited) [FAILING: 16 runs in a row]
-LinkedIn companies 4 'summer student': stopped after 2 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 68 runs in a row]
-Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 68 runs in a row]
-Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 65 runs in a row]
-Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 68 runs in a row]
-LinkedIn companies 5 'intern': stopped after 5 results: HTTP 429 (rate limited) [FAILING: 10 runs in a row]
-LinkedIn companies 5 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
-LinkedIn companies 5 'summer student': stopped after 5 results: HTTP 429 (rate limited) [FAILING: 10 runs in a row]
-LinkedIn Egypt 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
-LinkedIn Egypt 'internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-LinkedIn Egypt 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
-LinkedIn Egypt 'summer internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn Egypt 'co-op': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
-LinkedIn Egypt 'working student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn Egypt 'machine learning intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn Egypt 'AI intern': HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'artificial intelligence internship': HTTP 429 (rate limited) [FAILING: 19 runs in a row]
-LinkedIn Egypt 'data science intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
-LinkedIn Egypt 'deep learning intern': stopped after 4 results: HTTP 429 (rate limited) [FAILING: 10 runs in a row]
-LinkedIn Egypt 'NLP intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
-LinkedIn Egypt 'computer vision intern': stopped after 4 results: HTTP 429 (rate limited) [FAILING: 6 runs in a row]
-LinkedIn Egypt 'data analyst intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn Egypt 'data engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
-LinkedIn Egypt 'software engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
-LinkedIn Egypt 'backend intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-LinkedIn Egypt 'LLM intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn Egypt 'generative AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
-LinkedIn Egypt 'business intelligence intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'remote intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'تدريب': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'متدرب': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn remote 'remote AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 12 runs in a row]
-LinkedIn remote 'remote machine learning intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 16 runs in a row]
-LinkedIn remote 'remote data science intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn remote 'remote software engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn remote 'remote data analyst intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn remote 'remote LLM NLP intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 16 runs in a row]
-LinkedIn remote 'remote computer vision intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 13 runs in a row]
-LinkedIn remote 'remote backend developer intern': HTTP 429 (rate limited) [FAILING: 15 runs in a row]
-LinkedIn remote 'work from anywhere internship AI': HTTP 429 (rate limited) [FAILING: 13 runs in a row]
-LinkedIn companies 1 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 24 runs in a row]
-LinkedIn companies 1 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
-LinkedIn companies 1 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
-LinkedIn companies 2 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search: HTTP 429 (rate limited)
-LinkedIn companies 2 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
-LinkedIn companies 2 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
-LinkedIn companies 3 'intern': stopped after 9 results: HTTP 429 (rate limited) [FAILING: 4 runs in a row]
-Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 68 runs in a row]
-Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers: HTTP 429 (rate limited)
-Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers: HTTP 429 (rate limited)
-Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 68 runs in a row]
-Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs: HTTP 429 (rate limited)
+LinkedIn companies 1 'intern': HTTP 429 (rate limited) [FAILING: 25 runs in a row]
+LinkedIn companies 1 'trainee': HTTP 429 (rate limited) [FAILING: 27 runs in a row]
+LinkedIn companies 1 'summer student': HTTP 429 (rate limited) [FAILING: 27 runs in a row]
+LinkedIn: 45 of 48 searches not done (LinkedIn is blocking); they go first next run
+Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 69 runs in a row]
+Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 69 runs in a row]
+Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 66 runs in a row]
+Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 69 runs in a row]
+News: AI / data internships in Egypt: HTTPError: HTTP Error 503: Service Unavailable
+Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate: HTTP 429 (rate limited)
+Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 69 runs in a row]
+Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 69 runs in a row]
+Careers #179 Lucidya: https://apply.workable.com/lucidya: HTTP 429 (rate limited)
+Careers #205 Mondia: https://apply.workable.com/mondia-group: HTTP 429 (rate limited)
+Careers #207 Infomineo: https://apply.workable.com/infomineo: HTTP 429 (rate limited)
+Careers #214 Lamdax: https://apply.workable.com/lamdax: HTTP 429 (rate limited)
+Careers #221 Integrant: https://apply.workable.com/integrant: HTTP 429 (rate limited)
+News #174 Bosta: HTTPError: HTTP Error 503: Service Unavailable
+News #177 Avelabs: HTTPError: HTTP Error 503: Service Unavailable
+News #178 Applied Innovation Center (AIC): HTTPError: HTTP Error 503: Service Unavailable
+News #179 Lucidya: HTTPError: HTTP Error 503: Service Unavailable
+News #180 Valify: HTTPError: HTTP Error 503: Service Unavailable
+News #181 Intixel: HTTPError: HTTP Error 503: Service Unavailable
+News #182 Rology: HTTPError: HTTP Error 503: Service Unavailable
+News #200 Intella: HTTPError: HTTP Error 503: Service Unavailable
+News #201 Sarmad: HTTPError: HTTP Error 503: Service Unavailable
+News #202 AlgoDriven: HTTPError: HTTP Error 503: Service Unavailable
+News #203 Jadeer: HTTPError: HTTP Error 503: Service Unavailable
+News #204 Centro CDX: HTTPError: HTTP Error 503: Service Unavailable
+News #205 Mondia: HTTPError: HTTP Error 503: Service Unavailable
+News #206 Smart Technology Solutions: HTTPError: HTTP Error 503: Service Unavailable
+News #207 Infomineo: run time limit reached
+Other sources: 25 of 97 searches not done (the run time limit was reached); they go first next run
 
-Internship titles filtered out (105):
+Internship titles filtered out (43):
   [Linah Group] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
   [Company] Events Design Intern (2D/3D)  <- not a CS / AI title
   [Bask Health] Creative Engineering Intern  <- not a CS / AI title
@@ -217,31 +122,6 @@ Internship titles filtered out (105):
   [Company] Sales Development Representative (SDR) Internship  <- not a CS / AI title
   [Company] Sales and Business Growth Internship  <- not a CS / AI title
   [Egypt Education Platform] Student Affairs Specialist  <- not a CS / AI title
-  [Mixel-Egypt] Layout Intern  <- not a CS / AI title
-  [Silvaco Inc] Layout Intern  <- not a CS / AI title
-  [Mixel-Egypt] AMS Intern  <- not a CS / AI title
-  [PROMETEON TYRE GROUP] Domestic Distribution Internship - Graduates  <- not a CS / AI title
-  [CHINUP Agency] Sales executive Internship  <- not a CS / AI title
-  [Confidentiel] Quality Trainee  <- not a CS / AI title
-  [Majid Al Futtaim] MAF Retail Summer Internship 2026  <- not a CS / AI title
-  [ABB] Aspire Internship - Electrical Engineering  <- not a CS / AI title
-  [SGS] Marketing Intern-Six Months Project  <- not a CS / AI title
-  [JTI] Internship | Production  <- not a CS / AI title
-  [Red Bull] Student Marketeer - Menofia National University  <- not a CS / AI title
-  [51Talk] Teacher Assessment Assessor - Intern  <- not a CS / AI title
-  [KFM] Content Development (Internship) - Egypt  <- not a CS / AI title
-  [L'Oréal] E-commerce Winter Internship  <- not a CS / AI title
-  [L'Oréal] Marketing Winter Internship  <- not a CS / AI title
-  [Procter & Gamble Egypt] Marketing StandOut Winter Internship Summit- Undergrads  <- not a CS / AI title
-  [Procter & Gamble Egypt] Engineering/Manufacturing StandOut Winter Internship Summit  <- not a CS / AI title
-  [eyewa] Business Intern – Egypt Market Launch  <- not a CS / AI title
-  [Mercedes-Benz Egypt] Trainer Intern (1 Year)  <- not a CS / AI title
-  [L'Oréal] Medical Communications Winter Internship  <- not a CS / AI title
-  [Procter & Gamble Egypt] Supply Chain Manager StandOut Winter Internship Summit - Undergrads  <- not a CS / AI title
-  [Minvo] YouTube Creator (Internship)  <- not a CS / AI title
-  [Minvo] Instagram Creator (Internship)  <- not a CS / AI title
-  [Linah Farms] Logistics Intern (Graduate Internship)  <- not a CS / AI title
-  [Signify] Specification Intern  <- not a CS / AI title
   [Aflatoun International] Regional Network Management Intern Francophone Africa  <- not a CS / AI title, or an excluded word
   [Aflatoun International] Regional Network Management Intern – Middle East & North Africa (MENA)  <- not a CS / AI title, or an excluded word
   [Oakode] Educational Content and Curriculum Intern (remote position) - Fortune 100 brand  <- not a CS / AI title, or an excluded word
@@ -263,53 +143,16 @@ Internship titles filtered out (105):
   [Oakode] Graphic Design and Content Creation Intern (remote position) - Fortune 100 brand  <- not a CS / AI title, or an excluded word
   [LatticeFlow] Outbound Growth Intern (NAM)  <- not a CS / AI title, or an excluded word
   [Future Group] Talent Acquisition Internship  <- not a CS / AI title, or an excluded word
-  [Waffarha] Employer Branding & Internal Communication Intern  <- not a CS / AI title, or an excluded word
   [TNG Technology Consulting] Praktikum in der Softwareentwicklung (m/w/d) (Internship)  <- not a CS / AI title, or an excluded word
-  [Breadfast] Delivery associate onboard and supply intern  <- not a CS / AI title, or an excluded word
-  [Hitachi Energy] Intern  <- not a CS / AI title, or an excluded word
+  [Lucidya] Activations and amp Campaigns Intern  <- not a CS / AI title, or an excluded word
+  [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not a CS / AI title, or an excluded word
+  [Lamdax] Internship - Marketing & Mobile Flutter Development (Unpaid)  <- not a CS / AI title, or an excluded word
   [Smart Technology Solutions] IT Business Development Trainee  <- not a CS / AI title, or an excluded word
-  [Nagwa] Administrative Assistant Intern  <- not a CS / AI title, or an excluded word
-  [Amazon / AWS] 2027 Area Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
+  [Hitachi Energy] Intern  <- not a CS / AI title, or an excluded word
   [PwC ETIC] ETIC, Cybersecurity Internship / Working Student  <- not a CS / AI title, or an excluded word
-  [Guardian Glass] GIU Semester Internship 2027  <- not a CS / AI title, or an excluded word
-  [Deloitte] Risk Advisory | Internal Client Services |Accountant - Internship  <- not a CS / AI title, or an excluded word
-  [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Cybersecurity Internship  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Cyber Security Summer Internship  <- not a CS / AI title, or an excluded word
+  [PwC ETIC] ETIC, Talent Acquisition Intern  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 WHS Intern  <- not a CS / AI title, or an excluded word
-  [Elsewedy Electric] HR Specialist - CO-OP  <- not a CS / AI title, or an excluded word
-  [Siemens (incl. Siemens EDA / Digital Industries Software)] Students find success in Siemens Financial Leadership Development Program internships - Salve Regina University  <- not a CS / AI title, or an excluded word
-  [Siemens (incl. Siemens EDA / Digital Industries Software)] Three Salve students win Siemens finance internships, third straight year - What's Up Newp  <- not a CS / AI title, or an excluded word
-  [Lucidya] Activations and amp Campaigns Intern  <- not in Egypt (Riyadh, Saudi Arabia)
-  [Lamdax] Marketing Internship in Riyadh - Unpaid  <- not in Egypt (Riyadh, Saudi Arabia)
-  [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not in Egypt (Saudi Arabia)
-  [Lamdax] Internship - Marketing & Mobile Flutter Development (Unpaid)  <- not in Egypt (Saudi Arabia)
-  [Lincoln Electric] Software Engineering Spring 2027 Internship (Remote - Canada)  <- remote search: limited to another country (Dundas, Ontario, Canada)
-  [Los Alamos National Laboratory] Graduate Student Intern - Space Remote Sensing and Data Science  <- remote search: limited to another country (Los Alamos, NM)
-  [Raft] AI/ML Intern - Summer 2027  <- remote search: limited to another country (McLean, VA)
-  [NBME] NBME VIRTUAL Summer Internship in Measurement and Data Science  <- remote search: limited to another country (Philadelphia, PA)
-  [Staffline Solutions] Data Science Intern  <- remote search: limited to another country (United Kingdom)
-  [Upstart] Applied Scientist Intern  <- remote search: limited to another country (United States)
-  [Instacart] Data Science PhD Intern  <- remote search: limited to another country (United States)
-  [Bayesian Health] Data Science Intern  <- remote search: limited to another country (United States)
-  [Arista Networks] Data Analytics Intern  <- remote search: not remote (Austin, TX)
-  [NVIDIA] PhD Research Intern, Efficient Deep Learning - 2027  <- remote search: not remote (California, United States)
-  [NVIDIA] PhD Research Intern, Embodied and Agentic AI - 2027  <- remote search: not remote (California, United States)
-  [NVIDIA] Software Engineering Intern, AI Inference Systems - Summer 2027  <- remote search: not remote (Canada)
-  [Cologix, Inc.] Summer Internship - Data Center AI and Software Development  <- remote search: not remote (Columbus, OH)
-  [Ancestry] AI Discovery Co-Op - Agentic Personalization  <- remote search: not remote (Draper, UT)
-  [NVIDIA] Relational Foundation Model Intern, Modern Data Stack – 2027  <- remote search: not remote (Hamburg, Hamburg, Germany)
-  [WebstaurantStore] Logistics Data Analyst Intern (Remote Friendly)  <- remote search: not remote (Lititz, PA)
-  [Johnson & Johnson Innovative Medicine] Summer Intern - AI/ML  <- remote search: not remote (Maidenhead, England, United Kingdom)
-  [Lexsi Labs] AI Research Internship  <- remote search: not remote (Mumbai Metropolitan Region)
-  [Pegasystems] Software Engineer Intern - GenAI  <- remote search: not remote (Orlando, FL)
-  [NVIDIA] Deep Learning Algorithm Engineering Intern - 2027  <- remote search: not remote (Poland)
-  [Tecavy] Forward Deployed Ai Engineer Internship  <- remote search: not remote (Pune Division, Maharashtra, India)
-  [Teradata] Software Engineer Intern — Agentic Database  <- remote search: not remote (San Diego, CA)
-  [Atlassian] AI Research Intern (PhD), 2027 Summer U.S.  <- remote search: not remote (San Francisco, CA)
-  [Intuitive] Computer Vision Software Engineering Intern  <- remote search: not remote (Sunnyvale, CA)
-  [Lockheed Martin] AI Factory Apps Team-Intern  <- remote search: not remote (Three Forks, GA)
-  [Lockheed Martin] AI Factory Apps team-Intern  <- remote search: not remote (Wilburton Number One, PA)
-  [Infinity Towers for Urban Development] Internship- Summer 2026  <- too old
-  [PwC] ETIC, Cyber Security Summer Internship  <- too old
-  [PwC] ETIC, Summer Internship - Custom Development  <- too old
-  [PwC] ETIC, Cloud Engineering Intern  <- too old
-  [PwC] ETIC, Talent Acquisition Intern  <- too old
+  [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
+  [Amazon / AWS] 2027 Area Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
