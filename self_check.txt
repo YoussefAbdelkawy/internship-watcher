@@ -1,4 +1,4 @@
-Self-check 2027-01-01 07:06
+Self-check 2027-01-01 07:42
 
   raw  kept  source
    27     3  Himalayas remote 'intern' Egypt
@@ -9,13 +9,13 @@ Self-check 2027-01-01 07:06
     1     0  Himalayas remote 'trainee' Egypt
     0     0  Himalayas remote 'trainee' anywhere
    10     2  LinkedIn companies 1 'trainee'
-   45     6  Workable board 'intern'
+   46     6  Workable board 'intern'
    10     3  LinkedIn companies 1 'summer student'
    36     8  Workable board 'internship'
    15     1  Workable board 'trainee'
     0     0  Workable board 'summer'
    10     1  LinkedIn companies 2 'intern'
-   51     2  Workable board 'student'
+   49     2  Workable board 'student'
     0     0  Workable board 'AI intern'   FAILED: HTTP 429 (rate limited)
    10     1  LinkedIn companies 2 'trainee'
     0     0  Workable board 'software intern'   FAILED: HTTP 429 (rate limited)
@@ -29,10 +29,10 @@ Self-check 2027-01-01 07:06
    10     2  LinkedIn companies 3 'summer student'
     2     0  LinkedIn companies 4 'intern'
     2     0  LinkedIn companies 4 'trainee'
-    1     0  LinkedIn companies 4 'summer student'
+    2     0  LinkedIn companies 4 'summer student'
     6     3  LinkedIn companies 5 'intern'
-   10     3  LinkedIn companies 5 'trainee'
-    5     2  LinkedIn companies 5 'summer student'
+   10     2  LinkedIn companies 5 'trainee'
+    7     3  LinkedIn companies 5 'summer student'
    10     4  LinkedIn Egypt 'intern'
    10     4  LinkedIn Egypt 'internship'
    10     0  LinkedIn Egypt 'trainee'
@@ -50,8 +50,8 @@ Self-check 2027-01-01 07:06
    60     0  Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate
    10     6  LinkedIn Egypt 'AI intern'
    10     6  LinkedIn Egypt 'artificial intelligence internship'
-   10     5  LinkedIn Egypt 'data science intern'
-    3     3  LinkedIn Egypt 'deep learning intern'
+   10     6  LinkedIn Egypt 'data science intern'
+    4     4  LinkedIn Egypt 'deep learning intern'
    10     3  LinkedIn Egypt 'NLP intern'
     3     3  LinkedIn Egypt 'computer vision intern'
    10     0  LinkedIn Egypt 'data analyst intern'
@@ -62,15 +62,15 @@ Self-check 2027-01-01 07:06
    10     4  LinkedIn Egypt 'generative AI intern'
    10     1  LinkedIn Egypt 'business intelligence intern'
    10     6  LinkedIn Egypt 'remote intern'
-   10     4  LinkedIn Egypt 'تدريب'
     0     0  Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com   FAILED: URLError: <urlopen error timed out>
+   29     7  LinkedIn Egypt 'تدريب'
    10     5  LinkedIn Egypt 'متدرب'
    10     0  LinkedIn remote 'remote AI intern'
    10     2  LinkedIn remote 'remote machine learning intern'
-   10     2  LinkedIn remote 'remote data science intern'
-   10     4  LinkedIn remote 'remote software engineer intern'
+   10     5  LinkedIn remote 'remote data science intern'
+    0     0  LinkedIn remote 'remote software engineer intern'   FAILED: HTTP 429 (rate limited)
    10     5  LinkedIn remote 'remote data analyst intern'
-   10     2  LinkedIn remote 'remote LLM NLP intern'
+    0     0  LinkedIn remote 'remote LLM NLP intern'   FAILED: HTTP 429 (rate limited)
    10     2  LinkedIn remote 'remote computer vision intern'
    10     6  LinkedIn remote 'remote backend developer intern'
    10     1  LinkedIn remote 'work from anywhere internship AI'
@@ -106,104 +106,104 @@ Self-check 2027-01-01 07:06
    11     0  Careers #207 Infomineo: https://apply.workable.com/infomineo
    10     1  Careers #214 Lamdax: https://apply.workable.com/lamdax
    28     0  Careers #221 Integrant: https://apply.workable.com/integrant
-    0     0  News #208 Kasha
-    1     0  News #209 AIS (Advanced Integrated Systems)
-    0     0  News #210 PaxeraHealth
-    1     0  News #211 SDG Group
-    0     0  News #212 Marketeers Research
-    0     0  News #213 FlairsTech
-    0     0  News #214 Lamdax
-    0     0  News #215 Modern Telecom Systems
-    0     0  News #216 Systems Limited
-    0     0  News #217 Property Finder
-    0     0  News #218 WideBot
-    0     0  News #220 Optomatica
-    0     0  News #221 Integrant
-    0     0  News #222 Si-Ware Systems
-    0     0  News #223 Smart Eye (Affectiva)
-    0     0  News #224 DevisionX
-    0     0  News #225 Digified
-    0     0  News #226 Nagwa
-    0     0  News #227 Link Development
-    0     0  News #228 Cequens
-    0     0  News #1 ARIA Technologies (Advanced Robotics for Industrial Automation)
-    0     0  News #2 Agthia Group
-    0     0  News #3 Al Ahli Bank of Kuwait - Egypt
-    0     0  News #4 AmCham Egypt
-    0     0  News #5 Arab African International Bank (AAIB)
-    0     0  News #6 Arab Bank
-    0     0  News #7 Arabco Developments
-    0     0  News #8 Arabtec Construction
-    0     0  News #9 Atlas Copco
-    0     0  News #10 Attijariwafa Bank Egypt
-    0     0  News #11 AvidBeam Technologies
-    0     0  News #12 AXA Life
-    0     0  News #13 AXA OneHealth
-    0     0  News #14 Bank NXT
-    0     0  News #15 Banque du Caire
-    0     0  News #16 Better Home Group
-    0     0  News #17 Black and Romans Machinery
-    0     0  News #18 Breathe Ltd
-    0     0  News #19 BYIT
-    0     0  News #20 Capgemini Egypt
+    2     0  News #21 Central Bank of Egypt
+    0     0  News #22 Clorox Egypt
+    0     0  News #23 Coca-Cola HBC
+    0     0  News #24 Coldwell Banker
+    0     0  News #25 Credit Agricole
+    0     0  News #26 Dabur
+    0     0  News #27 Deloitte
+    0     0  News #28 Deraya Insurance Brokerage
+    0     0  News #29 Digital Hub
+    0     0  News #30 Etisalat (e& Egypt)
+    0     0  News #31 EBank
+    0     0  News #32 EDECS
+    0     0  News #33 EGA
+    0     0  News #34 EgyProperty
+    0     0  News #35 Egyptian Competition Authority
+    0     0  News #36 Egytrans NOSCO
+    0     0  News #37 EISAC Automation
+    0     0  News #38 Ejada Systems
+    0     0  News #39 El-Tawheed for Advanced Industries
+    0     0  News #40 Electrolux
+    0     0  News #41 Elsaba Autoservice
+    1     0  News #42 Elsewedy Electric
+    0     0  News #43 EVA Pharma
+    0     0  News #44 Fixed Misr
+    0     0  News #45 Four Seasons Hotel Cairo at Nile Plaza
+    0     0  News #46 GB Corp
+    0     0  News #47 General Motors Egypt
+    0     0  News #48 German International University
+    1     0  News #49 German University in Cairo
+    0     0  News #50 Guardian Glass
+    0     0  News #51 Hiryo
+    0     0  News #52 Hitachi Energy
+    0     0  News #53 Hitachi Rail
+    0     0  News #54 ITIDA
+    0     0  News #55 KADesigns
+    0     0  News #56 Karm
+    0     0  News #57 Kayan Group
+    0     0  News #58 Kraft Heinz
+    0     0  News #59 Lime Consumer Finance
+    0     0  News #60 Loynova Commercial & Design
 
 Problems:
-LinkedIn companies 1 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 29 runs in a row]
-LinkedIn companies 1 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 31 runs in a row]
-LinkedIn companies 1 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 31 runs in a row]
-LinkedIn companies 2 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 73 runs in a row]
-LinkedIn companies 2 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
-Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 73 runs in a row]
-Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 70 runs in a row]
-Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 73 runs in a row]
-LinkedIn companies 2 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
-LinkedIn companies 3 'intern': stopped after 9 results: HTTP 429 (rate limited) [FAILING: 8 runs in a row]
-LinkedIn companies 3 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 31 runs in a row]
-LinkedIn companies 3 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 35 runs in a row]
-LinkedIn companies 4 'intern': stopped after 2 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
-LinkedIn companies 4 'trainee': stopped after 2 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn companies 4 'summer student': stopped after 1 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn companies 5 'intern': stopped after 6 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn companies 5 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
-LinkedIn companies 5 'summer student': stopped after 5 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
-LinkedIn Egypt 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
-LinkedIn Egypt 'internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 25 runs in a row]
-LinkedIn Egypt 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
-LinkedIn Egypt 'summer internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn Egypt 'student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
-LinkedIn Egypt 'co-op': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 25 runs in a row]
-LinkedIn Egypt 'working student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-LinkedIn Egypt 'machine learning intern': stopped after 8 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn Egypt 'artificial intelligence internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
-LinkedIn Egypt 'data science intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn Egypt 'deep learning intern': stopped after 3 results: HTTP 429 (rate limited) [FAILING: 13 runs in a row]
-LinkedIn Egypt 'NLP intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn Egypt 'computer vision intern': stopped after 3 results: HTTP 429 (rate limited) [FAILING: 9 runs in a row]
-LinkedIn Egypt 'data analyst intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-LinkedIn Egypt 'data engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
-LinkedIn Egypt 'software engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
-LinkedIn Egypt 'backend intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 24 runs in a row]
-LinkedIn Egypt 'LLM intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn Egypt 'generative AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn Egypt 'business intelligence intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn Egypt 'remote intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn Egypt 'تدريب': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 73 runs in a row]
-LinkedIn Egypt 'متدرب': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
-LinkedIn remote 'remote AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
-LinkedIn remote 'remote machine learning intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
-LinkedIn remote 'remote data science intern': not every posting was read: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
-LinkedIn remote 'remote software engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn remote 'remote data analyst intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
-LinkedIn remote 'remote LLM NLP intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
-LinkedIn remote 'remote computer vision intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 16 runs in a row]
-LinkedIn remote 'remote backend developer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
-LinkedIn remote 'work from anywhere internship AI': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 16 runs in a row]
-Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 73 runs in a row]
+LinkedIn companies 1 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 30 runs in a row]
+LinkedIn companies 1 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 32 runs in a row]
+LinkedIn companies 1 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 32 runs in a row]
+LinkedIn companies 2 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
+Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 74 runs in a row]
+LinkedIn companies 2 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 28 runs in a row]
+Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 74 runs in a row]
+Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 71 runs in a row]
+Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 74 runs in a row]
+LinkedIn companies 2 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 24 runs in a row]
+LinkedIn companies 3 'intern': stopped after 9 results: HTTP 429 (rate limited) [FAILING: 9 runs in a row]
+LinkedIn companies 3 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 32 runs in a row]
+LinkedIn companies 3 'summer student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 36 runs in a row]
+LinkedIn companies 4 'intern': stopped after 2 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
+LinkedIn companies 4 'trainee': stopped after 2 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn companies 4 'summer student': stopped after 2 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
+LinkedIn companies 5 'intern': stopped after 6 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
+LinkedIn companies 5 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
+LinkedIn companies 5 'summer student': stopped after 7 results: HTTP 429 (rate limited) [FAILING: 15 runs in a row]
+LinkedIn Egypt 'intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
+LinkedIn Egypt 'internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
+LinkedIn Egypt 'trainee': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 28 runs in a row]
+LinkedIn Egypt 'summer internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn Egypt 'student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 24 runs in a row]
+LinkedIn Egypt 'co-op': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 26 runs in a row]
+LinkedIn Egypt 'working student': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
+LinkedIn Egypt 'machine learning intern': stopped after 8 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
+LinkedIn Egypt 'AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn Egypt 'artificial intelligence internship': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 23 runs in a row]
+LinkedIn Egypt 'data science intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
+LinkedIn Egypt 'deep learning intern': stopped after 4 results: HTTP 429 (rate limited) [FAILING: 14 runs in a row]
+LinkedIn Egypt 'NLP intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
+LinkedIn Egypt 'computer vision intern': stopped after 3 results: HTTP 429 (rate limited) [FAILING: 10 runs in a row]
+LinkedIn Egypt 'data analyst intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
+LinkedIn Egypt 'data engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
+LinkedIn Egypt 'software engineer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 27 runs in a row]
+LinkedIn Egypt 'backend intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 25 runs in a row]
+LinkedIn Egypt 'LLM intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
+LinkedIn Egypt 'generative AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
+LinkedIn Egypt 'business intelligence intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn Egypt 'remote intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 74 runs in a row]
+LinkedIn Egypt 'تدريب': stopped after 29 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn Egypt 'متدرب': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 21 runs in a row]
+LinkedIn remote 'remote AI intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 16 runs in a row]
+LinkedIn remote 'remote machine learning intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 20 runs in a row]
+LinkedIn remote 'remote data science intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 22 runs in a row]
+LinkedIn remote 'remote software engineer intern': HTTP 429 (rate limited) [FAILING: 18 runs in a row]
+LinkedIn remote 'remote data analyst intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 18 runs in a row]
+LinkedIn remote 'remote LLM NLP intern': HTTP 429 (rate limited) [FAILING: 20 runs in a row]
+LinkedIn remote 'remote computer vision intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
+LinkedIn remote 'remote backend developer intern': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 19 runs in a row]
+LinkedIn remote 'work from anywhere internship AI': stopped after 10 results: HTTP 429 (rate limited) [FAILING: 17 runs in a row]
+Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 74 runs in a row]
 
-Internship titles filtered out (107):
+Internship titles filtered out (112):
   [The Studio] Graduate Sales & Supply Chain Intern  <- Himalayas: not an internship, or not open to Egypt
   [Linah Group] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
   [Company] Events Design Intern (2D/3D)  <- not a CS / AI title
@@ -239,6 +239,12 @@ Internship titles filtered out (107):
   [Minvo] YouTube Creator (Internship)  <- not a CS / AI title
   [Minvo] Instagram Creator (Internship)  <- not a CS / AI title
   [Linah Farms] Logistics Intern (Graduate Internship)  <- not a CS / AI title
+  [Linah Farms] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
+  [ServerHub] Sales Intern - Egypt  <- not a CS / AI title
+  [EGIC - Egyptian German Industrial Corporate] Marketing Internship (Graduates Programme)  <- not a CS / AI title
+  [The HR Game] Sales Development Representative (SDR) Internship  <- not a CS / AI title
+  [The HR Game] Sales Development Representative (SDR) Intern  <- not a CS / AI title
+  [Minvo] TikTok Creator (Internship)  <- not a CS / AI title
   [Signify] Specification Intern  <- not a CS / AI title
   [Aflatoun International] Regional Network Management Intern Francophone Africa  <- not a CS / AI title, or an excluded word
   [Aflatoun International] Regional Network Management Intern – Middle East & North Africa (MENA)  <- not a CS / AI title, or an excluded word
@@ -281,31 +287,30 @@ Internship titles filtered out (107):
   [Lamdax] Marketing Internship in Riyadh - Unpaid  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not in Egypt (Saudi Arabia)
   [Lamdax] Internship - Marketing & Mobile Flutter Development (Unpaid)  <- not in Egypt (Saudi Arabia)
-  [Lincoln Electric] Software Engineering Spring 2027 Internship (Remote - Canada)  <- remote search: limited to another country (Dundas, Ontario, Canada)
   [Los Alamos National Laboratory] Graduate Student Intern - Space Remote Sensing and Data Science  <- remote search: limited to another country (Los Alamos, NM)
   [Raft] AI/ML Intern - Summer 2027  <- remote search: limited to another country (McLean, VA)
   [NBME] NBME VIRTUAL Summer Internship in Measurement and Data Science  <- remote search: limited to another country (Philadelphia, PA)
+  [Staffline Solutions] Data Science Intern  <- remote search: limited to another country (United Kingdom)
   [Upstart] Applied Scientist Intern  <- remote search: limited to another country (United States)
   [Instacart] Data Science PhD Intern  <- remote search: limited to another country (United States)
   [NVIDIA] Software Engineering Intern  <- remote search: not remote (Armenia)
   [Arista Networks] Data Analytics Intern  <- remote search: not remote (Austin, TX)
-  [NVIDIA] PhD Research Intern, Efficient Deep Learning - 2027  <- remote search: not remote (California, United States)
   [NVIDIA] PhD Research Intern, Embodied and Agentic AI - 2027  <- remote search: not remote (California, United States)
+  [NVIDIA] PhD Research Intern, Efficient Deep Learning - 2027  <- remote search: not remote (California, United States)
   [NVIDIA] Software Engineering Intern, AI Inference Systems - Summer 2027  <- remote search: not remote (Canada)
   [Cologix, Inc.] Summer Internship - Data Center AI and Software Development  <- remote search: not remote (Columbus, OH)
-  [Ancestry] AI Discovery Co-Op - Agentic Personalization  <- remote search: not remote (Draper, UT)
   [NVIDIA] Relational Foundation Model Intern, Modern Data Stack – 2027  <- remote search: not remote (Hamburg, Hamburg, Germany)
   [WebstaurantStore] Logistics Data Analyst Intern (Remote Friendly)  <- remote search: not remote (Lititz, PA)
   [Johnson & Johnson Innovative Medicine] Summer Intern - AI/ML  <- remote search: not remote (Maidenhead, England, United Kingdom)
   [Lexsi Labs] AI Research Internship  <- remote search: not remote (Mumbai Metropolitan Region)
-  [Pegasystems] Software Engineer Intern - GenAI  <- remote search: not remote (Orlando, FL)
   [Tecavy] Forward Deployed Ai Engineer Internship  <- remote search: not remote (Pune Division, Maharashtra, India)
   [Teradata] Software Engineer Intern — Agentic Database  <- remote search: not remote (San Diego, CA)
   [Atlassian] AI Research Intern (PhD), 2027 Summer U.S.  <- remote search: not remote (San Francisco, CA)
   [ShopBack] Software Engineer Intern  <- remote search: not remote (San Francisco, CA)
   [Intuitive] Computer Vision Software Engineering Intern  <- remote search: not remote (Sunnyvale, CA)
   [Lockheed Martin] AI Factory Apps Team-Intern  <- remote search: not remote (Three Forks, GA)
-  [Lockheed Martin] AI Factory Apps team-Intern  <- remote search: not remote (Two Buttes, CO)
+  [Lockheed Martin] AI Factory Apps team-Intern  <- remote search: not remote (Three Lakes, FL)
+  [Raya Holding for Financial Investments] HR Graduate Intern  <- senior / graduate / past season
   [Infinity Towers for Urban Development] Internship- Summer 2026  <- too old
   [PwC] ETIC, Cyber Security Summer Internship  <- too old
   [PwC] ETIC, Summer Internship - Custom Development  <- too old
