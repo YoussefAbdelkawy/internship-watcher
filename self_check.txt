@@ -1,64 +1,73 @@
-Self-check 2027-01-01 12:31
+Self-check 2027-01-01 13:21
 
   raw  kept  source
    27     3  Himalayas remote 'intern' Egypt
    17     2  Himalayas remote 'intern' anywhere
     9     2  Himalayas remote 'internship' Egypt
     0     0  Himalayas remote 'internship' anywhere
-    6     0  LinkedIn companies 1.1
     1     0  Himalayas remote 'trainee' Egypt
     0     0  Himalayas remote 'trainee' anywhere
-    0     0  LinkedIn companies 2.1
-    0     0  LinkedIn companies 3.1
-   46     6  Workable board 'intern'
-    0     0  LinkedIn companies 4.1
-    1     0  LinkedIn companies 5.1
+   45     6  Workable board 'intern'
    36     8  Workable board 'internship'
    15     1  Workable board 'trainee'
-    9     0  LinkedIn Egypt 1 'intern'
     0     0  Workable board 'summer'
-   50     2  Workable board 'student'
-   70     0  LinkedIn Egypt 2 'internship'
+   49     2  Workable board 'student'
+    6     0  LinkedIn companies 1.1
+    0     0  LinkedIn companies 2.1
+    0     0  LinkedIn companies 3.1
+    0     0  LinkedIn companies 4.1
+    1     0  LinkedIn companies 5.1
+   10     0  LinkedIn Egypt 1 'intern'
     0     0  News: AI / data internships in Egypt
    72     0  Careers #20 Capgemini Egypt: sf:https://careers.capgemini.com
-  147     4  LinkedIn Egypt 3 'trainee'
+   70     0  LinkedIn Egypt 2 'internship'
+   80     0  LinkedIn Egypt 3 'trainee'
    70     0  LinkedIn Egypt 4 'student'
    41     0  Careers #27 Deloitte: deloitte:
-   99     4  LinkedIn Egypt 5 'trainee OR "co-op" OR "working student" OR "summer student")'
+   59     0  LinkedIn Egypt 5 'trainee OR "co-op" OR "working student" OR "summer student")'
    40     0  LinkedIn Egypt 6 'تدريب'
+    0     0  Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM
    18     0  Careers #52 Hitachi Energy: hitachienergy:
-   56     0  LinkedIn Egypt 7 'متدرب'
     8     1  Careers #61 Money Fellows: https://careers.moneyfellows.com/postings.json
+   57     0  LinkedIn Egypt 7 'متدرب'
     4     0  LinkedIn Egypt 8 'data analyst intern'
     0     0  LinkedIn Egypt 9 'software engineer intern'
     0     0  LinkedIn Egypt 10 'ning" OR "deep learning" OR NLP OR LLM OR "computer vision")'
     3     0  LinkedIn Egypt 11 'data analyst" OR "data engineer" OR "business intelligence")'
-    0     0  LinkedIn Egypt 12 'r student") AND (software OR backend OR developer OR remote)'
    60     0  Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate
+    0     0  LinkedIn Egypt 12 'r student") AND (software OR backend OR developer OR remote)'
    40     9  LinkedIn remote 'remote AI intern'
+   39     7  LinkedIn remote 'remote machine learning intern'
+   40    13  LinkedIn remote 'remote data science intern'
     0     0  Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com   FAILED: URLError: <urlopen error timed out>
-   40     8  LinkedIn remote 'remote machine learning intern'
+   40    15  LinkedIn remote 'remote software engineer intern'
+   40    11  LinkedIn remote 'remote data analyst intern'
     6     0  Careers #72 PwC ETIC: sf:https://careers.pwc.com
-   40    15  LinkedIn remote 'remote data science intern'
+   40     6  LinkedIn remote 'remote LLM NLP intern'
     0     0  Careers #75 Schneider Electric: jibe:https://careers.se.com   FAILED: TimeoutError: The read operation timed out
+   40     5  LinkedIn remote 'remote computer vision intern'
    22     0  Careers #85 Vodafone Egypt: sf:https://opportunities.vodafone.com
     4     1  Careers #101 Amazon / AWS: amazon.jobs
     4     2  Careers #102 Microsoft: pcsx:apply.careers.microsoft.com|microsoft.com
    17     0  Careers #106 Oracle: oracle:
-   40    16  LinkedIn remote 'remote software engineer intern'
-   40    14  LinkedIn remote 'remote data analyst intern'
+   40     8  LinkedIn remote 'remote backend developer intern'
+    0     0  Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External
+    0     0  Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+   40     9  LinkedIn remote 'work from anywhere internship AI'
+    0     0  Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers
     4     0  Careers #116 SAP: sapjobs:
     0     0  Careers #117 Expedia Group: https://expedia.wd108.myworkdayjobs.com/search
     7     0  Careers #119 Careem: https://boards.greenhouse.io/careem
     9     0  Careers #120 Ericsson: pcsx:jobs.ericsson.com|ericsson.com
-   40     7  LinkedIn remote 'remote LLM NLP intern'
+    1     0  Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External
+    8     0  Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa
+    2     0  Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
    13     0  Careers #128 EY: sf:https://careers.ey.com
    43     0  Careers #131 Henkel: henkel:
     3     0  Careers #150 Instabug: bamboohr:instabug
    16     0  Careers #159 Thndr: ashby:thndr
    10     0  Careers #161 Synapse Analytics: recruitee:synapseanalytics
     1     0  Careers #174 Bosta: bamboohr:bosta
-   40     6  LinkedIn remote 'remote computer vision intern'
    33     0  Careers #179 Lucidya: https://apply.workable.com/lucidya
     1     0  Careers #184 Dsquares: bamboohr:dsquares
     1     0  Careers #202 AlgoDriven: ashby:algodriven
@@ -66,76 +75,69 @@ Self-check 2027-01-01 12:31
    11     0  Careers #207 Infomineo: https://apply.workable.com/infomineo
    10     1  Careers #214 Lamdax: https://apply.workable.com/lamdax
    28     0  Careers #221 Integrant: https://apply.workable.com/integrant
-    0     0  News #181 Intixel
-    0     0  News #182 Rology
-    0     0  News #200 Intella
-    0     0  News #201 Sarmad
-    0     0  News #202 AlgoDriven
-    0     0  News #203 Jadeer
-    0     0  News #204 Centro CDX
-    0     0  News #205 Mondia
-    0     0  News #206 Smart Technology Solutions
-    0     0  News #207 Infomineo
-    0     0  News #208 Kasha
-    1     0  News #209 AIS (Advanced Integrated Systems)
-    0     0  News #210 PaxeraHealth
-    1     0  News #211 SDG Group
-    0     0  News #212 Marketeers Research
-    0     0  News #213 FlairsTech
-    0     0  News #214 Lamdax
-    0     0  News #215 Modern Telecom Systems
-    0     0  News #216 Systems Limited
-    0     0  News #217 Property Finder
-    0     0  News #218 WideBot
-   40     9  LinkedIn remote 'remote backend developer intern'
-    0     0  News #220 Optomatica
-    0     0  News #221 Integrant
-    0     0  News #222 Si-Ware Systems
-    0     0  News #223 Smart Eye (Affectiva)
-    0     0  News #224 DevisionX
-    0     0  News #225 Digified
-    0     0  News #226 Nagwa
-    0     0  News #227 Link Development
-    0     0  News #228 Cequens
-    0     0  News #1 ARIA Technologies (Advanced Robotics for Industrial Automation)
-    0     0  News #2 Agthia Group
-    0     0  News #3 Al Ahli Bank of Kuwait - Egypt
-    0     0  News #4 AmCham Egypt
-    0     0  News #5 Arab African International Bank (AAIB)
-    0     0  News #6 Arab Bank
-    0     0  News #7 Arabco Developments
-    0     0  News #8 Arabtec Construction
-   40    10  LinkedIn remote 'work from anywhere internship AI'
-    0     0  News #9 Atlas Copco
-    0     0  News #10 Attijariwafa Bank Egypt
+    0     0  News #11 AvidBeam Technologies
+    0     0  News #12 AXA Life
+    0     0  News #13 AXA OneHealth
+    0     0  News #14 Bank NXT
+    0     0  News #15 Banque du Caire
+    0     0  News #16 Better Home Group
+    0     0  News #17 Black and Romans Machinery
+    0     0  News #18 Breathe Ltd
+    0     0  News #19 BYIT
+    0     0  News #20 Capgemini Egypt
+    2     0  News #21 Central Bank of Egypt
+    0     0  News #22 Clorox Egypt
+    0     0  News #23 Coca-Cola HBC
+    0     0  News #24 Coldwell Banker
+    0     0  News #25 Credit Agricole
+    0     0  News #26 Dabur
+    0     0  News #27 Deloitte
+    0     0  News #28 Deraya Insurance Brokerage
+    0     0  News #29 Digital Hub
+    0     0  News #30 Etisalat (e& Egypt)
+    0     0  News #31 EBank
+    0     0  News #32 EDECS
+    0     0  News #33 EGA
+    0     0  News #34 EgyProperty
+    0     0  News #35 Egyptian Competition Authority
+    0     0  News #36 Egytrans NOSCO
+    0     0  News #37 EISAC Automation
+    0     0  News #38 Ejada Systems
+    0     0  News #39 El-Tawheed for Advanced Industries
+    0     0  News #40 Electrolux
+    0     0  News #41 Elsaba Autoservice
+    1     0  News #42 Elsewedy Electric
+    0     0  News #43 EVA Pharma
+    0     0  News #44 Fixed Misr
+    0     0  News #45 Four Seasons Hotel Cairo at Nile Plaza
+    0     0  News #46 GB Corp
+    0     0  News #47 General Motors Egypt
+    0     0  News #48 German International University
+    1     0  News #49 German University in Cairo
+    0     0  News #50 Guardian Glass
     0     0  Workable board 'AI intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'software intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'data intern'   FAILED: HTTP 429 (rate limited)
     0     0  Workable board 'تدريب'   FAILED: HTTP 429 (rate limited)
     0     0  Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search   FAILED: HTTP 429 (rate limited)
-    0     0  Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM   FAILED: HTTP 429 (rate limited)
    13     0  Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers
-  516    27  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers
-   11     5  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers
-   16     0  Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs
-    0     0  Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External
-    0     0  Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
-    0     0  Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers
-    1     0  Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External
-    8     0  Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa
-    2     0  Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers
+    0     0  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers   FAILED: HTTP 429 (rate limited)
+    0     0  Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs   FAILED: HTTP 429 (rate limited)
 
 Problems:
-Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 80 runs in a row]
-Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 80 runs in a row]
-Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 80 runs in a row]
-Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 80 runs in a row]
-Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 77 runs in a row]
-Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 80 runs in a row]
-Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search: HTTP 429 (rate limited)
-Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM: HTTP 429 (rate limited)
+Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com: URLError: <urlopen error timed out> [FAILING: 81 runs in a row]
+Careers #75 Schneider Electric: jibe:https://careers.se.com: TimeoutError: The read operation timed out [FAILING: 81 runs in a row]
+Workable board 'AI intern': HTTP 429 (rate limited) [FAILING: 81 runs in a row]
+Workable board 'software intern': HTTP 429 (rate limited) [FAILING: 81 runs in a row]
+Workable board 'data intern': HTTP 429 (rate limited) [FAILING: 78 runs in a row]
+Workable board 'تدريب': HTTP 429 (rate limited) [FAILING: 81 runs in a row]
+Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search: HTTP 429 (rate limited) [FAILING: 3 runs in a row]
+Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers: HTTP 429 (rate limited)
+Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers: HTTP 429 (rate limited)
+Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs: HTTP 429 (rate limited)
 
-Internship titles filtered out (121):
+Internship titles filtered out (111):
   [The Studio] Graduate Sales & Supply Chain Intern  <- Himalayas: not an internship, or not open to Egypt
   [Linah Group] HR Talent Acquisition Intern (3-months)  <- not a CS / AI title
   [Company] Events Design Intern (2D/3D)  <- not a CS / AI title
@@ -145,15 +147,8 @@ Internship titles filtered out (121):
   [Pipeline Gurus] BUE Technology Sales Internship - Guru Sales Academy  <- not a CS / AI title
   [Company] Sales Development Representative (SDR) Internship  <- not a CS / AI title
   [Company] Sales and Business Growth Internship  <- not a CS / AI title
-  [ABB] Aspire Internship - Electrical Engineering  <- not a CS / AI title
   [Egypt Education Platform] Student Affairs Specialist  <- not a CS / AI title
-  [Tech Mahindra] German Customer Service Specialist | Graduates & Undergraduates  <- not a CS / AI title
-  [Mercedes-Benz Egypt] Trainer Intern (1 Year)  <- not a CS / AI title
-  [PROMETEON TYRE GROUP] Domestic Distribution Internship - Graduates  <- not a CS / AI title
-  [Red Bull] Student Marketeer - Ain Shams Univeristy  <- not a CS / AI title
-  [Red Bull] Student Marketeer - Al Azhar University  <- not a CS / AI title
-  [Red Bull] Student Marketeer - El-Kasr El-Einy  <- not a CS / AI title
-  [Red Bull] Student Marketeer - Mansoura  <- not a CS / AI title
+  [ABB] Aspire Internship - Electrical Engineering  <- not a CS / AI title
   [Aflatoun International] Regional Network Management Intern Francophone Africa  <- not a CS / AI title, or an excluded word
   [Aflatoun International] Regional Network Management Intern – Middle East & North Africa (MENA)  <- not a CS / AI title, or an excluded word
   [Oakode] Educational Content and Curriculum Intern (remote position) - Fortune 100 brand  <- not a CS / AI title, or an excluded word
@@ -176,16 +171,11 @@ Internship titles filtered out (121):
   [LatticeFlow] Outbound Growth Intern (NAM)  <- not a CS / AI title, or an excluded word
   [Future Group] Talent Acquisition Internship  <- not a CS / AI title, or an excluded word
   [TNG Technology Consulting] Praktikum in der Softwareentwicklung (m/w/d) (Internship)  <- not a CS / AI title, or an excluded word
+  [Smart Technology Solutions] IT Business Development Trainee  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Area Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 Program Manager Intern, Amazon Operations  <- not a CS / AI title, or an excluded word
   [Amazon / AWS] 2027 WHS Intern  <- not a CS / AI title, or an excluded word
-  [Smart Technology Solutions] IT Business Development Trainee  <- not a CS / AI title, or an excluded word
   [Hitachi Energy] Intern  <- not a CS / AI title, or an excluded word
-  [Guardian Glass] GIU Semester Internship 2027  <- not a CS / AI title, or an excluded word
-  [PwC ETIC] ETIC, Cybersecurity Internship / Working Student  <- not a CS / AI title, or an excluded word
-  [PwC ETIC] ETIC, Cybersecurity Internship  <- not a CS / AI title, or an excluded word
-  [PwC ETIC] ETIC, Cyber Security Summer Internship  <- not a CS / AI title, or an excluded word
-  [PwC ETIC] ETIC, Talent Acquisition Intern  <- not a CS / AI title, or an excluded word
   [Lucidya] Activations and amp Campaigns Intern  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lamdax] Marketing Internship in Riyadh - Unpaid  <- not in Egypt (Riyadh, Saudi Arabia)
   [Lucidya] Customer Marketing & Product Marketing Knowledge Intern  <- not in Egypt (Saudi Arabia)
@@ -198,15 +188,14 @@ Internship titles filtered out (121):
   [Keyfactor] Software Development Intern, Analytics & AI  <- remote search: limited to another country (United States)
   [Stealth Startup] Data Analytics Intern  <- remote search: limited to another country (United States)
   [Meta] Software Engineering Intern  <- remote search: not remote (Bellevue, WA)
+  [Wayfair] Data Science (Technology) Intern - Summer 2027  <- remote search: not remote (Boston, MA)
   [Meta] Research Scientist Intern, Exocentric-to-Egocentric Video Generation (PhD)  <- remote search: not remote (Burlingame, CA)
   [NVIDIA] PhD Research Intern, Efficient Deep Learning - 2027  <- remote search: not remote (California, United States)
-  [Toyota Research Institute] Robotics Intern, Human Aware Interactions and Learning  <- remote search: not remote (Cambridge, MA)
   [Philips] Intern - Software developer  <- remote search: not remote (Chennai, Tamil Nadu, India)
   [BCG X] Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X  <- remote search: not remote (Dubai, Dubai, United Arab Emirates)
   [ByteDance] AI Evaluation Engineer Intern (Corporate Service System - Evaluation & Analysis) - 2027 Start (PhD)  <- remote search: not remote (Dubai, Dubai, United Arab Emirates)
   [EngRadar] Software Engineering Intern, Apple Services - Dublin, Ireland  <- remote search: not remote (Dublin, County Dublin, Ireland)
   [Bose Corporation] Audio Machine Learning Research Intern | Summer 2027  <- remote search: not remote (Framingham, MA)
-  [InterDigital, Inc.] Intern, Deep learning and Neural Network Optimization and Deployment for SDR-to-HDR Conversion  <- remote search: not remote (Greater Rennes Metropolitan Area)
   [F13 Technologies] AWS Cloud Intern  <- remote search: not remote (India)
   [BNP Paribas CIB] Global Markets Trainee Academy 2027 - Artificial Intelligence  <- remote search: not remote (Lisboa, Lisbon, Portugal)
   [BNP Paribas] Global Markets Trainee Academy 2027 - Artificial Intelligence  <- remote search: not remote (Lisbon, Lisbon, Portugal)
@@ -216,26 +205,30 @@ Internship titles filtered out (121):
   [Toyota Research Institute] Human-Centered AI Research Intern, Human Language Models  <- remote search: not remote (Los Altos, CA)
   [Toyota Research Institute] Robotics Intern, Manipulation  <- remote search: not remote (Los Altos, CA)
   [InterDigital, Inc.] PhD Research Intern, AI Lab  <- remote search: not remote (Los Altos, CA)
+  [Amazon] Software Development Engineer Intern/Co-Op, ROBOTICS - 2027  <- remote search: not remote (Middlesex County, MA)
   [LinkedIn] AI/ML Engineer Intern – Generative AI, PhD – Summer 2027 (Mountain View, CA)  <- remote search: not remote (Mountain View, CA)
-  [Sigma] AI/ML PhD Intern (Summer 2027)  <- remote search: not remote (New York, NY)
+  [Figma] PhD Intern, AI Applied Scientist (2027)  <- remote search: not remote (New York, NY)
   [DoorDash] Software Engineer, Intern (Summer 2027) - US  <- remote search: not remote (New York, NY)
-  [Palantir Technologies] Software Engineer, Internship - Infrastructure  <- remote search: not remote (New York, NY)
   [Cooper Standard] AI & Digital Tools Intern, Fluids Product Development  <- remote search: not remote (Northville, MI)
+  [Artefact] R&D Intern - Fairness in Deep Learning - Paris  <- remote search: not remote (Paris, Île-de-France, France)
   [Helsing] AI Research Intern (PhD) – 3D Computer Vision  <- remote search: not remote (Paris, Île-de-France, France)
   [Motorola Solutions] Edge AI Engineering Intern (Summer 2027)  <- remote search: not remote (Plantation, FL)
   [Meta] Research Scientist Intern, Eye Tracking and Health (PhD)  <- remote search: not remote (Redmond, WA)
+  [The Church of Jesus Christ of Latter-day Saints] 2027 Software Engineer Technical Intern (May and August hires)  <- remote search: not remote (Riverton, UT)
   [Teradata] Product Manager Intern - Agentic Developer Platform  <- remote search: not remote (San Diego, CA)
-  [Figma] PhD Intern, AI Applied Scientist (2027)  <- remote search: not remote (San Francisco, CA)
+  [Planet] Intern, Software Engineer - Enterprise AI  <- remote search: not remote (San Francisco, CA)
+  [Sigma] AI/ML PhD Intern (Summer 2027)  <- remote search: not remote (San Francisco, CA)
   [Serval] Software Engineer Intern  <- remote search: not remote (San Francisco, CA)
   [sambanova] Machine Learning Engineer Intern  <- remote search: not remote (San Jose, CA)
   [sambanova] AI Performance Engineer Intern  <- remote search: not remote (San Jose, CA)
   [Verkada] Backend Software Engineering Intern 2027  <- remote search: not remote (San Mateo, CA)
+  [Forward] AI Engineering Intern  <- remote search: not remote (Santa Clara, CA)
   [Amazon] 2027 Applied Science Internship - Natural Language Processing and Speech Technologies - United States, PhD Student Science Recruiting  <- remote search: not remote (Seattle, WA)
   [Amazon] 2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting  <- remote search: not remote (Seattle, WA)
   [Shield] Summer 2027 - Software Engineer Intern  <- remote search: not remote (Seattle, WA)
+  [Skills & Workforce Development Agency (SWDA)] AI & Process Innovation Intern (CPSD)  <- remote search: not remote (Singapore, Singapore)
   [Skills & Workforce Development Agency (SWDA)] Data Analytics and Automation Intern (QMD)  <- remote search: not remote (Singapore, Singapore)
   [Skills & Workforce Development Agency (SWDA)] Business Data Analytics Intern (WSD)  <- remote search: not remote (Singapore, Singapore)
-  [Skills & Workforce Development Agency (SWDA)] AI & Process Innovation Intern (CPSD)  <- remote search: not remote (Singapore, Singapore)
   [Skills & Workforce Development Agency (SWDA)] Software Engineer Intern – SWDA OurWorkforce (DX.EC)  <- remote search: not remote (Singapore, Singapore)
   [Skills & Workforce Development Agency (SWDA)] Software Engineer Intern – Career & Skills Passport (CSP) (DX.WOC)  <- remote search: not remote (Singapore, Singapore)
   [Revolut] Internship Programme 2027: Software Engineer (iOS)  <- remote search: not remote (Spain)
@@ -243,6 +236,7 @@ Internship titles filtered out (121):
   [BCG X] [Banco de Talentos] Forward Deployed AI Scientist Intern, Brazil - BCG X  <- remote search: not remote (São Paulo, São Paulo, Brazil)
   [Deloitte] Analyst Intern, Software Engineering, Innovation CoE - 2027 - Toronto  <- remote search: not remote (Toronto, Ontario, Canada)
   [Capital One] Intern, Data Scientist - Summer 2027  <- remote search: not remote (Toronto, Ontario, Canada)
+  [Amazon] Software Development Engineer Intern, ROBOTICS - 2027  <- remote search: not remote (Toronto, Ontario, Canada)
   [Capital One] Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027  <- remote search: not remote (Toronto, Ontario, Canada)
   [DoorDash] Software Engineer, Intern (Summer 2027) - TOR  <- remote search: not remote (Toronto, Ontario, Canada)
   [Capital One] Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027  <- remote search: not remote (Toronto, Ontario, Canada)
@@ -253,7 +247,5 @@ Internship titles filtered out (121):
   [ASTM International] Intern, Additive Manufacturing Data Analyst  <- remote search: not remote (United States)
   [QuinStreet] Performance Marketing & Analytics Internship Program (Undergraduate - Spring 2027 Graduates)  <- remote search: not remote (United States)
   [Corpay] Software Developer (Co-op)  <- remote search: not remote (Vancouver, British Columbia, Canada)
-  [Amazon] Software Development Engineer Intern/Co-Op, ROBOTICS - 2027  <- remote search: not remote (Westborough, MA)
   [StandardAero] Student/Intern - Data Analyst  <- remote search: not remote (Winnipeg, Manitoba, Canada)
   [RIVR] SLAM / Computer Vision Intern, RIVR  <- remote search: not remote (Zurich, Zurich, Switzerland)
-  [Raya Holding for Financial Investments] HR Graduate Intern  <- senior / graduate / past season
