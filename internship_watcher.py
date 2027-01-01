@@ -582,7 +582,7 @@ class RateLimited(Exception):
 
 
 # Seconds between two requests to one site, all its subdomains together (1 s for any other host).
-HOST_GAP = {"linkedin.com": 2.5, "workable.com": 5, "myworkdayjobs.com": 5}
+HOST_GAP = {"linkedin.com": 4, "workable.com": 5, "myworkdayjobs.com": 5}
 _next_slot, _slot_lock = {}, threading.Lock()
 DEADLINE = [float("inf")]
 
@@ -606,14 +606,15 @@ def backoff(attempt, retry_after=None):
     return max(wait, 1) if wait <= 120 else None
 
 
-def fetch(url, timeout=25, data=None, headers=None, retries=3):
+def fetch(url, timeout=25, data=None, headers=None, retries=3, rest=None):
+    """rest: seconds to wait after a 429 that has no Retry-After (default 15 / 30 / 60)."""
     h = {"User-Agent": USER_AGENT, "Accept-Language": "en,ar;q=0.8"}
     h.update(headers or {})
     body = json.dumps(data).encode() if isinstance(data, (dict, list)) else data
     if isinstance(data, (dict, list)):
         h.setdefault("Content-Type", "application/json")
     req = urllib.request.Request(url, data=body, headers=h)
-    retries = min(retries, getattr(TALLY, "retries", retries))
+    few = min(retries, getattr(TALLY, "retries", retries))  # for errors and timeouts; a 429 always gets every try
     for attempt in range(retries + 1):
         if time.monotonic() > DEADLINE[0]:
             raise OutOfTime("run time limit reached")
@@ -625,16 +626,17 @@ def fetch(url, timeout=25, data=None, headers=None, retries=3):
         except urllib.error.HTTPError as e:
             if e.code not in (429, 999, 500, 502, 503, 504):
                 raise
-            wait = backoff(attempt, e.headers.get("Retry-After"))
-            if attempt == retries or wait is None or (attempt and e.code == 429 and getattr(TALLY, "later", False)):
-                if e.code in (429, 999):
+            limited = e.code in (429, 999)
+            wait = backoff(attempt, e.headers.get("Retry-After") or (str(rest) if rest and limited else None))
+            if attempt >= (retries if limited else few) or wait is None or (attempt and e.code == 429 and getattr(TALLY, "later", False)):
+                if limited:
                     raise RateLimited(f"HTTP {e.code} (rate limited)")
                 raise
             time.sleep(wait)
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             if isinstance(getattr(e, "reason", None), ssl.SSLCertVerificationError) and data is None:
                 return fetch_curl(url, h)
-            if attempt == retries:
+            if attempt >= few:
                 raise
             time.sleep(backoff(attempt))
 
@@ -648,7 +650,8 @@ def fetch_curl(url, headers):
     cmd = [curl, "-sSL", "--proto", "=https", "--proto-redir", "=https", "--max-time", "40", "-w", "\n%{http_code}"]
     for k, v in headers.items():
         cmd += ["-H", f"{k}: {v}"]
-    r = subprocess.run(cmd + ["--", url], capture_output=True, timeout=60)
+    r = subprocess.run(cmd + ["--", url], capture_output=True, timeout=60,
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     body, _, code = r.stdout.decode("utf-8", errors="replace").rpartition("\n")
     if r.returncode != 0 or not code.isdigit():
         raise ConnectionError("curl: " + r.stderr.decode(errors="replace").strip()[:200])
@@ -816,7 +819,7 @@ def linkedin_search(keywords="", pages=25, period="", location="Egypt", geo="106
     """All results pages (10 cards each). LinkedIn pads a search with unrelated jobs after the real matches, so it stops
     after 3 pages in a row without an internship. If LinkedIn blocks half-way, what was already read is kept.
     The guest search ignores its experience and remote filters, so neither is used.
-    period r86400=day, r604800=week, r2592000=month, empty=any time."""
+    period r<seconds>: posted within that time, empty=any time."""
     results, ids, dry, start = [], set(), 0, 0
     for _ in range(pages):
         q = {"keywords": keywords, "location": location, "geoId": geo, "start": start}
@@ -825,7 +828,8 @@ def linkedin_search(keywords="", pages=25, period="", location="Egypt", geo="106
         if companies:
             q["f_C"] = ",".join(map(str, companies))
         try:
-            cards = _parse_linkedin(fetch(LI_API + "?" + urllib.parse.urlencode(q)))
+            # LinkedIn answers about half of all requests with 429 whatever the pace; asking again a bit later works.
+            cards = _parse_linkedin(fetch(LI_API + "?" + urllib.parse.urlencode(q), retries=8, rest=8))
         except Exception as e:
             if not results:
                 raise
@@ -898,10 +902,10 @@ def remote_verdict(text):
 UNSTATED_NOTE = "remote; the posting doesn't say which countries: check before applying"
 
 
-def linkedin_remote(state, keywords, pages):
+def linkedin_remote(state, keywords, pages, period):
     """Remote AI / data / software internships worldwide. Each candidate's posting is read once; the answer is kept."""
     checked = state.setdefault("remote_checked", {})
-    cards = linkedin_search(keywords, pages=pages, period="r2592000", location="Worldwide", geo="92000000")
+    cards = linkedin_search(keywords, pages=pages, period=period, location="Worldwide", geo="92000000")
     saw(len(cards))
     out = []
     for c in cards:
@@ -913,7 +917,7 @@ def linkedin_remote(state, keywords, pages):
         verdict = (checked.get(c["id"]) or [None])[0]
         if not verdict:
             try:
-                page = fetch(LI_DETAIL + c["id"])
+                page = fetch(LI_DETAIL + c["id"], retries=8, rest=8)
             except (RateLimited, OutOfTime) as e:  # not cached, so they are read next time
                 TALLY.partial = f"not every posting was read: {e}"
                 break
@@ -1063,7 +1067,7 @@ def careers_workday(comp, url):
     facet = _workday_egypt_facet(page({}, "", 0).get("facets"))
     facets, text = ({facet[0]: facet[1]}, "") if facet else ({}, "intern Egypt")  # no Egypt filter: keyword search
     out, offset, total = [], 0, None
-    while offset < 300:
+    while offset < 1000:
         data = page(facets, text, offset)
         if total is None:
             total = data.get("total") or 0  # Workday only sends the total with the first page
@@ -1077,7 +1081,6 @@ def careers_workday(comp, url):
         offset += 20
         if not posts or offset >= total or (not facet and offset >= 60):
             break
-        time.sleep(3)
     return out
 
 
@@ -1491,12 +1494,13 @@ def news_ai():
 # Running all sources
 # ---------------------------------------------------------------------------
 # Searches across ALL companies in Egypt. The most general come first; the rest catch titles those rank too low.
-EGYPT_LINKEDIN = ["intern", "internship", "trainee", "summer internship", "student", "co-op", "working student",
-                  "machine learning intern", "AI intern", "artificial intelligence internship", "data science intern",
-                  "deep learning intern", "NLP intern", "computer vision intern", "data analyst intern",
-                  "data engineer intern", "software engineer intern", "backend intern", "LLM intern",
-                  "generative AI intern", "business intelligence intern", "remote intern", "تدريب", "متدرب"]
-COMPANY_WORDS = ["intern", "trainee", "summer student"]  # searched inside all listed companies at once
+INTERN_WORDS = '(intern OR internship OR trainee OR "co-op" OR "working student" OR "summer student")'
+EGYPT_LINKEDIN = ["intern", "internship", "trainee", "student", INTERN_WORDS, "تدريب", "متدرب",
+                  "data analyst intern", "software engineer intern",
+                  INTERN_WORDS + ' AND (AI OR "artificial intelligence" OR "machine learning" OR "deep learning" OR NLP OR LLM OR "computer vision")',
+                  INTERN_WORDS + ' AND ("data science" OR "data analyst" OR "data engineer" OR "business intelligence")',
+                  INTERN_WORDS + ' AND (software OR backend OR developer OR remote)']
+COMPANY_WORDS = [INTERN_WORDS]  # searched inside all listed companies at once
 REMOTE_LINKEDIN = ["remote AI intern", "remote machine learning intern", "remote data science intern",
                    "remote software engineer intern", "remote data analyst intern", "remote LLM NLP intern",
                    "remote computer vision intern", "remote backend developer intern", "work from anywhere internship AI"]
@@ -1510,6 +1514,7 @@ def run_sources(state, full=False, test=False):
     found, errors, report = [], [], []
     fails = state.setdefault("fails", {})  # source -> how many runs in a row it has failed
     DEADLINE[0] = time.monotonic() + MAX_RUN_MINUTES * 60
+    started = time.time()
 
     def attempt(label, fn, later=False):
         """True / False, or None (nothing recorded) if rate limited and it may be tried again later in this run."""
@@ -1537,20 +1542,30 @@ def run_sources(state, full=False, test=False):
             errors.append(f"{label}: {problem}{again}")
         else:
             fails.pop(label, None)
+            if label.startswith("LinkedIn"):
+                state.setdefault("li_ok", {})[label] = started
         report.append((label, ok, len(items), items[:3] if ok else problem, TALLY.raw))
         return ok
+
+    def since(label):
+        """Posted since this search last got through, plus a day; 7 days the first time. Older ones were read before."""
+        gap = time.time() - state.setdefault("li_ok", {}).get(label, time.time() - 6 * 86400)
+        return f"r{int(min(gap + 86400, 30 * 86400))}"
 
     pages = 1 if test else 25
     linkedin, other = [], []
     ids = sorted({i for v in LI_IDS.values() for i in v})
     for n in range(0, len(ids), 100):
-        for word in COMPANY_WORDS:
-            linkedin.append((f"LinkedIn companies {n // 100 + 1} '{word}'",
-                             lambda n=n, word=word: from_linkedin(linkedin_search(word, pages, companies=ids[n:n + 100]))))
-    for kw in EGYPT_LINKEDIN:
-        linkedin.append((f"LinkedIn Egypt '{kw}'", lambda kw=kw: from_linkedin(linkedin_search(kw, pages))))
+        for i, word in enumerate(COMPANY_WORDS, 1):
+            label = f"LinkedIn companies {n // 100 + 1}.{i}"
+            linkedin.append((label, lambda n=n, word=word, label=label: from_linkedin(
+                linkedin_search(word, pages, since(label), companies=ids[n:n + 100]))))
+    for i, kw in enumerate(EGYPT_LINKEDIN, 1):
+        label = f"LinkedIn Egypt {i} '{kw[-60:]}'"
+        linkedin.append((label, lambda kw=kw, label=label: from_linkedin(linkedin_search(kw, pages, since(label)))))
     for kw in REMOTE_LINKEDIN:
-        linkedin.append((f"LinkedIn remote '{kw}'", lambda kw=kw: linkedin_remote(state, kw, 1 if test else 4)))
+        label = f"LinkedIn remote '{kw}'"
+        linkedin.append((label, lambda kw=kw, label=label: linkedin_remote(state, kw, 1 if test else 4, since(label))))
 
     for q in ("intern", "internship", "trainee"):
         for where in ({"country": "EG"}, {"worldwide": "true"}):
@@ -1642,8 +1657,8 @@ def run(show_all=False, open_report=True, full=False):
     # Careers-site links win over LinkedIn copies of the same job (dedupe keeps the first one as main link).
     found.sort(key=lambda it: 0 if it["source"].startswith("Careers") else 1)
     write_self_check(report, errors)
-    careers_ok = {int(m.group(1)) for label, good, *_ in report if good
-                  for m in [re.match(r"Careers #(\d+) ", label)] if m}
+    sites = [(int(m.group(1)), good) for label, good, *_ in report for m in [re.match(r"Careers #(\d+) ", label)] if m]
+    careers_ok = {num for num, _ in sites} - {num for num, good in sites if not good}  # every page of the company was read
     # Pinpoint and Workable list every job a company has: anything not there has closed, wherever else it shows.
     complete = {c["num"] for c in ALL_COMPANIES if c["num"] in careers_ok
                 and any(u.endswith("/postings.json") or "apply.workable.com/" in u for u in c["careers"])}
@@ -1666,10 +1681,10 @@ def run(show_all=False, open_report=True, full=False):
             "note": it["note"], "remote": it["remote"], "tags": it["tags"], "also": it.get("also", {}),
             "first_seen": current.get(title_key(it["company"], it["title"]), {}).get("first_seen", TODAY.isoformat()),
             "last_seen": TODAY.isoformat()}
-    # forget openings not seen for 14 days (they have probably closed), openings that left a careers site
+    # forget openings not seen for 14 days (LinkedIn, where only recent postings are searched: 30), openings that left a careers site
     # that answered this run, and anything that no longer fits (CS only, non-graduate)
     current = {k: v for k, v in current.items()
-               if (TODAY - date.fromisoformat(v["last_seen"])).days <= 14
+               if (TODAY - date.fromisoformat(v["last_seen"])).days <= (30 if v["source"] == "LinkedIn" else 14)
                and not (v["company"] in careers_ok and k not in on_site
                         and (v["source"].startswith("Careers") or (v["company"] in complete and not (
                             v["posted"] and (TODAY - date.fromisoformat(v["posted"])).days <= 10))))
