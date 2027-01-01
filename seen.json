@@ -330,7 +330,9 @@
   "li:4505886226",
   "li:4505890031",
   "li:4505891181",
+  "li:4506000705",
   "li:4506002244",
+  "li:4506002658",
   "li:4506003518",
   "li:4506005355",
   "li:4506007219",
@@ -444,9 +446,13 @@
   "li:4506785444",
   "li:4506785602",
   "li:4506787411",
+  "li:4506787992",
   "li:4506788513",
+  "li:4506788909",
   "li:4506789605",
+  "li:4506790867",
   "li:4506791186",
+  "li:4506791777",
   "li:4506797276",
   "li:4506843552",
   "li:4506844502",
@@ -460,7 +466,11 @@
   "li:4507094546",
   "li:4507101042",
   "li:4507101047",
+  "li:4507102446",
+  "li:4507104392",
   "li:4507105053",
+  "li:4507105298",
+  "li:4507106315",
   "li:4507109078",
   "li:4507305082",
   "li:4507326829",
@@ -593,6 +603,7 @@
   "x:coa holding company|quality assurance intern",
   "x:coinslive|full stack ai engineer intern",
   "x:college kaksha|ai prompt engineering intern generative ai prompt design ai tools",
+  "x:college kaksha|business analyst intern business intelligence market research",
   "x:college kaksha|data analyst intern python data visualization business intelligence",
   "x:college kaksha|data analyst intern python sql data visualization",
   "x:college kaksha|data analyst intern sql power bi advanced excel",
@@ -644,6 +655,7 @@
   "x:medtoureasy chennai|data analysis trainee",
   "x:medtoureasy dubai|data analytics trainee",
   "x:medtoureasy dwarka|data analytics trainee",
+  "x:medtoureasy hyderabad|data analyst trainee",
   "x:medtoureasy hyderabad|data analytics trainee",
   "x:medtoureasy jaipur|data analytics trainee",
   "x:medtoureasy uae|data analyst trainee",
@@ -718,6 +730,7 @@
   "x:zovu|mobile application developer internship remote",
   "x:zynvex solutions|ai machine learning intern",
   "x:zynvex solutions|frontend development intern zynvex solutions",
+  "x:zynvex solutions|full stack development intern",
   "x:zynvex solutions|full stack development intern zynvex solutions",
   "x:zynvex solutions|web development intern zynvex solutions"
  ],
@@ -1325,7 +1338,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506789605",
+   "url": "https://www.linkedin.com/jobs/view/4506783858",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -1333,7 +1346,7 @@
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506783858"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506789605"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
@@ -1416,8 +1429,8 @@
   "x:college kaksha|data science intern python machine learning data analytics": {
    "company": 0,
    "company_name": "College KakshA",
-   "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
-   "url": "https://www.linkedin.com/jobs/view/4506781340",
+   "title": ". Data Science Intern | Python | Machine Learning | Data Analytics",
+   "url": "https://www.linkedin.com/jobs/view/4507102446",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -1826,7 +1839,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | SQL | Power BI | Advanced Excel",
-   "url": "https://www.linkedin.com/jobs/view/4506771601",
+   "url": "https://www.linkedin.com/jobs/view/4507106315",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -1961,16 +1974,14 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506785442",
+   "url": "https://www.linkedin.com/jobs/view/4506785444",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506785444"
-   },
+   "also": {},
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
   },
@@ -2038,7 +2049,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "MERN Stack Developer Intern | MongoDB | Express.js | React.js | Node.js",
-   "url": "https://www.linkedin.com/jobs/view/4506784186",
+   "url": "https://www.linkedin.com/jobs/view/4507105298",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -2098,7 +2109,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Python | SQL | Data Visualization",
-   "url": "https://www.linkedin.com/jobs/view/4506767749",
+   "url": "https://www.linkedin.com/jobs/view/4506791777",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -2417,7 +2428,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "AI & Prompt Engineering Intern | Generative AI | Prompt Design | AI Tools",
-   "url": "https://www.linkedin.com/jobs/view/4506776501",
+   "url": "https://www.linkedin.com/jobs/view/4506790867",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -3321,7 +3332,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Python | Data Visualization | Business Intelligence",
-   "url": "https://www.linkedin.com/jobs/view/4506776495",
+   "url": "https://www.linkedin.com/jobs/view/4507104392",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -3396,7 +3407,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Frontend Developer Intern | HTML | CSS | JavaScript | React.js",
-   "url": "https://www.linkedin.com/jobs/view/4506772591",
+   "url": "https://www.linkedin.com/jobs/view/4506787992",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -3616,18 +3627,63 @@
    "also": {},
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
+  },
+  "x:medtoureasy hyderabad|data analyst trainee": {
+   "company": 0,
+   "company_name": "MedTourEasy Hyderabad",
+   "title": "Data Analyst Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4506000705",
+   "source": "LinkedIn",
+   "location": "United Arab Emirates",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:zynvex solutions|full stack development intern": {
+   "company": 0,
+   "company_name": "Zynvex Solutions",
+   "title": "Full Stack Development Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506002658",
+   "source": "LinkedIn",
+   "location": "Islāmābād, Pakistan",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:college kaksha|business analyst intern business intelligence market research": {
+   "company": 0,
+   "company_name": "College Kaksha",
+   "title": "Business Analyst Intern | Business Intelligence | Market Research",
+   "url": "https://www.linkedin.com/jobs/view/4506788909",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   }
  },
- "last_run": "2027-01-01T17:39:54.751995",
+ "last_run": "2027-01-01T18:26:33.579820",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 85,
-  "Workable board 'software intern'": 85,
-  "Workable board 'تدريب'": 85,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 85,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 85,
-  "Workable board 'data intern'": 82,
+  "Workable board 'AI intern'": 86,
+  "Workable board 'software intern'": 86,
+  "Workable board 'تدريب'": 86,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 86,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 86,
+  "Workable board 'data intern'": 83,
   "LinkedIn Egypt 'trainee'": 31,
   "LinkedIn Egypt 'co-op'": 28,
   "LinkedIn Egypt 'intern'": 30,
@@ -3667,19 +3723,12 @@
   "LinkedIn companies 5 'summer student'": 18,
   "LinkedIn Egypt 'computer vision intern'": 12,
   "LinkedIn companies 3 'intern'": 12,
-  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 7,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 5,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 2,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 2,
-  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 2,
-  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 2,
-  "Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa": 2,
-  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 1,
-  "Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External": 1,
-  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 1,
-  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 1
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 6,
+  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 3,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 3,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 3
  },
- "news_cursor": 65,
+ "news_cursor": 105,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -6004,35 +6053,83 @@
   "4466134044": [
    "not remote",
    "2027-01-01"
+  ],
+  "4506790867": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507102446": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506000705": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507104392": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4501050374": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506002658": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507105298": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506790655": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506787992": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507106315": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506791777": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506788909": [
+   "unstated",
+   "2027-01-01"
   ]
  },
  "unsent": [],
  "li_ok": {
-  "LinkedIn companies 1.1": 1798822811.7252092,
-  "LinkedIn companies 2.1": 1798822811.7252092,
-  "LinkedIn companies 3.1": 1798822811.7252092,
-  "LinkedIn companies 4.1": 1798822811.7252092,
-  "LinkedIn companies 5.1": 1798822811.7252092,
-  "LinkedIn Egypt 1 'intern'": 1798822811.7252092,
-  "LinkedIn Egypt 2 'internship'": 1798822811.7252092,
-  "LinkedIn Egypt 4 'student'": 1798822811.7252092,
-  "LinkedIn Egypt 6 'تدريب'": 1798822811.7252092,
-  "LinkedIn Egypt 7 'متدرب'": 1798822811.7252092,
-  "LinkedIn Egypt 8 'data analyst intern'": 1798822811.7252092,
-  "LinkedIn Egypt 9 'software engineer intern'": 1798822811.7252092,
-  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798822811.7252092,
-  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798822811.7252092,
-  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798822811.7252092,
-  "LinkedIn remote 'remote AI intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote machine learning intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote data science intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote software engineer intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote data analyst intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote LLM NLP intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote computer vision intern'": 1798822811.7252092,
-  "LinkedIn remote 'remote backend developer intern'": 1798822811.7252092,
-  "LinkedIn remote 'work from anywhere internship AI'": 1798822811.7252092,
-  "LinkedIn Egypt 3 'trainee'": 1798822811.7252092,
-  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798822811.7252092
+  "LinkedIn companies 1.1": 1798826413.3070416,
+  "LinkedIn companies 2.1": 1798826413.3070416,
+  "LinkedIn companies 3.1": 1798826413.3070416,
+  "LinkedIn companies 4.1": 1798826413.3070416,
+  "LinkedIn companies 5.1": 1798826413.3070416,
+  "LinkedIn Egypt 1 'intern'": 1798826413.3070416,
+  "LinkedIn Egypt 2 'internship'": 1798826413.3070416,
+  "LinkedIn Egypt 4 'student'": 1798826413.3070416,
+  "LinkedIn Egypt 6 'تدريب'": 1798826413.3070416,
+  "LinkedIn Egypt 7 'متدرب'": 1798826413.3070416,
+  "LinkedIn Egypt 8 'data analyst intern'": 1798826413.3070416,
+  "LinkedIn Egypt 9 'software engineer intern'": 1798826413.3070416,
+  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798826413.3070416,
+  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798826413.3070416,
+  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798826413.3070416,
+  "LinkedIn remote 'remote AI intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote machine learning intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote data science intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote software engineer intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote data analyst intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote LLM NLP intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote computer vision intern'": 1798826413.3070416,
+  "LinkedIn remote 'remote backend developer intern'": 1798826413.3070416,
+  "LinkedIn remote 'work from anywhere internship AI'": 1798826413.3070416,
+  "LinkedIn Egypt 3 'trainee'": 1798826413.3070416,
+  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798826413.3070416
  }
 }
