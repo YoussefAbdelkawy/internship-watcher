@@ -615,7 +615,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:lamdax|software development ai qc product ux ui internships": {
    "company": 0,
@@ -658,7 +658,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:bask health|machine learning engineering intern": {
    "company": 0,
@@ -673,7 +673,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "102|technical support engineer intern for people with disabilities ignite program": {
    "company": 102,
@@ -686,9 +686,11 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491085462"
+   },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "102|software engineer internship opportunities ignite program for people with disabilities": {
    "company": 102,
@@ -701,9 +703,11 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491089342"
+   },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "107|power system part time internship cairo egypt": {
    "company": 107,
@@ -729,9 +733,11 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4503742978"
+   },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:digi-tell-co|data analyst intern": {
    "company": 0,
@@ -781,7 +787,7 @@
     "Workable": "https://jobs.workable.com/view/2jsHFckccYQxntEQVmW1uk/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-egypt-at-lamdax"
    },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:gensyn|research intern": {
    "company": 0,
@@ -796,7 +802,7 @@
    "tags": "Machine Learning Research AI Research Deep Learning Data Science Data Analysis Research Intern Medical Research Academic Research Clinical Research Economics Research Research Scientist PhD Research Research Data Science Research & Development",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:oakode|robotics and software engineering intern remote position fortune 100 brand": {
    "company": 0,
@@ -811,7 +817,7 @@
    "tags": "Robotics Software Engineer Robotics Software Engineer Embedded Software Engineer Developer",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:cirrocraft|product design intern": {
    "company": 0,
@@ -826,7 +832,7 @@
    "tags": "Product Designer UX Designer UI Designer Design",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:bask health|software engineering intern": {
    "company": 0,
@@ -841,7 +847,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:bask health|product engineering intern": {
    "company": 0,
@@ -856,7 +862,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:bask health|frontend engineering intern": {
    "company": 0,
@@ -871,7 +877,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:bask health|backend engineering intern": {
    "company": 0,
@@ -886,7 +892,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:flat6labs|internship program": {
    "company": 0,
@@ -901,7 +907,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "86|vois eg work experience programme 2027 product management": {
    "company": 86,
@@ -931,7 +937,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "87|product owner internship": {
    "company": 87,
@@ -946,7 +952,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:coa holding company|it intern": {
    "company": 0,
@@ -1968,9 +1974,11 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506653322"
+   },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:college kaksha|data analyst intern python sql data visualization": {
    "company": 0,
@@ -2503,77 +2511,400 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Project Manager - Graduate Program (German Speakers)",
-   "url": "https://www.linkedin.com/jobs/view/4487145785",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-12-22",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Project-Manager---Graduate-Program--German-Speakers-_771725WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "72|etic sap datasphere graduate program german speaker": {
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, SAP Datasphere Graduate Program (German Speaker)",
-   "url": "https://www.linkedin.com/jobs/view/4492081803",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-11-18",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-Datasphere-Graduate-Program--German-Speaker-_772682WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "72|etic custom development graduate program": {
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Custom Development Graduate Program",
-   "url": "https://www.linkedin.com/jobs/view/4442852021",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-07-27",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Custom-Development-Graduate-Program_610428WD-1",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "72|etic oracle technical consultant graduate program": {
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Oracle Technical Consultant Graduate Program",
-   "url": "https://www.linkedin.com/jobs/view/4459171801",
-   "source": "LinkedIn",
-   "location": "Cairo, Cairo, Egypt",
-   "posted": "2026-08-26",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Oracle-Technical-Consultant-Graduate-Program_750417WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  "72|etic microsoft dynamics graduate program german speaker": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Microsoft Dynamics - Graduate Program - German Speaker",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Microsoft-Dynamics---Graduate-Program---German-Speaker_776352WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic graphic designer graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Graphic Designer - Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Graphic-Designer---Graduate-Program_773790WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic communications and event specialist graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Communications and Event Specialist - Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Communications-and-Event-Specialist---Graduate-Program_773788WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic cps project manager graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, CPS Project Manager - Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750065WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD"
+   },
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic sap tm graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, SAP TM Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-TM-Graduate-Program_711742WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic portfolio program management ppm agile practitioner graduate program german speakers": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC - Portfolio & Program Management (PPM) – Agile Practitioner - Graduate Program ( German Speakers)",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC---Portfolio---Program-Management--PPM----Agile-Practitioner---Graduate-Program---German-Speakers-_767454WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic risk assurance graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Risk & Assurance - Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Risk---Assurance---Graduate-Program_754361WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic oracle scm consultant graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Oracle SCM Consultant Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Oracle-SCM-Consultant-Graduate-Program_750419WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic power platform graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Power Platform Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_704855WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD"
+   },
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic ms dynamics crm graduate program german speaker": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, MS Dynamics CRM Graduate Program (German Speaker)",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--MS-Dynamics-CRM-Graduate-Program--German-Speaker-_750745WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic oracle graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Oracle Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Oracle-Graduate-Program_679004WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic summer internship custom development": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Summer Internship - Custom Development",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Custom-Development_735640WD-1",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Custom-Development_736100WD"
+   },
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic summer internship applied ai": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Summer Internship - Applied AI",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Applied-AI_735623WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic software testing graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Software Testing Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Software-Testing-Graduate-Program_685617WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic scrum master graduate program german speaker": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC - Scrum Master Graduate Program [German Speaker]",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_722904WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1"
+   },
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic sap ivalua graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, SAP Ivalua Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-Ivalua-Graduate-Program_711746WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic cloud engineer german speaker graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Cloud Engineer German Speaker - Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Cloud-Engineer-German-Speaker---Graduate-Program_661709WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic sap successfactors graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, SAP SuccessFactors Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-SuccessFactors-Graduate-Program_712253WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic full stack developer german speaker graduate program": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Full stack Developer (German Speaker )- Graduate Program",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Full-stack-Developer--German-Speaker----Graduate-Program_712267WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic sap successfactors graduate program german speaker": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, SAP SuccessFactors Graduate Program (German Speaker)",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--SAP-SuccessFactors-Graduate-Program--German-Speaker-_699900WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "72|etic cloud engineering intern": {
+   "company": 72,
+   "company_name": "PwC ETIC",
+   "title": "ETIC, Cloud Engineering Intern",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Cloud-Engineering-Intern_685361WD",
+   "source": "Careers (Workday)",
+   "location": "Cairo - ETIC",
+   "posted": null,
+   "note": "",
+   "remote": false,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   }
  },
- "last_run": "2026-12-31T23:33:05.324203",
+ "last_run": "2027-01-01T00:08:02.592881",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 65,
-  "Workable board 'software intern'": 65,
-  "Workable board 'تدريب'": 65,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 65,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 65,
-  "Workable board 'data intern'": 62,
+  "Workable board 'AI intern'": 66,
+  "Workable board 'software intern'": 66,
+  "Workable board 'تدريب'": 66,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 66,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 66,
+  "Workable board 'data intern'": 63,
   "LinkedIn Egypt 'trainee'": 22,
   "LinkedIn Egypt 'co-op'": 21,
   "LinkedIn Egypt 'intern'": 21,
-  "LinkedIn companies 3 'summer student'": 28,
+  "LinkedIn companies 3 'summer student'": 29,
   "LinkedIn Egypt 'internship'": 20,
   "LinkedIn Egypt 'student'": 19,
   "LinkedIn Egypt 'working student'": 17,
@@ -2583,23 +2914,23 @@
   "LinkedIn Egypt 'تدريب'": 16,
   "LinkedIn Egypt 'متدرب'": 16,
   "LinkedIn remote 'remote data science intern'": 17,
-  "LinkedIn companies 2 'trainee'": 21,
+  "LinkedIn companies 2 'trainee'": 22,
   "LinkedIn Egypt 'summer internship'": 16,
   "LinkedIn Egypt 'data engineer intern'": 22,
   "LinkedIn Egypt 'software engineer intern'": 22,
   "LinkedIn Egypt 'business intelligence intern'": 16,
   "LinkedIn remote 'remote LLM NLP intern'": 15,
-  "LinkedIn companies 3 'trainee'": 24,
+  "LinkedIn companies 3 'trainee'": 25,
   "LinkedIn remote 'remote machine learning intern'": 15,
   "LinkedIn remote 'remote backend developer intern'": 14,
-  "LinkedIn companies 1 'trainee'": 24,
+  "LinkedIn companies 1 'trainee'": 25,
   "LinkedIn companies 4 'trainee'": 15,
   "LinkedIn Egypt 'AI intern'": 16,
   "LinkedIn Egypt 'data analyst intern'": 17,
   "LinkedIn Egypt 'generative AI intern'": 14,
   "LinkedIn remote 'remote data analyst intern'": 13,
-  "LinkedIn companies 1 'summer student'": 24,
-  "LinkedIn companies 2 'summer student'": 17,
+  "LinkedIn companies 1 'summer student'": 25,
+  "LinkedIn companies 2 'summer student'": 18,
   "LinkedIn companies 5 'trainee'": 14,
   "LinkedIn Egypt 'machine learning intern'": 13,
   "LinkedIn Egypt 'data science intern'": 14,
@@ -2608,28 +2939,21 @@
   "LinkedIn remote 'remote software engineer intern'": 13,
   "LinkedIn remote 'remote computer vision intern'": 12,
   "LinkedIn remote 'work from anywhere internship AI'": 12,
-  "LinkedIn companies 1 'intern'": 22,
+  "LinkedIn companies 1 'intern'": 23,
   "LinkedIn companies 4 'summer student'": 13,
   "LinkedIn remote 'remote AI intern'": 11,
-  "LinkedIn companies 2 'intern'": 15,
-  "LinkedIn companies 4 'intern'": 19,
+  "LinkedIn companies 2 'intern'": 16,
+  "LinkedIn companies 4 'intern'": 20,
   "LinkedIn Egypt 'deep learning intern'": 9,
   "LinkedIn companies 5 'intern'": 9,
   "LinkedIn companies 5 'summer student'": 9,
   "LinkedIn Egypt 'computer vision intern'": 5,
-  "LinkedIn companies 3 'intern'": 2,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 3,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 3,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 3,
-  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 3,
-  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 3,
-  "Careers #20 Capgemini Egypt: sf:https://careers.capgemini.com": 1,
-  "Careers #72 PwC ETIC: sf:https://careers.pwc.com": 1,
-  "Careers #128 EY: sf:https://careers.ey.com": 1
+  "LinkedIn companies 3 'intern'": 3,
+  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 4
  },
- "news_cursor": 135,
+ "news_cursor": 30,
  "resume": {
-  "LinkedIn": "LinkedIn companies 1 'intern'",
+  "LinkedIn": "LinkedIn companies 3 'trainee'",
   "Other sources": null
  },
  "remote_checked": {
