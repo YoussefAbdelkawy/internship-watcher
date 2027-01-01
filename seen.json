@@ -1350,7 +1350,7 @@
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506789605"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507105053"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
@@ -1985,7 +1985,9 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506785444"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
   },
@@ -3708,16 +3710,16 @@
    "last_seen": "2027-01-01"
   }
  },
- "last_run": "2027-01-01T21:06:12.393203",
+ "last_run": "2027-01-01T21:42:12.025567",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 89,
-  "Workable board 'software intern'": 89,
-  "Workable board 'تدريب'": 89,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 89,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 89,
-  "Workable board 'data intern'": 86,
+  "Workable board 'AI intern'": 90,
+  "Workable board 'software intern'": 90,
+  "Workable board 'تدريب'": 90,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 90,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 90,
+  "Workable board 'data intern'": 87,
   "LinkedIn Egypt 'trainee'": 31,
   "LinkedIn Egypt 'co-op'": 28,
   "LinkedIn Egypt 'intern'": 30,
@@ -3757,20 +3759,20 @@
   "LinkedIn companies 5 'summer student'": 18,
   "LinkedIn Egypt 'computer vision intern'": 12,
   "LinkedIn companies 3 'intern'": 12,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 9,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 6,
-  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 3,
-  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 3,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 2,
-  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 1,
-  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 1,
-  "Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External": 1,
-  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 1,
-  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 1,
-  "Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa": 1,
-  "Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 1
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 10,
+  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 7,
+  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 4,
+  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 4,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 3,
+  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 2,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 2,
+  "Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External": 2,
+  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 2,
+  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 2,
+  "Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa": 2,
+  "Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 2
  },
- "news_cursor": 80,
+ "news_cursor": 120,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -6191,35 +6193,39 @@
   "4491908604": [
    "not remote",
    "2027-01-01"
+  ],
+  "4467795491": [
+   "not remote",
+   "2027-01-01"
   ]
  },
  "unsent": [],
  "li_ok": {
-  "LinkedIn companies 1.1": 1798835190.7734516,
-  "LinkedIn companies 2.1": 1798835190.7734516,
-  "LinkedIn companies 3.1": 1798835190.7734516,
-  "LinkedIn companies 4.1": 1798835190.7734516,
-  "LinkedIn companies 5.1": 1798835190.7734516,
-  "LinkedIn Egypt 1 'intern'": 1798835190.7734516,
-  "LinkedIn Egypt 2 'internship'": 1798835190.7734516,
-  "LinkedIn Egypt 4 'student'": 1798835190.7734516,
-  "LinkedIn Egypt 6 'تدريب'": 1798835190.7734516,
-  "LinkedIn Egypt 7 'متدرب'": 1798835190.7734516,
-  "LinkedIn Egypt 8 'data analyst intern'": 1798835190.7734516,
-  "LinkedIn Egypt 9 'software engineer intern'": 1798835190.7734516,
-  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798835190.7734516,
-  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798835190.7734516,
-  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798835190.7734516,
-  "LinkedIn remote 'remote AI intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote machine learning intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote data science intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote software engineer intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote data analyst intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote LLM NLP intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote computer vision intern'": 1798835190.7734516,
-  "LinkedIn remote 'remote backend developer intern'": 1798835190.7734516,
-  "LinkedIn remote 'work from anywhere internship AI'": 1798835190.7734516,
-  "LinkedIn Egypt 3 'trainee'": 1798835190.7734516,
-  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798835190.7734516
+  "LinkedIn companies 1.1": 1798837581.085301,
+  "LinkedIn companies 2.1": 1798837581.085301,
+  "LinkedIn companies 3.1": 1798837581.085301,
+  "LinkedIn companies 4.1": 1798837581.085301,
+  "LinkedIn companies 5.1": 1798837581.085301,
+  "LinkedIn Egypt 1 'intern'": 1798837581.085301,
+  "LinkedIn Egypt 2 'internship'": 1798837581.085301,
+  "LinkedIn Egypt 4 'student'": 1798837581.085301,
+  "LinkedIn Egypt 6 'تدريب'": 1798837581.085301,
+  "LinkedIn Egypt 7 'متدرب'": 1798837581.085301,
+  "LinkedIn Egypt 8 'data analyst intern'": 1798837581.085301,
+  "LinkedIn Egypt 9 'software engineer intern'": 1798837581.085301,
+  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798837581.085301,
+  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798837581.085301,
+  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798837581.085301,
+  "LinkedIn remote 'remote AI intern'": 1798837581.085301,
+  "LinkedIn remote 'remote machine learning intern'": 1798837581.085301,
+  "LinkedIn remote 'remote data science intern'": 1798837581.085301,
+  "LinkedIn remote 'remote software engineer intern'": 1798837581.085301,
+  "LinkedIn remote 'remote data analyst intern'": 1798837581.085301,
+  "LinkedIn remote 'remote LLM NLP intern'": 1798837581.085301,
+  "LinkedIn remote 'remote computer vision intern'": 1798837581.085301,
+  "LinkedIn remote 'remote backend developer intern'": 1798837581.085301,
+  "LinkedIn remote 'work from anywhere internship AI'": 1798837581.085301,
+  "LinkedIn Egypt 3 'trainee'": 1798837581.085301,
+  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798837581.085301
  }
 }
