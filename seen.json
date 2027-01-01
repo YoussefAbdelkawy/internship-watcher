@@ -111,12 +111,15 @@
   "li:4459171801",
   "li:4467371790",
   "li:4473831083",
+  "li:4475059338",
   "li:4475514037",
   "li:4475578387",
+  "li:4475848077",
   "li:4476888088",
   "li:4479524110",
   "li:4482464836",
   "li:4483532522",
+  "li:4483834511",
   "li:4484448664",
   "li:4484465183",
   "li:4485076955",
@@ -221,6 +224,8 @@
   "li:4505358049",
   "li:4505363153",
   "li:4505372443",
+  "li:4505381414",
+  "li:4505389108",
   "li:4505500361",
   "li:4505503181",
   "li:4505504642",
@@ -285,6 +290,10 @@
   "li:4505590059",
   "li:4505736257",
   "li:4505756503",
+  "li:4505762388",
+  "li:4505789837",
+  "li:4505799268",
+  "li:4505799416",
   "li:4505818988",
   "li:4505822969",
   "li:4505827926",
@@ -309,6 +318,7 @@
   "li:4505886226",
   "li:4505890031",
   "li:4505891181",
+  "li:4506002244",
   "li:4506175873",
   "li:4506223205",
   "li:4506223985",
@@ -318,6 +328,7 @@
   "li:4506235522",
   "li:4506238380",
   "li:4506246061",
+  "li:4506259315",
   "li:4506277682",
   "li:4506278978",
   "li:4506281872",
@@ -350,9 +361,11 @@
   "li:4506510924",
   "li:4506511592",
   "li:4506512050",
+  "li:4506512191",
   "li:4506514721",
   "li:4506514722",
   "li:4506515678",
+  "li:4506516422",
   "li:4506516575",
   "li:4506516579",
   "li:4506518471",
@@ -362,8 +375,10 @@
   "li:4506524301",
   "li:4506529198",
   "li:4506582957",
+  "li:4506590748",
   "li:4506591364",
   "li:4506596172",
+  "li:4506610974",
   "li:4506630477",
   "li:4506637837",
   "li:4506639198",
@@ -373,6 +388,7 @@
   "li:4506666186",
   "li:4506683483",
   "li:4506691326",
+  "li:4506702363",
   "li:4506707921",
   "li:4506714570",
   "li:4506715540",
@@ -381,12 +397,30 @@
   "li:4506754989",
   "li:4506755928",
   "li:4506760790",
+  "li:4506762114",
   "li:4506763475",
   "li:4506763615",
+  "li:4506767749",
+  "li:4506771601",
+  "li:4506771886",
   "li:4506773226",
   "li:4506773227",
+  "li:4506774861",
+  "li:4506775884",
+  "li:4506776032",
+  "li:4506776501",
+  "li:4506776888",
+  "li:4506777878",
+  "li:4506781340",
+  "li:4506781605",
   "li:4506783425",
+  "li:4506784186",
+  "li:4506784442",
+  "li:4506785442",
   "li:4506785444",
+  "li:4506785602",
+  "li:4506787411",
+  "li:4506791186",
   "li:4506843552",
   "li:4506844502",
   "li:4506844643",
@@ -405,7 +439,9 @@
   "li:4507362687",
   "li:4507566966",
   "li:4507589407",
+  "li:4507866798",
   "li:4507872603",
+  "li:4507891080",
   "nw:2 years, 600 days of coding: how i landed a google internship at 20 - india today",
   "nw:back-to-back rulings block trump's visa cap and cpt crackdown for international students - latin times",
   "nw:before nvidia, kimberly powell was an engineering intern in radiology tech; how she built an 18-year caree - the economi",
@@ -511,9 +547,12 @@
   "x:bask health|product engineering intern",
   "x:bask health|software engineering intern",
   "x:brewer science|ai r d intern",
+  "x:bytedance|ai perception intern pico 2027 start phd",
+  "x:bytedance|research scientist intern multimodal sensing on device perception global frontier tech recruitment program 2027 start phd",
   "x:cirrocraft|product design intern",
   "x:coa holding company|it intern",
   "x:coa holding company|quality assurance intern",
+  "x:coinslive|full stack ai engineer intern",
   "x:college kaksha|ai prompt engineering intern generative ai prompt design ai tools",
   "x:college kaksha|data analyst intern python sql data visualization",
   "x:college kaksha|data analyst intern sql power bi advanced excel",
@@ -534,29 +573,36 @@
   "x:flat6labs|internship program",
   "x:genentech|2027 summer intern public affairs access evidence for access technical institute",
   "x:gensyn|research intern",
+  "x:geo vibe|intern ai python react",
+  "x:india's future investors - money entertainment reality show|ai intern",
   "x:india's future investors - money entertainment reality show|software developer internship",
   "x:india's future investors - money entertainment reality show|software engineer intern",
   "x:indiekidz gmbh|mandatory voluntary internship unpaid full stack developer agentic for ai saas",
   "x:intercept|analytics intelligence co op",
+  "x:jobs4panindia|application developer intern",
   "x:jobs4panindia|artificial intelligence intern",
   "x:jobs4panindia|back end developer intern",
   "x:jobs4panindia|data science intern",
   "x:johnson & johnson innovative medicine|summer intern statistics decision sciences",
+  "x:keyrock|innovation quant developer intern defi corporate development",
   "x:kodly|junior software engineer iefp internship",
   "x:kovaan|software engineering intern ai full stack remote",
   "x:krunalkumar shah|python data science intern",
   "x:lamdax|software development ai qc product ux ui internships",
   "x:leadvaultai|backend developer internship remote opportunity",
+  "x:listennr|ai video intern",
   "x:macroedtech™|agentic ai research development intern",
   "x:macroedtech™|ai ml for space applications research internship 2027",
   "x:macroedtech™|machine learning engineer intern healthcare",
   "x:marketeq digital solutions|data scientist intern u s a only",
   "x:mdtresy medical travel pvt ltd|data analyst trainee",
   "x:medtoureasy bengaluru|data analyst trainee",
+  "x:medtoureasy chennai|data analysis trainee",
   "x:medtoureasy dubai|data analytics trainee",
   "x:medtoureasy jaipur|data analytics trainee",
   "x:merit & match|python developer intern",
   "x:milegem|ai engineer intern",
+  "x:milegem|software engineer intern",
   "x:mixel-egypt|digital verification intern",
   "x:motional|machine learning intern perception end to end synthetic data vlms",
   "x:neo tech ai|artificial intelligence intern fresher",
@@ -564,11 +610,15 @@
   "x:neo tech ai|data science intern fresher",
   "x:neo tech ai|generative ai intern fresher",
   "x:netrolynx ai|software developer intern",
+  "x:neuroneq|artificial intelligence engineer intern",
   "x:nexgen careernavist|data analyst intern",
   "x:oakode|robotics and software engineering intern remote position fortune 100 brand",
   "x:phoenix for it solutions|منحة تدريب الدعم الفني لتكنولوجيا المعلومات",
   "x:ppstack|artificial intelligence intern",
+  "x:psiquantum|intern system architecture",
+  "x:pulsewave|ai software engineer intern",
   "x:pynova technologies|data analyst intern",
+  "x:qualityai|enablement coe intern ai coe",
   "x:rapidmate|tech intern",
   "x:ravbyte technologies|ai full stack developer intern",
   "x:red bull new york|2027 internship summer data analytics crm",
@@ -597,6 +647,7 @@
   "x:thinknovaa pvt. ltd.|artificial intelligence intern",
   "x:thinknovaa pvt. ltd.|backend developer intern",
   "x:thinknovaa pvt. ltd.|machine learning intern",
+  "x:thinknovaa|application developer intern",
   "x:thinknovaa|data analyst intern",
   "x:thinknovaa|data science intern",
   "x:thinknovaa|full stack developer intern",
@@ -609,7 +660,8 @@
   "x:xander continental llp|data analyst intern",
   "x:xander continental llp|data science intern",
   "x:zetheta algorithms private limited|data science intern",
-  "x:zovu|mobile application developer internship remote"
+  "x:zovu|mobile application developer internship remote",
+  "x:zynvex solutions|full stack development intern zynvex solutions"
  ],
  "current": {
   "61|product intern": {
@@ -696,7 +748,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491085462"
+   },
    "first_seen": "2026-12-05",
    "last_seen": "2027-01-01"
   },
@@ -711,7 +765,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4491089342"
+   },
    "first_seen": "2026-12-14",
    "last_seen": "2027-01-01"
   },
@@ -770,7 +826,7 @@
    "remote": false,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4504729657"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4504744101"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
@@ -779,14 +835,15 @@
    "company": 214,
    "company_name": "Lamdax",
    "title": "Software development/AI/QC/Product /UX/UI Internships",
-   "url": "https://himalayas.app/companies/lamdax/jobs/software-development-ai-qc-product-ux-ui-internships",
-   "source": "Himalayas",
-   "location": "Remote (Egypt accepted)",
-   "posted": "2026-12-29",
+   "url": "https://apply.workable.com/lamdax/j/8DEA5E4A89/",
+   "source": "Careers (Workable)",
+   "location": "Egypt",
+   "posted": "2026-10-28",
    "note": "",
-   "remote": true,
-   "tags": "Software Developer AI Engineer Quality Assurance Engineer UI UX Designer Product Owner Developer Data Science Design Product",
+   "remote": false,
+   "tags": "",
    "also": {
+    "Himalayas": "https://himalayas.app/companies/lamdax/jobs/software-development-ai-qc-product-ux-ui-internships",
     "Workable": "https://jobs.workable.com/view/2jsHFckccYQxntEQVmW1uk/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-egypt-at-lamdax"
    },
    "first_seen": "2026-12-27",
@@ -1156,16 +1213,16 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Artificial Intelligence Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506511592",
+   "url": "https://www.linkedin.com/jobs/view/4506775884",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:neo tech ai|generative ai intern fresher": {
    "company": 0,
@@ -1186,16 +1243,16 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Machine Learning Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506503928",
+   "url": "https://www.linkedin.com/jobs/view/4506777878",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:talentxm ai|artificial intelligence intern": {
    "company": 0,
@@ -1216,14 +1273,16 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506763475",
+   "url": "https://www.linkedin.com/jobs/view/4506755928",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506763475"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
   },
@@ -1246,7 +1305,7 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506760790",
+   "url": "https://www.linkedin.com/jobs/view/4506774861",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -1261,16 +1320,16 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Artificial Intelligence Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506515678",
+   "url": "https://www.linkedin.com/jobs/view/4506784442",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:jobs4panindia|data science intern": {
    "company": 0,
@@ -1306,16 +1365,16 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Science Intern | Python | Machine Learning | Data Analytics",
-   "url": "https://www.linkedin.com/jobs/view/4506524301",
+   "url": "https://www.linkedin.com/jobs/view/4506781340",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "x:swiss international air lines|internship in operational efficiency analytics digitalization limited to 6 months 80 100 all genders": {
    "company": 0,
@@ -1426,16 +1485,16 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Full Stack Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506520141",
+   "url": "https://www.linkedin.com/jobs/view/4506785602",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:rapidmate|tech intern": {
    "company": 0,
@@ -1480,7 +1539,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:dexterz technology|full stack web developer intern": {
    "company": 0,
@@ -1598,7 +1657,9 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505818988"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
   },
@@ -1606,61 +1667,63 @@
    "company": 0,
    "company_name": "Ededge Groups",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506296740",
+   "url": "https://www.linkedin.com/jobs/view/4506512191",
    "source": "LinkedIn",
-   "location": "United Kingdom",
+   "location": "United States",
    "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506296740"
+   },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:xander continental llp|data analyst intern": {
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Analyst intern",
-   "url": "https://www.linkedin.com/jobs/view/4506283748",
+   "url": "https://www.linkedin.com/jobs/view/4506776032",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:dexterz technology|data analyst intern": {
    "company": 0,
    "company_name": "Dexterz Technology",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506514722",
+   "url": "https://www.linkedin.com/jobs/view/4506781605",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:thinknovaa|data analyst intern": {
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506508688",
+   "url": "https://www.linkedin.com/jobs/view/4506776888",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:neo tech ai|data analyst intern fresher": {
    "company": 0,
@@ -1711,31 +1774,31 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | SQL | Power BI | Advanced Excel",
-   "url": "https://www.linkedin.com/jobs/view/4506508932",
+   "url": "https://www.linkedin.com/jobs/view/4506771601",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:medtoureasy bengaluru|data analyst trainee": {
    "company": 0,
    "company_name": "MedTourEasy Bengaluru",
    "title": "Data Analyst Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4506502312",
+   "url": "https://www.linkedin.com/jobs/view/4505789837",
    "source": "LinkedIn",
-   "location": "United Arab Emirates",
-   "posted": "2026-12-30",
+   "location": "India",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:macroedtech™|agentic ai research development intern": {
    "company": 0,
@@ -1831,7 +1894,7 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Backend Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506754989",
+   "url": "https://www.linkedin.com/jobs/view/4506791186",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
@@ -1846,14 +1909,16 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506785444",
+   "url": "https://www.linkedin.com/jobs/view/4506785442",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506785444"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
   },
@@ -1921,31 +1986,31 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "MERN Stack Developer Intern | MongoDB | Express.js | React.js | Node.js",
-   "url": "https://www.linkedin.com/jobs/view/4506516579",
+   "url": "https://www.linkedin.com/jobs/view/4506784186",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:talent to opportunity|fullstack web development intern": {
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
-   "url": "https://www.linkedin.com/jobs/view/4507326829",
+   "url": "https://www.linkedin.com/jobs/view/4507866798",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:crisalix s.a|business innovation ai intern 6 months": {
    "company": 0,
@@ -1973,7 +2038,9 @@
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506653322"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-01"
   },
@@ -1981,16 +2048,16 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Python | SQL | Data Visualization",
-   "url": "https://www.linkedin.com/jobs/view/4506516575",
+   "url": "https://www.linkedin.com/jobs/view/4506767749",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:the chemours company|data visualization analyst spring intern": {
    "company": 0,
@@ -1999,13 +2066,15 @@
    "url": "https://www.linkedin.com/jobs/view/4500082223",
    "source": "LinkedIn",
    "location": "New Castle County, DE",
-   "posted": "2026-12-08",
+   "posted": "2026-12-30",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4500072776"
+   },
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "102|microsoft ai for science internship 2026 2027 apply for a research internship in germany or the uk earn up to 5 973 monthly global south opportunities": {
    "company": 102,
@@ -2110,7 +2179,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:krunalkumar shah|python data science intern": {
    "company": 0,
@@ -2170,7 +2239,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:merit & match|python developer intern": {
    "company": 0,
@@ -2185,7 +2254,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:macroedtech™|ai ml for space applications research internship 2027": {
    "company": 0,
@@ -2213,7 +2282,9 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4506844502"
+   },
    "first_seen": "2026-12-28",
    "last_seen": "2027-01-01"
   },
@@ -2298,16 +2369,16 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "AI & Prompt Engineering Intern | Generative AI | Prompt Design | AI Tools",
-   "url": "https://www.linkedin.com/jobs/view/4506284854",
+   "url": "https://www.linkedin.com/jobs/view/4506776501",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:phoenix for it solutions|منحة تدريب الدعم الفني لتكنولوجيا المعلومات": {
    "company": 0,
@@ -2352,7 +2423,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:weskill|machine learning intern": {
    "company": 0,
@@ -2403,16 +2474,16 @@
    "company": 0,
    "company_name": "7CodeArena",
    "title": "Software Development Engineer (SDE) Intern",
-   "url": "https://www.linkedin.com/jobs/view/4505343875",
+   "url": "https://www.linkedin.com/jobs/view/4505799268",
    "source": "LinkedIn",
    "location": "Greater Patna Area",
-   "posted": "2026-12-30",
+   "posted": "2027-01-01",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
    "also": {},
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30"
+   "last_seen": "2027-01-01"
   },
   "x:small fare|pern stack developer intern": {
    "company": 0,
@@ -2886,18 +2957,260 @@
    "also": {},
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-01"
+  },
+  "x:neuroneq|artificial intelligence engineer intern": {
+   "company": 0,
+   "company_name": "NeuronEQ",
+   "title": "Artificial Intelligence Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4507891080",
+   "source": "LinkedIn",
+   "location": "Zurich, Zurich, Switzerland",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:pulsewave|ai software engineer intern": {
+   "company": 0,
+   "company_name": "Pulsewave",
+   "title": "AI Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506762114",
+   "source": "LinkedIn",
+   "location": "San Francisco Bay Area",
+   "posted": "2026-12-31",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:india's future investors - money entertainment reality show|ai intern": {
+   "company": 0,
+   "company_name": "India's Future Investors - Money Entertainment Reality Show",
+   "title": "AI Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506590748",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-31",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:listennr|ai video intern": {
+   "company": 0,
+   "company_name": "Listennr",
+   "title": "AI Video Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506702363",
+   "source": "LinkedIn",
+   "location": "Tamil Nadu, India",
+   "posted": "2026-12-31",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:coinslive|full stack ai engineer intern": {
+   "company": 0,
+   "company_name": "CoinsLive",
+   "title": "Full Stack AI Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506516422",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-30",
+   "note": "",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:milegem|software engineer intern": {
+   "company": 0,
+   "company_name": "MileGem",
+   "title": "Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4505762388",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-01",
+   "note": "",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:zynvex solutions|full stack development intern zynvex solutions": {
+   "company": 0,
+   "company_name": "Zynvex Solutions",
+   "title": "Full Stack Development Intern – Zynvex Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4505799416",
+   "source": "LinkedIn",
+   "location": "Islāmābād, Pakistan",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:thinknovaa|application developer intern": {
+   "company": 0,
+   "company_name": "ThinkNovaa",
+   "title": "Application Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506787411",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:geo vibe|intern ai python react": {
+   "company": 0,
+   "company_name": "GEO Vibe",
+   "title": "Intern - AI Python React",
+   "url": "https://www.linkedin.com/jobs/view/4506610974",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2026-12-27",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:jobs4panindia|application developer intern": {
+   "company": 0,
+   "company_name": "Jobs4PanIndia",
+   "title": "Application Developer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506771886",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-01",
+   "note": "",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:qualityai|enablement coe intern ai coe": {
+   "company": 0,
+   "company_name": "QualityAI",
+   "title": "ENABLEMENT/COE - Intern (AI CoE)",
+   "url": "https://www.linkedin.com/jobs/view/4506259315",
+   "source": "LinkedIn",
+   "location": "United States",
+   "posted": "2026-12-29",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:medtoureasy chennai|data analysis trainee": {
+   "company": 0,
+   "company_name": "MedTourEasy Chennai",
+   "title": "Data Analysis Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4506002244",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-01",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:bytedance|research scientist intern multimodal sensing on device perception global frontier tech recruitment program 2027 start phd": {
+   "company": 0,
+   "company_name": "ByteDance",
+   "title": "Research Scientist Intern - Multimodal Sensing & On-Device Perception - Global Frontier Tech Recruitment Program - 2027 Start (PHD)",
+   "url": "https://www.linkedin.com/jobs/view/4475848077",
+   "source": "LinkedIn",
+   "location": "San Jose, CA",
+   "posted": "2026-12-31",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:bytedance|ai perception intern pico 2027 start phd": {
+   "company": 0,
+   "company_name": "ByteDance",
+   "title": "AI Perception Intern (PICO) - 2027 Start (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4475059338",
+   "source": "LinkedIn",
+   "location": "San Jose, CA",
+   "posted": "2026-12-27",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:keyrock|innovation quant developer intern defi corporate development": {
+   "company": 0,
+   "company_name": "Keyrock",
+   "title": "Innovation Quant Developer Intern (DeFi/Corporate Development)",
+   "url": "https://www.linkedin.com/jobs/view/4505381414",
+   "source": "LinkedIn",
+   "location": "Berlin, Germany",
+   "posted": "2026-12-30",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4505389108"
+   },
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
+  },
+  "x:psiquantum|intern system architecture": {
+   "company": 0,
+   "company_name": "PsiQuantum",
+   "title": "Intern, System Architecture",
+   "url": "https://www.linkedin.com/jobs/view/4483834511",
+   "source": "LinkedIn",
+   "location": "Brisbane, Queensland, Australia",
+   "posted": "2026-12-31",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01"
   }
  },
- "last_run": "2027-01-01T11:40:51.201043",
+ "last_run": "2027-01-01T12:07:01.272477",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 78,
-  "Workable board 'software intern'": 78,
-  "Workable board 'تدريب'": 78,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 78,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 78,
-  "Workable board 'data intern'": 75,
+  "Workable board 'AI intern'": 79,
+  "Workable board 'software intern'": 79,
+  "Workable board 'تدريب'": 79,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 79,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 79,
+  "Workable board 'data intern'": 76,
   "LinkedIn Egypt 'trainee'": 31,
   "LinkedIn Egypt 'co-op'": 28,
   "LinkedIn Egypt 'intern'": 30,
@@ -2910,22 +3223,17 @@
   "LinkedIn Egypt 'remote intern'": 23,
   "LinkedIn Egypt 'تدريب'": 23,
   "LinkedIn Egypt 'متدرب'": 23,
-  "LinkedIn remote 'remote data science intern'": 24,
   "LinkedIn companies 2 'trainee'": 31,
   "LinkedIn Egypt 'summer internship'": 24,
   "LinkedIn Egypt 'data engineer intern'": 29,
   "LinkedIn Egypt 'software engineer intern'": 29,
   "LinkedIn Egypt 'business intelligence intern'": 23,
-  "LinkedIn remote 'remote LLM NLP intern'": 22,
   "LinkedIn companies 3 'trainee'": 35,
-  "LinkedIn remote 'remote machine learning intern'": 22,
-  "LinkedIn remote 'remote backend developer intern'": 21,
   "LinkedIn companies 1 'trainee'": 36,
   "LinkedIn companies 4 'trainee'": 24,
   "LinkedIn Egypt 'AI intern'": 23,
   "LinkedIn Egypt 'data analyst intern'": 24,
   "LinkedIn Egypt 'generative AI intern'": 21,
-  "LinkedIn remote 'remote data analyst intern'": 20,
   "LinkedIn companies 1 'summer student'": 36,
   "LinkedIn companies 2 'summer student'": 27,
   "LinkedIn companies 5 'trainee'": 23,
@@ -2933,12 +3241,8 @@
   "LinkedIn Egypt 'data science intern'": 21,
   "LinkedIn Egypt 'NLP intern'": 21,
   "LinkedIn Egypt 'LLM intern'": 20,
-  "LinkedIn remote 'remote software engineer intern'": 20,
-  "LinkedIn remote 'remote computer vision intern'": 19,
-  "LinkedIn remote 'work from anywhere internship AI'": 19,
   "LinkedIn companies 1 'intern'": 34,
   "LinkedIn companies 4 'summer student'": 22,
-  "LinkedIn remote 'remote AI intern'": 18,
   "LinkedIn companies 2 'intern'": 25,
   "LinkedIn companies 4 'intern'": 30,
   "LinkedIn Egypt 'deep learning intern'": 16,
@@ -2946,13 +3250,6 @@
   "LinkedIn companies 5 'summer student'": 18,
   "LinkedIn Egypt 'computer vision intern'": 12,
   "LinkedIn companies 3 'intern'": 12,
-  "News: AI / data internships in Egypt": 1,
-  "Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate": 1,
-  "Careers #179 Lucidya: https://apply.workable.com/lucidya": 1,
-  "Careers #205 Mondia: https://apply.workable.com/mondia-group": 1,
-  "Careers #207 Infomineo: https://apply.workable.com/infomineo": 1,
-  "Careers #214 Lamdax: https://apply.workable.com/lamdax": 1,
-  "Careers #221 Integrant: https://apply.workable.com/integrant": 1,
   "News #36 Egytrans NOSCO": 1,
   "News #37 EISAC Automation": 1,
   "News #38 Ejada Systems": 1,
@@ -2967,12 +3264,19 @@
   "News #47 General Motors Egypt": 1,
   "News #48 German International University": 1,
   "News #49 German University in Cairo": 1,
-  "News #50 Guardian Glass": 1
+  "News #50 Guardian Glass": 1,
+  "LinkedIn Egypt 3 'trainee'": 1,
+  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1,
+  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 1,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 1,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 1,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 1,
+  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 1
  },
- "news_cursor": 75,
+ "news_cursor": 115,
  "resume": {
-  "LinkedIn": "LinkedIn companies 1 'intern'",
-  "Other sources": "News #51 Hiryo"
+  "LinkedIn": null,
+  "Other sources": null
  },
  "remote_checked": {
   "4479188761": [
@@ -3029,7 +3333,7 @@
   ],
   "4497717600": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4489706132": [
    "open",
@@ -3301,7 +3605,7 @@
   ],
   "4479441850": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4498646234": [
    "unstated",
@@ -3309,7 +3613,7 @@
   ],
   "4499402679": [
    "limited to another country",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4498812741": [
    "not remote",
@@ -3329,7 +3633,7 @@
   ],
   "4473831083": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4460550016": [
    "not remote",
@@ -3389,7 +3693,7 @@
   ],
   "4490752816": [
    "not remote",
-   "2026-12-31"
+   "2027-01-01"
   ],
   "4505522316": [
    "unstated",
@@ -3397,7 +3701,7 @@
   ],
   "4389461593": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4504970604": [
    "unstated",
@@ -3405,7 +3709,7 @@
   ],
   "4506364234": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4498748823": [
    "not remote",
@@ -3421,7 +3725,7 @@
   ],
   "4490756699": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4501176371": [
    "limited to another country",
@@ -3461,7 +3765,7 @@
   ],
   "4471786190": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4504048463": [
    "not remote",
@@ -3525,7 +3829,7 @@
   ],
   "4498562634": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4503207719": [
    "not remote",
@@ -3537,7 +3841,7 @@
   ],
   "4501301302": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4464940259": [
    "not remote",
@@ -3641,7 +3945,7 @@
   ],
   "4501270699": [
    "limited to another country",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4501948929": [
    "not remote",
@@ -3705,7 +4009,7 @@
   ],
   "4500082223": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4498567318": [
    "not remote",
@@ -3721,7 +4025,7 @@
   ],
   "4464170261": [
    "limited to another country",
-   "2026-12-29"
+   "2027-01-01"
   ],
   "4505527748": [
    "open",
@@ -3773,7 +4077,7 @@
   ],
   "4505266792": [
    "not remote",
-   "2026-12-29"
+   "2027-01-01"
   ],
   "4504759226": [
    "open",
@@ -3789,7 +4093,7 @@
   ],
   "4504753445": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505552190": [
    "unstated",
@@ -3821,7 +4125,7 @@
   ],
   "4491816229": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4504781040": [
    "not remote",
@@ -3849,7 +4153,7 @@
   ],
   "4504761607": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505580185": [
    "unstated",
@@ -3861,11 +4165,11 @@
   ],
   "4504766391": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4504289562": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505559948": [
    "unstated",
@@ -3885,7 +4189,7 @@
   ],
   "4504758531": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505548303": [
    "unstated",
@@ -3893,7 +4197,7 @@
   ],
   "4504794330": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505566674": [
    "unstated",
@@ -3941,7 +4245,7 @@
   ],
   "4506844502": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505577365": [
    "unstated",
@@ -3965,7 +4269,7 @@
   ],
   "4468188069": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4505576402": [
    "unstated",
@@ -4037,7 +4341,7 @@
   ],
   "4500072776": [
    "unstated",
-   "2026-12-29"
+   "2027-01-01"
   ],
   "4504767231": [
    "not remote",
@@ -4113,7 +4417,7 @@
   ],
   "4507034000": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4507036604": [
    "unstated",
@@ -4145,11 +4449,11 @@
   ],
   "4505096568": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4507083706": [
    "limited to another country",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4506238380": [
    "unstated",
@@ -4157,7 +4461,7 @@
   ],
   "4507084690": [
    "limited to another country",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4506225101": [
    "unstated",
@@ -4253,11 +4557,11 @@
   ],
   "4507339445": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4507357119": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4506285854": [
    "open",
@@ -4305,7 +4609,7 @@
   ],
   "4505818988": [
    "unstated",
-   "2026-12-31"
+   "2027-01-01"
   ],
   "4506502312": [
    "unstated",
@@ -4329,7 +4633,7 @@
   ],
   "4506296740": [
    "unstated",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4506500247": [
    "unstated",
@@ -4353,7 +4657,7 @@
   ],
   "4473515101": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4506520141": [
    "unstated",
@@ -4409,7 +4713,7 @@
   ],
   "4504752814": [
    "not remote",
-   "2026-12-30"
+   "2027-01-01"
   ],
   "4506516579": [
    "unstated",
@@ -4518,7 +4822,353 @@
   "4506785444": [
    "unstated",
    "2027-01-01"
+  ],
+  "4507891080": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506762114": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506775884": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506590748": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507867610": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4507869274": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506702363": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506777878": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507867306": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506776501": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4497716594": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506516422": [
+   "open",
+   "2027-01-01"
+  ],
+  "4506784442": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506708974": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506774861": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505348483": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4506781340": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4498676860": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4488246821": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4506367651": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4496147016": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4505789505": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4504763576": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4474353778": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4464611900": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4507882522": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506512191": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505799268": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505762388": [
+   "open",
+   "2027-01-01"
+  ],
+  "4506785602": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505799416": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4499291983": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4506785442": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506791186": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506787411": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506784186": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4507357606": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506260298": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4507866798": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506610974": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4419309073": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4418831599": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4506771886": [
+   "open",
+   "2027-01-01"
+  ],
+  "4506259315": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505789496": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4506776032": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505793332": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4506781605": [
+   "open",
+   "2027-01-01"
+  ],
+  "4506776888": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506771601": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505799078": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4505793277": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4506002244": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506767749": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505789837": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4506759511": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4507806762": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4505594076": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4507805719": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4475848077": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4495424870": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4489572265": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4500268573": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4446752408": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4500428405": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4445028566": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4498553836": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4499496635": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4497995489": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4487287714": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4490430756": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4475059338": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4472188057": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4445029585": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4491834463": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4505381414": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4459902149": [
+   "not remote",
+   "2027-01-01"
+  ],
+  "4499330659": [
+   "limited to another country",
+   "2027-01-01"
+  ],
+  "4483834511": [
+   "unstated",
+   "2027-01-01"
+  ],
+  "4505389108": [
+   "unstated",
+   "2027-01-01"
   ]
  },
- "unsent": []
+ "unsent": [],
+ "li_ok": {
+  "LinkedIn companies 1.1": 1798803861.6498752,
+  "LinkedIn companies 2.1": 1798803861.6498752,
+  "LinkedIn companies 3.1": 1798803861.6498752,
+  "LinkedIn companies 4.1": 1798803861.6498752,
+  "LinkedIn companies 5.1": 1798803861.6498752,
+  "LinkedIn Egypt 1 'intern'": 1798803861.6498752,
+  "LinkedIn Egypt 2 'internship'": 1798803861.6498752,
+  "LinkedIn Egypt 4 'student'": 1798803861.6498752,
+  "LinkedIn Egypt 6 'تدريب'": 1798803861.6498752,
+  "LinkedIn Egypt 7 'متدرب'": 1798803861.6498752,
+  "LinkedIn Egypt 8 'data analyst intern'": 1798803861.6498752,
+  "LinkedIn Egypt 9 'software engineer intern'": 1798803861.6498752,
+  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798803861.6498752,
+  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798803861.6498752,
+  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798803861.6498752,
+  "LinkedIn remote 'remote AI intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote machine learning intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote data science intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote software engineer intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote data analyst intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote LLM NLP intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote computer vision intern'": 1798803861.6498752,
+  "LinkedIn remote 'remote backend developer intern'": 1798803861.6498752,
+  "LinkedIn remote 'work from anywhere internship AI'": 1798803861.6498752
+ }
 }
