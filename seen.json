@@ -204,6 +204,7 @@
   "li:4503996771",
   "li:4504116511",
   "li:4504177510",
+  "li:4504242887",
   "li:4504260297",
   "li:4504289562",
   "li:4504711344",
@@ -339,6 +340,7 @@
   "li:4506006528",
   "li:4506007219",
   "li:4506010077",
+  "li:4506032069",
   "li:4506175873",
   "li:4506223205",
   "li:4506223985",
@@ -474,7 +476,16 @@
   "li:4507105298",
   "li:4507106315",
   "li:4507109078",
+  "li:4507118614",
+  "li:4507120628",
   "li:4507122126",
+  "li:4507122541",
+  "li:4507122544",
+  "li:4507125461",
+  "li:4507127434",
+  "li:4507127437",
+  "li:4507131317",
+  "li:4507134150",
   "li:4507305082",
   "li:4507326829",
   "li:4507338352",
@@ -489,6 +500,9 @@
   "li:4507880103",
   "li:4507882523",
   "li:4507891080",
+  "li:4507961536",
+  "li:4507965331",
+  "li:4507971177",
   "nw:2 years, 600 days of coding: how i landed a google internship at 20 - india today",
   "nw:back-to-back rulings block trump's visa cap and cpt crackdown for international students - latin times",
   "nw:before nvidia, kimberly powell was an engineering intern in radiology tech; how she built an 18-year caree - the economi",
@@ -597,6 +611,7 @@
   "x:bask health|machine learning engineering intern",
   "x:bask health|product engineering intern",
   "x:bask health|software engineering intern",
+  "x:black march studios|game developer intern",
   "x:brewer science|ai r d intern",
   "x:bytedance|ai perception intern pico 2027 start phd",
   "x:bytedance|research scientist intern multimodal sensing on device perception global frontier tech recruitment program 2027 start phd",
@@ -701,6 +716,7 @@
   "x:stealth startup|data analytics intern",
   "x:sunsystechsol pvt. ltd.|ai machine learning intern",
   "x:sunsystechsol pvt. ltd.|backend developer intern",
+  "x:sunsystechsol pvt. ltd.|data analytics intern",
   "x:sunsystechsol pvt. ltd.|prompt engineering intern",
   "x:swiss international air lines|internship in operational efficiency analytics digitalization limited to 6 months 80 100 all genders",
   "x:talent place consultancy|business analytics intern",
@@ -1284,10 +1300,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Artificial Intelligence Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506775884",
+   "url": "https://www.linkedin.com/jobs/view/4507118614",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1314,10 +1330,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Machine Learning Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506777878",
+   "url": "https://www.linkedin.com/jobs/view/4507120628",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1352,7 +1368,7 @@
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506789605"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507105053"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
@@ -1376,10 +1392,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506774861",
+   "url": "https://www.linkedin.com/jobs/view/4507122544",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1556,10 +1572,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Full Stack Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506785602",
+   "url": "https://www.linkedin.com/jobs/view/4507122541",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1691,10 +1707,10 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4507872603",
+   "url": "https://www.linkedin.com/jobs/view/4507971177",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1738,18 +1754,16 @@
    "company": 0,
    "company_name": "Ededge Groups",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506512191",
+   "url": "https://www.linkedin.com/jobs/view/4507127437",
    "source": "LinkedIn",
-   "location": "United States",
-   "posted": "2026-12-30",
+   "location": "Australia",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506296740"
-   },
+   "also": {},
    "first_seen": "2026-12-27",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "x:xander continental llp|data analyst intern": {
    "company": 0,
@@ -1785,10 +1799,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Data Analyst Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506776888",
+   "url": "https://www.linkedin.com/jobs/view/4507125461",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1965,10 +1979,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Backend Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506791186",
+   "url": "https://www.linkedin.com/jobs/view/4507134150",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -1987,9 +2001,7 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4506785442"
-   },
+   "also": {},
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
   },
@@ -2072,10 +2084,10 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "FULLSTACK WEB DEVELOPMENT INTERN",
-   "url": "https://www.linkedin.com/jobs/view/4507866798",
+   "url": "https://www.linkedin.com/jobs/view/4507965331",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -2655,20 +2667,22 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic cps project manager graduate program": {
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, CPS Project Manager - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750065WD",
    "source": "Careers (Workday)",
    "location": "Cairo - ETIC",
    "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD"
+   },
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
   },
@@ -2691,14 +2705,16 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC - Scrum Master Graduate Program [German Speaker]",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_722904WD",
    "source": "Careers (Workday)",
    "location": "Cairo - ETIC",
    "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1"
+   },
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
   },
@@ -2721,14 +2737,16 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Power Platform Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_704855WD",
    "source": "Careers (Workday)",
    "location": "Cairo - ETIC",
    "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {},
+   "also": {
+    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD"
+   },
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
   },
@@ -2745,7 +2763,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic oracle technical consultant graduate program": {
    "company": 72,
@@ -2760,7 +2778,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic microsoft dynamics graduate program german speaker": {
    "company": 72,
@@ -2775,7 +2793,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic graphic designer graduate program": {
    "company": 72,
@@ -2790,7 +2808,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic communications and event specialist graduate program": {
    "company": 72,
@@ -2805,7 +2823,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic sap tm graduate program": {
    "company": 72,
@@ -2820,7 +2838,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic portfolio program management ppm agile practitioner graduate program german speakers": {
    "company": 72,
@@ -2835,7 +2853,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic risk assurance graduate program": {
    "company": 72,
@@ -2850,7 +2868,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic oracle scm consultant graduate program": {
    "company": 72,
@@ -2865,7 +2883,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic ms dynamics crm graduate program german speaker": {
    "company": 72,
@@ -2880,7 +2898,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic oracle graduate program": {
    "company": 72,
@@ -2895,7 +2913,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic summer internship custom development": {
    "company": 72,
@@ -2912,7 +2930,7 @@
     "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Summer-Internship---Custom-Development_736100WD"
    },
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic summer internship applied ai": {
    "company": 72,
@@ -2927,7 +2945,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic software testing graduate program": {
    "company": 72,
@@ -2942,7 +2960,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic sap ivalua graduate program": {
    "company": 72,
@@ -2957,7 +2975,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic cloud engineer german speaker graduate program": {
    "company": 72,
@@ -2972,7 +2990,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic sap successfactors graduate program": {
    "company": 72,
@@ -2987,7 +3005,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic full stack developer german speaker graduate program": {
    "company": 72,
@@ -3002,7 +3020,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic sap successfactors graduate program german speaker": {
    "company": 72,
@@ -3017,7 +3035,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "x:neuroneq|artificial intelligence engineer intern": {
    "company": 0,
@@ -3128,10 +3146,10 @@
    "company": 0,
    "company_name": "ThinkNovaa",
    "title": "Application Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506787411",
+   "url": "https://www.linkedin.com/jobs/view/4507131317",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -3274,7 +3292,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic change and delivery specialist graduate program": {
    "company": 72,
@@ -3289,7 +3307,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "72|etic ui ux intern": {
    "company": 72,
@@ -3304,7 +3322,7 @@
    "tags": "",
    "also": {},
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "x:microbiologics|it applications intern": {
    "company": 0,
@@ -3370,10 +3388,10 @@
    "company": 0,
    "company_name": "ThinkNovaa Pvt. Ltd.",
    "title": "Frontend Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4506780797",
+   "url": "https://www.linkedin.com/jobs/view/4507127434",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -3400,10 +3418,10 @@
    "company": 0,
    "company_name": "Talent to Opportunity",
    "title": "FRONTEND DEVELOPMENT INTERN",
-   "url": "https://www.linkedin.com/jobs/view/4507880103",
+   "url": "https://www.linkedin.com/jobs/view/4507961536",
    "source": "LinkedIn",
    "location": "India",
-   "posted": "2027-01-01",
+   "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
@@ -3725,18 +3743,48 @@
    "also": {},
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
+  },
+  "x:sunsystechsol pvt. ltd.|data analytics intern": {
+   "company": 0,
+   "company_name": "SunsysTechsol Pvt. Ltd.",
+   "title": "Data Analytics Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506032069",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-02",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  "x:black march studios|game developer intern": {
+   "company": 0,
+   "company_name": "Black March Studios",
+   "title": "Game Developer (Intern)",
+   "url": "https://www.linkedin.com/jobs/view/4504242887",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-02",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   }
  },
- "last_run": "2027-01-02T03:33:27.650688",
+ "last_run": "2027-01-02T04:13:12.273957",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 96,
-  "Workable board 'software intern'": 96,
-  "Workable board 'تدريب'": 96,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 96,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 96,
-  "Workable board 'data intern'": 93,
+  "Workable board 'AI intern'": 97,
+  "Workable board 'software intern'": 97,
+  "Workable board 'تدريب'": 97,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 97,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 97,
+  "Workable board 'data intern'": 94,
   "LinkedIn Egypt 'trainee'": 31,
   "LinkedIn Egypt 'co-op'": 28,
   "LinkedIn Egypt 'intern'": 30,
@@ -3776,15 +3824,6 @@
   "LinkedIn companies 5 'summer student'": 18,
   "LinkedIn Egypt 'computer vision intern'": 12,
   "LinkedIn companies 3 'intern'": 12,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 16,
-  "Careers #110 Intel: https://intel.wd1.myworkdayjobs.com/External": 4,
-  "Careers #111 NVIDIA: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": 4,
-  "Careers #113 Cadence: https://cadence.wd1.myworkdayjobs.com/External_Careers": 4,
-  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 4,
-  "Careers #126 Mastercard: https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 4,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 3,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 3,
-  "Careers #125 Visa: https://visa.wd5.myworkdayjobs.com/Visa": 3,
   "News #218 WideBot": 1,
   "News #220 Optomatica": 1,
   "News #221 Integrant": 1,
@@ -3798,9 +3837,10 @@
   "News #1 ARIA Technologies (Advanced Robotics for Industrial Automation)": 1,
   "News #2 Agthia Group": 1,
   "News #3 Al Ahli Bank of Kuwait - Egypt": 1,
-  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 2
+  "LinkedIn companies 1.1": 1,
+  "LinkedIn remote 'remote backend developer intern'": 1
  },
- "news_cursor": 70,
+ "news_cursor": 110,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -6289,35 +6329,95 @@
   "4484943617": [
    "not remote",
    "2027-01-02"
+  ],
+  "4507118614": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507120628": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507122544": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507956822": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4507127437": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507971177": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4506032069": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507125461": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507122541": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507134150": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507131317": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507965331": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4504242887": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507127434": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507961536": [
+   "unstated",
+   "2027-01-02"
   ]
  },
  "unsent": [],
  "li_ok": {
   "LinkedIn companies 1.1": 1798858811.4156575,
-  "LinkedIn companies 2.1": 1798858811.4156575,
-  "LinkedIn companies 3.1": 1798858811.4156575,
-  "LinkedIn companies 4.1": 1798858811.4156575,
-  "LinkedIn companies 5.1": 1798858811.4156575,
-  "LinkedIn Egypt 1 'intern'": 1798858811.4156575,
-  "LinkedIn Egypt 2 'internship'": 1798858811.4156575,
-  "LinkedIn Egypt 4 'student'": 1798858811.4156575,
-  "LinkedIn Egypt 6 'تدريب'": 1798858811.4156575,
-  "LinkedIn Egypt 7 'متدرب'": 1798858811.4156575,
-  "LinkedIn Egypt 8 'data analyst intern'": 1798858811.4156575,
-  "LinkedIn Egypt 9 'software engineer intern'": 1798858811.4156575,
-  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798858811.4156575,
-  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798858811.4156575,
-  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798858811.4156575,
-  "LinkedIn remote 'remote AI intern'": 1798858811.4156575,
-  "LinkedIn remote 'remote machine learning intern'": 1798858811.4156575,
-  "LinkedIn remote 'remote data science intern'": 1798858811.4156575,
-  "LinkedIn remote 'remote software engineer intern'": 1798858811.4156575,
-  "LinkedIn remote 'remote data analyst intern'": 1798858811.4156575,
-  "LinkedIn remote 'remote LLM NLP intern'": 1798858811.4156575,
-  "LinkedIn remote 'remote computer vision intern'": 1798858811.4156575,
+  "LinkedIn companies 2.1": 1798862411.3467817,
+  "LinkedIn companies 3.1": 1798862411.3467817,
+  "LinkedIn companies 4.1": 1798862411.3467817,
+  "LinkedIn companies 5.1": 1798862411.3467817,
+  "LinkedIn Egypt 1 'intern'": 1798862411.3467817,
+  "LinkedIn Egypt 2 'internship'": 1798862411.3467817,
+  "LinkedIn Egypt 4 'student'": 1798862411.3467817,
+  "LinkedIn Egypt 6 'تدريب'": 1798862411.3467817,
+  "LinkedIn Egypt 7 'متدرب'": 1798862411.3467817,
+  "LinkedIn Egypt 8 'data analyst intern'": 1798862411.3467817,
+  "LinkedIn Egypt 9 'software engineer intern'": 1798862411.3467817,
+  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798862411.3467817,
+  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798862411.3467817,
+  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798862411.3467817,
+  "LinkedIn remote 'remote AI intern'": 1798862411.3467817,
+  "LinkedIn remote 'remote machine learning intern'": 1798862411.3467817,
+  "LinkedIn remote 'remote data science intern'": 1798862411.3467817,
+  "LinkedIn remote 'remote software engineer intern'": 1798862411.3467817,
+  "LinkedIn remote 'remote data analyst intern'": 1798862411.3467817,
+  "LinkedIn remote 'remote LLM NLP intern'": 1798862411.3467817,
+  "LinkedIn remote 'remote computer vision intern'": 1798862411.3467817,
   "LinkedIn remote 'remote backend developer intern'": 1798858811.4156575,
-  "LinkedIn remote 'work from anywhere internship AI'": 1798858811.4156575,
-  "LinkedIn Egypt 3 'trainee'": 1798858811.4156575,
-  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798858811.4156575
+  "LinkedIn remote 'work from anywhere internship AI'": 1798862411.3467817,
+  "LinkedIn Egypt 3 'trainee'": 1798862411.3467817,
+  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798862411.3467817
  }
 }
