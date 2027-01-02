@@ -360,6 +360,7 @@
   "li:4506048352",
   "li:4506049412",
   "li:4506051284",
+  "li:4506052295",
   "li:4506053252",
   "li:4506175873",
   "li:4506223205",
@@ -713,6 +714,7 @@
   "x:bask health|machine learning engineering intern",
   "x:bask health|product engineering intern",
   "x:bask health|software engineering intern",
+  "x:bennufly technologie|data analyst intern",
   "x:black march studios|game developer intern",
   "x:brewer science|ai r d intern",
   "x:bytedance|ai perception intern pico 2027 start phd",
@@ -1052,14 +1054,15 @@
    "company": 214,
    "company_name": "Lamdax",
    "title": "Software development/AI/QC/Product /UX/UI Internships",
-   "url": "https://himalayas.app/companies/lamdax/jobs/software-development-ai-qc-product-ux-ui-internships",
-   "source": "Himalayas",
-   "location": "Remote (Egypt accepted)",
-   "posted": "2026-12-29",
+   "url": "https://apply.workable.com/lamdax/j/8DEA5E4A89/",
+   "source": "Careers (Workable)",
+   "location": "Egypt",
+   "posted": "2026-10-28",
    "note": "",
-   "remote": true,
-   "tags": "Software Developer AI Engineer Quality Assurance Engineer UI UX Designer Product Owner Developer Data Science Design Product",
+   "remote": false,
+   "tags": "",
    "also": {
+    "Himalayas": "https://himalayas.app/companies/lamdax/jobs/software-development-ai-qc-product-ux-ui-internships",
     "Workable": "https://jobs.workable.com/view/2jsHFckccYQxntEQVmW1uk/remote-software-development%2Fai%2Fqc%2Fproduct-%2Fux%2Fui-internships-in-egypt-at-lamdax"
    },
    "first_seen": "2026-12-27",
@@ -1489,7 +1492,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4507116918",
+   "url": "https://www.linkedin.com/jobs/view/4507117876",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -1497,7 +1500,7 @@
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4507117876"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507120760"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
@@ -2125,14 +2128,16 @@
    "company": 0,
    "company_name": "Jobs4PanIndia",
    "title": "Back End Developer Intern",
-   "url": "https://www.linkedin.com/jobs/view/4507134678",
+   "url": "https://www.linkedin.com/jobs/view/4507131857",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {},
+   "also": {
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507134678"
+   },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
   },
@@ -2804,16 +2809,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, CPS Project Manager - Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750065WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD",
    "source": "Careers (Workday)",
    "location": "Cairo - ETIC",
    "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--CPS-Project-Manager----Graduate-Program_750350WD"
-   },
+   "also": {},
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
   },
@@ -2836,16 +2839,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC - Scrum Master Graduate Program [German Speaker]",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_722904WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1",
    "source": "Careers (Workday)",
    "location": "Cairo - ETIC",
    "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC---Scrum-Master-Graduate-Program--German-Speaker-_724777WD-1"
-   },
+   "also": {},
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
   },
@@ -2868,16 +2869,14 @@
    "company": 72,
    "company_name": "PwC ETIC",
    "title": "ETIC, Power Platform Graduate Program",
-   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_704855WD",
+   "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD",
    "source": "Careers (Workday)",
    "location": "Cairo - ETIC",
    "posted": null,
    "note": "",
    "remote": false,
    "tags": "",
-   "also": {
-    "Careers (Workday)": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Cairo---ETIC/ETIC--Power-Platform-Graduate-Program_678928WD"
-   },
+   "also": {},
    "first_seen": "2027-01-01",
    "last_seen": "2027-01-02"
   },
@@ -4339,17 +4338,32 @@
    "also": {},
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
+  },
+  "x:bennufly technologie|data analyst intern": {
+   "company": 0,
+   "company_name": "Bennufly Technologie",
+   "title": "Data Analyst Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506052295",
+   "source": "LinkedIn",
+   "location": "Nagpur division, India",
+   "posted": "2027-01-02",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   }
  },
- "last_run": "2027-01-02T19:12:03.041266",
+ "last_run": "2027-01-02T20:24:06.196020",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 114,
-  "Workable board 'تدريب'": 114,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 114,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 114,
-  "Workable board 'data intern'": 111,
+  "Workable board 'AI intern'": 115,
+  "Workable board 'تدريب'": 115,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 115,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 115,
+  "Workable board 'data intern'": 112,
   "LinkedIn Egypt 'trainee'": 31,
   "LinkedIn Egypt 'co-op'": 28,
   "LinkedIn Egypt 'intern'": 30,
@@ -4389,15 +4403,11 @@
   "LinkedIn companies 5 'summer student'": 18,
   "LinkedIn Egypt 'computer vision intern'": 12,
   "LinkedIn companies 3 'intern'": 12,
-  "Workable board 'software intern'": 11,
-  "Careers #66 Nawy Real Estate: https://apply.workable.com/nawy-real-estate": 1,
-  "Careers #179 Lucidya: https://apply.workable.com/lucidya": 1,
-  "Careers #205 Mondia: https://apply.workable.com/mondia-group": 1,
-  "Careers #207 Infomineo: https://apply.workable.com/infomineo": 1,
-  "Careers #214 Lamdax: https://apply.workable.com/lamdax": 1,
-  "Careers #221 Integrant: https://apply.workable.com/integrant": 1
+  "Workable board 'software intern'": 12,
+  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 1,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 1
  },
- "news_cursor": 65,
+ "news_cursor": 105,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -7694,35 +7704,51 @@
   "4466588638": [
    "not remote",
    "2027-01-02"
+  ],
+  "4507163233": [
+   "limited to another country",
+   "2027-01-02"
+  ],
+  "4507167019": [
+   "limited to another country",
+   "2027-01-02"
+  ],
+  "4506052295": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507987829": [
+   "not remote",
+   "2027-01-02"
   ]
  },
  "unsent": [],
  "li_ok": {
-  "LinkedIn companies 1.1": 1798916425.8427968,
-  "LinkedIn companies 2.1": 1798916425.8427968,
-  "LinkedIn companies 3.1": 1798916425.8427968,
-  "LinkedIn companies 4.1": 1798916425.8427968,
-  "LinkedIn companies 5.1": 1798916425.8427968,
-  "LinkedIn Egypt 1 'intern'": 1798916425.8427968,
-  "LinkedIn Egypt 2 'internship'": 1798916425.8427968,
-  "LinkedIn Egypt 4 'student'": 1798916425.8427968,
-  "LinkedIn Egypt 6 'تدريب'": 1798916425.8427968,
-  "LinkedIn Egypt 7 'متدرب'": 1798916425.8427968,
-  "LinkedIn Egypt 8 'data analyst intern'": 1798916425.8427968,
-  "LinkedIn Egypt 9 'software engineer intern'": 1798916425.8427968,
-  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798916425.8427968,
-  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798916425.8427968,
-  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798916425.8427968,
-  "LinkedIn remote 'remote AI intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote machine learning intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote data science intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote software engineer intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote data analyst intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote LLM NLP intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote computer vision intern'": 1798916425.8427968,
-  "LinkedIn remote 'remote backend developer intern'": 1798916425.8427968,
-  "LinkedIn remote 'work from anywhere internship AI'": 1798916425.8427968,
-  "LinkedIn Egypt 3 'trainee'": 1798916425.8427968,
-  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798916425.8427968
+  "LinkedIn companies 1.1": 1798920012.3159885,
+  "LinkedIn companies 2.1": 1798920012.3159885,
+  "LinkedIn companies 3.1": 1798920012.3159885,
+  "LinkedIn companies 4.1": 1798920012.3159885,
+  "LinkedIn companies 5.1": 1798920012.3159885,
+  "LinkedIn Egypt 1 'intern'": 1798920012.3159885,
+  "LinkedIn Egypt 2 'internship'": 1798920012.3159885,
+  "LinkedIn Egypt 4 'student'": 1798920012.3159885,
+  "LinkedIn Egypt 6 'تدريب'": 1798920012.3159885,
+  "LinkedIn Egypt 7 'متدرب'": 1798920012.3159885,
+  "LinkedIn Egypt 8 'data analyst intern'": 1798920012.3159885,
+  "LinkedIn Egypt 9 'software engineer intern'": 1798920012.3159885,
+  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798920012.3159885,
+  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798920012.3159885,
+  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798920012.3159885,
+  "LinkedIn remote 'remote AI intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote machine learning intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote data science intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote software engineer intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote data analyst intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote LLM NLP intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote computer vision intern'": 1798920012.3159885,
+  "LinkedIn remote 'remote backend developer intern'": 1798920012.3159885,
+  "LinkedIn remote 'work from anywhere internship AI'": 1798920012.3159885,
+  "LinkedIn Egypt 3 'trainee'": 1798920012.3159885,
+  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798920012.3159885
  }
 }
