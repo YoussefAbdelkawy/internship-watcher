@@ -354,9 +354,12 @@
   "li:4506035041",
   "li:4506036761",
   "li:4506037327",
+  "li:4506043547",
   "li:4506048013",
   "li:4506048032",
   "li:4506048352",
+  "li:4506049412",
+  "li:4506051284",
   "li:4506175873",
   "li:4506223205",
   "li:4506223985",
@@ -557,18 +560,24 @@
   "li:4507140464",
   "li:4507141356",
   "li:4507141406",
+  "li:4507141966",
   "li:4507142204",
   "li:4507142206",
   "li:4507142615",
+  "li:4507142923",
   "li:4507143258",
+  "li:4507145765",
   "li:4507148083",
   "li:4507151312",
+  "li:4507151634",
   "li:4507152068",
   "li:4507153281",
   "li:4507154007",
   "li:4507155090",
   "li:4507155220",
   "li:4507157139",
+  "li:4507160256",
+  "li:4507161164",
   "li:4507305082",
   "li:4507326829",
   "li:4507338352",
@@ -781,6 +790,7 @@
   "x:medtoureasy hyderabad|data analytics trainee",
   "x:medtoureasy jaipur|data analytics trainee",
   "x:medtoureasy mumbai|data analyst trainee",
+  "x:medtoureasy singapore|data analytics trainee",
   "x:medtoureasy uae|data analyst trainee",
   "x:merit & match|python developer intern",
   "x:microbiologics|it applications intern",
@@ -829,6 +839,7 @@
   "x:sunsystechsol pvt. ltd.|backend developer intern",
   "x:sunsystechsol pvt. ltd.|data analytics intern",
   "x:sunsystechsol pvt. ltd.|prompt engineering intern",
+  "x:sunsystechsol pvt. ltd.|software engineer intern",
   "x:swiss international air lines|internship in operational efficiency analytics digitalization limited to 6 months 80 100 all genders",
   "x:talent place consultancy|business analytics intern",
   "x:talent place consultancy|data analytics intern",
@@ -1475,7 +1486,7 @@
    "company": 0,
    "company_name": "Xander Continental LLP",
    "title": "Data Science Intern",
-   "url": "https://www.linkedin.com/jobs/view/4507120760",
+   "url": "https://www.linkedin.com/jobs/view/4507117876",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -1483,7 +1494,7 @@
    "remote": true,
    "tags": "",
    "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4507117876"
+    "LinkedIn": "https://www.linkedin.com/jobs/view/4507116918"
    },
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
@@ -2118,9 +2129,7 @@
    "note": "remote; the posting doesn't say which countries: check before applying",
    "remote": true,
    "tags": "",
-   "also": {
-    "LinkedIn": "https://www.linkedin.com/jobs/view/4507134678"
-   },
+   "also": {},
    "first_seen": "2026-12-27",
    "last_seen": "2027-01-02"
   },
@@ -4002,7 +4011,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Prompt Engineering Intern | AI Automation | Generative AI | LLM Applications",
-   "url": "https://www.linkedin.com/jobs/view/4507142615",
+   "url": "https://www.linkedin.com/jobs/view/4507161164",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4017,7 +4026,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Science Intern | Python | Predictive Analytics | Statistical Analysis",
-   "url": "https://www.linkedin.com/jobs/view/4507155220",
+   "url": "https://www.linkedin.com/jobs/view/4507142923",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4032,7 +4041,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "MERN Stack Developer Intern | Full Stack Development | REST APIs | Web Applications",
-   "url": "https://www.linkedin.com/jobs/view/4507157139",
+   "url": "https://www.linkedin.com/jobs/view/4507151634",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4047,7 +4056,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Back End Developer Intern | Python | Java | Database Management | API Development",
-   "url": "https://www.linkedin.com/jobs/view/4507153281",
+   "url": "https://www.linkedin.com/jobs/view/4507160256",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4062,7 +4071,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | Tableau | Data Visualization | Dashboard Design",
-   "url": "https://www.linkedin.com/jobs/view/4507151312",
+   "url": "https://www.linkedin.com/jobs/view/4507145765",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4077,7 +4086,7 @@
    "company": 0,
    "company_name": "College KakshA",
    "title": "Data Analyst Intern | MIS Reporting | Advanced Excel | Google Sheets",
-   "url": "https://www.linkedin.com/jobs/view/4507134952",
+   "url": "https://www.linkedin.com/jobs/view/4507141966",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4212,7 +4221,7 @@
    "company": 0,
    "company_name": "MedTourEasy Mumbai",
    "title": "Data Analyst Trainee",
-   "url": "https://www.linkedin.com/jobs/view/4506030990",
+   "url": "https://www.linkedin.com/jobs/view/4506049412",
    "source": "LinkedIn",
    "location": "India",
    "posted": "2027-01-02",
@@ -4267,17 +4276,47 @@
    "also": {},
    "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
+  },
+  "x:sunsystechsol pvt. ltd.|software engineer intern": {
+   "company": 0,
+   "company_name": "SunsysTechsol Pvt. Ltd.",
+   "title": "Software Engineer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4506051284",
+   "source": "LinkedIn",
+   "location": "India",
+   "posted": "2027-01-02",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  "x:medtoureasy singapore|data analytics trainee": {
+   "company": 0,
+   "company_name": "MedTourEasy Singapore",
+   "title": "Data Analytics Trainee",
+   "url": "https://www.linkedin.com/jobs/view/4506043547",
+   "source": "LinkedIn",
+   "location": "United Arab Emirates",
+   "posted": "2027-01-02",
+   "note": "remote; the posting doesn't say which countries: check before applying",
+   "remote": true,
+   "tags": "",
+   "also": {},
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
   }
  },
- "last_run": "2027-01-02T17:29:17.317893",
+ "last_run": "2027-01-02T18:25:20.675331",
  "cursor": 143,
  "ai_cursor": 6,
  "fails": {
-  "Workable board 'AI intern'": 111,
-  "Workable board 'تدريب'": 111,
-  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 111,
-  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 111,
-  "Workable board 'data intern'": 108,
+  "Workable board 'AI intern'": 112,
+  "Workable board 'تدريب'": 112,
+  "Careers #70 PepsiCo: jibe:https://www.pepsicojobs.com": 112,
+  "Careers #75 Schneider Electric: jibe:https://careers.se.com": 112,
+  "Workable board 'data intern'": 109,
   "LinkedIn Egypt 'trainee'": 31,
   "LinkedIn Egypt 'co-op'": 28,
   "LinkedIn Egypt 'intern'": 30,
@@ -4317,27 +4356,14 @@
   "LinkedIn companies 5 'summer student'": 18,
   "LinkedIn Egypt 'computer vision intern'": 12,
   "LinkedIn companies 3 'intern'": 12,
-  "Workable board 'software intern'": 8,
-  "News #181 Intixel": 1,
-  "News #182 Rology": 1,
-  "News #200 Intella": 1,
-  "News #201 Sarmad": 1,
-  "News #202 AlgoDriven": 1,
-  "News #203 Jadeer": 1,
-  "News #204 Centro CDX": 1,
-  "News #205 Mondia": 1,
-  "News #206 Smart Technology Solutions": 1,
-  "News #207 Infomineo": 1,
-  "News #208 Kasha": 1,
-  "News #209 AIS (Advanced Integrated Systems)": 1,
-  "News #210 PaxeraHealth": 1,
-  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 2,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 2,
-  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 2,
-  "Careers #47 General Motors Egypt: https://generalmotors.wd5.myworkdayjobs.com/Careers_GM": 1,
-  "Careers #58 Kraft Heinz: https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": 1
+  "Workable board 'software intern'": 9,
+  "Careers #45 Four Seasons Hotel Cairo at Nile Plaza: https://fourseasons.wd3.myworkdayjobs.com/search": 3,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers": 3,
+  "Careers #72 PwC ETIC: https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers": 3,
+  "Careers #108 Valeo: https://valeo.wd3.myworkdayjobs.com/valeo_jobs": 1,
+  "Careers #122 Analog Devices: https://analogdevices.wd1.myworkdayjobs.com/External": 1
  },
- "news_cursor": 90,
+ "news_cursor": 130,
  "resume": {
   "LinkedIn": null,
   "Other sources": null
@@ -7550,35 +7576,103 @@
   "4492443869": [
    "not remote",
    "2027-01-02"
+  ],
+  "4507158367": [
+   "limited to another country",
+   "2027-01-02"
+  ],
+  "4507161164": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507142923": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4506049412": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4492506820": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4506051284": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4459063985": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4507151634": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507160256": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507158349": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4501558522": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4507145765": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4506043547": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4507141966": [
+   "unstated",
+   "2027-01-02"
+  ],
+  "4500541843": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4503180252": [
+   "not remote",
+   "2027-01-02"
+  ],
+  "4507160247": [
+   "limited to another country",
+   "2027-01-02"
   ]
  },
  "unsent": [],
  "li_ok": {
-  "LinkedIn companies 1.1": 1798909212.8732204,
-  "LinkedIn companies 2.1": 1798909212.8732204,
-  "LinkedIn companies 3.1": 1798909212.8732204,
-  "LinkedIn companies 4.1": 1798909212.8732204,
-  "LinkedIn companies 5.1": 1798909212.8732204,
-  "LinkedIn Egypt 1 'intern'": 1798909212.8732204,
-  "LinkedIn Egypt 2 'internship'": 1798909212.8732204,
-  "LinkedIn Egypt 4 'student'": 1798909212.8732204,
-  "LinkedIn Egypt 6 'تدريب'": 1798909212.8732204,
-  "LinkedIn Egypt 7 'متدرب'": 1798909212.8732204,
-  "LinkedIn Egypt 8 'data analyst intern'": 1798909212.8732204,
-  "LinkedIn Egypt 9 'software engineer intern'": 1798909212.8732204,
-  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798909212.8732204,
-  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798909212.8732204,
-  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798909212.8732204,
-  "LinkedIn remote 'remote AI intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote machine learning intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote data science intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote software engineer intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote data analyst intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote LLM NLP intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote computer vision intern'": 1798909212.8732204,
-  "LinkedIn remote 'remote backend developer intern'": 1798909212.8732204,
-  "LinkedIn remote 'work from anywhere internship AI'": 1798909212.8732204,
-  "LinkedIn Egypt 3 'trainee'": 1798909212.8732204,
-  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798909212.8732204
+  "LinkedIn companies 1.1": 1798912811.9584663,
+  "LinkedIn companies 2.1": 1798912811.9584663,
+  "LinkedIn companies 3.1": 1798912811.9584663,
+  "LinkedIn companies 4.1": 1798912811.9584663,
+  "LinkedIn companies 5.1": 1798912811.9584663,
+  "LinkedIn Egypt 1 'intern'": 1798912811.9584663,
+  "LinkedIn Egypt 2 'internship'": 1798912811.9584663,
+  "LinkedIn Egypt 4 'student'": 1798912811.9584663,
+  "LinkedIn Egypt 6 'تدريب'": 1798912811.9584663,
+  "LinkedIn Egypt 7 'متدرب'": 1798912811.9584663,
+  "LinkedIn Egypt 8 'data analyst intern'": 1798912811.9584663,
+  "LinkedIn Egypt 9 'software engineer intern'": 1798912811.9584663,
+  "LinkedIn Egypt 10 'ning\" OR \"deep learning\" OR NLP OR LLM OR \"computer vision\")'": 1798912811.9584663,
+  "LinkedIn Egypt 11 'data analyst\" OR \"data engineer\" OR \"business intelligence\")'": 1798912811.9584663,
+  "LinkedIn Egypt 12 'r student\") AND (software OR backend OR developer OR remote)'": 1798912811.9584663,
+  "LinkedIn remote 'remote AI intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote machine learning intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote data science intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote software engineer intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote data analyst intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote LLM NLP intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote computer vision intern'": 1798912811.9584663,
+  "LinkedIn remote 'remote backend developer intern'": 1798912811.9584663,
+  "LinkedIn remote 'work from anywhere internship AI'": 1798912811.9584663,
+  "LinkedIn Egypt 3 'trainee'": 1798912811.9584663,
+  "LinkedIn Egypt 5 'trainee OR \"co-op\" OR \"working student\" OR \"summer student\")'": 1798912811.9584663
  }
 }
